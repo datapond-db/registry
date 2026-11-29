@@ -1,0 +1,163 @@
+[
+  {
+    "id": "registered-source-eoir",
+    "url": "https://www.justice.gov/eoir/foia-library-0",
+    "bytes": 108415,
+    "sha256": "ec8ef3215d0a9054e82c80342e62c167b7bfccff1ddf59799b6beb3ef21e363d",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-ice",
+    "url": "https://deportationdata.org",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/"
+  },
+  {
+    "id": "registered-source-fec",
+    "url": "https://www.fec.gov/data/browse-data/?tab=bulk-data",
+    "bytes": 115884,
+    "sha256": "c08c7695ab89bcf846f8bf3c03707f551922a4735ebbb15a62503e92efef661b",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-clinicaltrials",
+    "url": "https://aact.ctti-clinicaltrials.org/",
+    "bytes": 17880,
+    "sha256": "da2b25254a3677923e8a92a1f6925818154a9dd55d718b01f44bf52318ac9938",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-cms-medicare",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners",
+    "bytes": 2974,
+    "sha256": "971a7734d4568d7122ca26741c66622a72af4c282fc5d02292df0ff4b20edd2d",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-openpayments",
+    "url": "https://openpaymentsdata.cms.gov/datasets",
+    "bytes": 9107,
+    "sha256": "4834df2dae833317a236280e1b86f87b3ec4a9267725034d92a1032477cd3242",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-dol-visas",
+    "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+    "bytes": 383229,
+    "sha256": "36f49e76b703b27cb1440f08421ef92d195c986a5b618d795549c3933ac6e06f",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-ipeds-db",
+    "url": "https://nces.ed.gov/ipeds/use-the-data",
+    "bytes": 58998,
+    "sha256": "1c16f1de4b5abd423c11b28be1ba7f25f51cd31de942153385ba6bf08418db03",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-fjc",
+    "url": "https://www.fjc.gov/research/idb",
+    "bytes": 49980,
+    "sha256": "7d1cc872ed629d6e5acb0a104f347c30c079709882bac34295c78ad2639198b0",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-cbp",
+    "url": "https://deportationdata.org/data/cbp.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/cbp.html"
+  },
+  {
+    "id": "registered-source-ussc",
+    "url": "https://www.ussc.gov/research/datafiles/commission-datafiles",
+    "bytes": 120330,
+    "sha256": "9ddae86c56a0d75c9bb821c46b283b92b4f1814bc762b028cd4a5671f258c506",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-cook-sao",
+    "url": "https://datacatalog.cookcountyil.gov/browse?q=State%27s%20Attorney",
+    "bytes": 599007,
+    "sha256": "3e98fe5f13213b1a3ba186e15a941d278c06b92292e574f7b4659b8e3f7346cc",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-fjc-judges",
+    "url": "https://www.fjc.gov/history/judges/biographical-directory-article-iii-federal-judges-export",
+    "bytes": 56302,
+    "sha256": "0e0901994aa4e9adf2a7b7c17c2e7aeed4bbaed334daefb373e8fae0ba0a6776",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-scdb",
+    "url": "http://scdb.wustl.edu/data.php",
+    "bytes": 33367,
+    "sha256": "7262b5f4463393de2f712a03a2bca1dd1d1a4b39683cb8e7927d56346f664083",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-open-policing",
+    "url": "https://openpolicing.stanford.edu/data/",
+    "bytes": 400732,
+    "sha256": "608734b7b36729acfcc43a1713d4d1c2012558dd7818f2682bffc7fd9cb7cadd",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-courtlistener",
+    "url": "https://www.courtlistener.com/help/api/bulk-data/",
+    "bytes": 40589,
+    "sha256": "86681b0fab6ff74843e5e8811330b1dbdf2b7cf346e3a0beb1c6b8b67eb65ad4",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-onet",
+    "url": "https://www.onetcenter.org/database.html",
+    "bytes": 424509,
+    "sha256": "4b3d73ed9648d8f4edac65f3ebb636226169f35c326c084ab62e9d115ad0ce57",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-fars",
+    "url": "https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://www.nhtsa.gov/research-data/fatality-analysis-reporting-system-fars"
+  },
+  {
+    "id": "registered-source-sahie",
+    "url": "https://www.census.gov/data/datasets/time-series/demo/sahie/estimates-acs.html",
+    "bytes": 356976,
+    "sha256": "7abe317553a4408ed3b046da01410a42212e788ce3a5e434b7c34060cb479c0c",
+    "status": "retrieved"
+  },
+  {
+    "id": "registered-source-ice-287g",
+    "url": "https://deportationdata.org/docs/ice/codebook-287g.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/docs/ice/codebook-287g.html"
+  },
+  {
+    "id": "registered-source-ice-reference",
+    "url": "https://deportationdata.org/data/processed/ice.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/processed/ice.html"
+  },
+  {
+    "id": "registered-source-ice-detention-management",
+    "url": "https://deportationdata.org/data/processed/ice.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/processed/ice.html"
+  },
+  {
+    "id": "registered-source-uscis",
+    "url": "https://deportationdata.org/data/processed/uscis.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/processed/uscis.html"
+  },
+  {
+    "id": "registered-source-medicaid-enrollment",
+    "url": "https://data.medicaid.gov/dataset/6165f45b-ca93-5bb5-9d06-db29c692a360",
+    "bytes": 13204,
+    "sha256": "3c2f679b52ae5bdf1297bed000101f6ff30c83fc19e5094a8bf215e350ed5ef8",
+    "status": "retrieved"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier : 2024-01-01",
+    "Medicare Durable Medical Equipment, Devices & Supplies - by Supplier and Service : 2024-01-01",
+    "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service : 2024-01-01",
+    "Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider : 2024-01-01",
+    "Medicare Durable Medical Equipment, Devices & Supplies - by Geography and Service : 2024-01-01",
+    "wrong source row count rejected",
+    "leading zero IDs, decimal precision, suppression marker and empty string preserved",
+    "disk budget includes retained source, output/temp and 5 GiB reserve"
+  ],
+  "scope": "real CMS API samples and adversarial tiny fixtures only; no complete source file or release built"
+}

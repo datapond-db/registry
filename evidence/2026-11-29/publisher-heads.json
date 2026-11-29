@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ice-287g",
+    "repository": "deportationdata/ice-287g",
+    "prior_pin": "906601f9901555012fb49f19c66c569af1883a0b",
+    "head": "906601f9901555012fb49f19c66c569af1883a0b",
+    "same_commit": true
+  },
+  {
+    "id": "ice-detention-management",
+    "repository": "deportationdata/ice-detention-management",
+    "prior_pin": "5126c6e8482cb8d28d5a7704e96a9cab0df8b528",
+    "head": "5126c6e8482cb8d28d5a7704e96a9cab0df8b528",
+    "same_commit": true
+  },
+  {
+    "id": "uscis",
+    "repository": "deportationdata/uscis",
+    "prior_pin": "dfe86ad18fd04ed6ed8281366d8bfb9c56716c1b",
+    "head": "dfe86ad18fd04ed6ed8281366d8bfb9c56716c1b",
+    "same_commit": true
+  }
+]

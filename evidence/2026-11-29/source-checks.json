@@ -1,0 +1,252 @@
+[
+  {
+    "id": "cms-catalog",
+    "url": "https://data.cms.gov/data.json",
+    "bytes": 18330229,
+    "sha256": "db7086f1f024a361cb551a490aeeee1f52e798436d946f415b3d3dec175cac5d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "provider-catalog",
+    "url": "https://data.cms.gov/provider-data/api/1/datastore/query",
+    "bytes": 155,
+    "sha256": "37feb0e1ca3b135ce3b1dfc09ad2157d6e5b160a9339f2106c584b99e0ac0046",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "eoir",
+    "url": "https://www.justice.gov/eoir/foia-library-0",
+    "bytes": 108415,
+    "sha256": "ec8ef3215d0a9054e82c80342e62c167b7bfccff1ddf59799b6beb3ef21e363d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "ice",
+    "url": "https://deportationdata.org/data/ice.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/ice.html",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "clinicaltrials",
+    "url": "https://aact.ctti-clinicaltrials.org/landing",
+    "bytes": 17881,
+    "sha256": "1fc2d175ae9e39e8a44cd5f81e46116620d028cfa94fb351e8200fb76680b67e",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "aact-downloads",
+    "url": "https://aact.ctti-clinicaltrials.org/downloads",
+    "status": "blocked",
+    "error": "404 Client Error: Not Found for url: https://aact.ctti-clinicaltrials.org/downloads",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "cms-medicare",
+    "url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-physician-other-practitioners/medicare-physician-other-practitioners-by-provider-and-service",
+    "bytes": 2974,
+    "sha256": "971a7734d4568d7122ca26741c66622a72af4c282fc5d02292df0ff4b20edd2d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "openpayments",
+    "url": "https://www.cms.gov/priorities/key-initiatives/open-payments/data",
+    "bytes": 209583,
+    "sha256": "b35f24681d725e829a52c74d7e039967d4face1147211cf659a5c3b297d1db7d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "dol-visas",
+    "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+    "bytes": 383227,
+    "sha256": "61ce597fe575f9b67dbd481b5eb4f175ddf0d9ac567a651b86ee1f013a212ca9",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "ipeds-db",
+    "url": "https://nces.ed.gov/ipeds/use-the-data/download-access-database",
+    "bytes": 53468,
+    "sha256": "94e61caf47177a66769dbd2e94af05e8a48b9218910bc9866559d8f7e6de4b12",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fjc",
+    "url": "https://www.fjc.gov/research/idb",
+    "bytes": 49980,
+    "sha256": "7d1cc872ed629d6e5acb0a104f347c30c079709882bac34295c78ad2639198b0",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "cbp",
+    "url": "https://deportationdata.org/data/cbp.html",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://deportationdata.org/data/cbp.html",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "ussc",
+    "url": "https://www.ussc.gov/research/datafiles/commission-datafiles",
+    "bytes": 120330,
+    "sha256": "9ddae86c56a0d75c9bb821c46b283b92b4f1814bc762b028cd4a5671f258c506",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "cook-sao",
+    "url": "https://datacatalog.cookcountyil.gov/api/views/3k7z-hchi.json",
+    "bytes": 37517,
+    "sha256": "e6182675c288eac381125aba06e68a860bbee693b03da145e40dfc082304c79d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fjc-judges",
+    "url": "https://www.fjc.gov/history/judges/biographical-directory-article-iii-federal-judges-export",
+    "bytes": 56302,
+    "sha256": "e278109d6b2eb59683dc31666ee2d4529b72070d38a7ec58037a8aff268f3daf",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "scdb",
+    "url": "http://scdb.wustl.edu/data.php",
+    "bytes": 33367,
+    "sha256": "7262b5f4463393de2f712a03a2bca1dd1d1a4b39683cb8e7927d56346f664083",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "open-policing",
+    "url": "https://openpolicing.stanford.edu/data/",
+    "bytes": 400732,
+    "sha256": "608734b7b36729acfcc43a1713d4d1c2012558dd7818f2682bffc7fd9cb7cadd",
+    "status": "retrieved",
+    "same_as_prior_bytes": true
+  },
+  {
+    "id": "courtlistener",
+    "url": "https://www.courtlistener.com/api/bulk-info/",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://www.courtlistener.com/api/bulk-info/",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "onet",
+    "url": "https://www.onetcenter.org/database.html",
+    "bytes": 424509,
+    "sha256": "4b3d73ed9648d8f4edac65f3ebb636226169f35c326c084ab62e9d115ad0ce57",
+    "status": "retrieved",
+    "same_as_prior_bytes": true
+  },
+  {
+    "id": "fars",
+    "url": "https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "atus",
+    "url": "https://www.bls.gov/tus/data/datafiles-2025.htm",
+    "status": "blocked",
+    "error": "403 Client Error: Forbidden for url: https://www.bls.gov/tus/data/datafiles-2025.htm",
+    "same_as_prior_bytes": null
+  },
+  {
+    "id": "cms-dataset-metadata",
+    "url": "https://data.cms.gov/data-api/v1/slug?path=%2Fprovider-summary-by-type-of-service%2Fmedicare-physician-other-practitioners%2Fmedicare-physician-other-practitioners-by-provider-and-service",
+    "bytes": 1030,
+    "sha256": "d2b45440926eeb023852f97ba212d1e383b6a2761184e39a56ecd5b8b41191a8",
+    "status": "retrieved",
+    "same_as_prior_bytes": true
+  },
+  {
+    "id": "cms-provider-metadata",
+    "url": "https://data.cms.gov/data-api/v1/slug?path=%2Fprovider-summary-by-type-of-service%2Fmedicare-physician-other-practitioners%2Fmedicare-physician-other-practitioners-by-provider",
+    "bytes": 994,
+    "sha256": "4b28dd881fbe0c62eaff55cbba85e0418d80013dbcb0c7a295673b9748b4740e",
+    "status": "retrieved",
+    "same_as_prior_bytes": true
+  },
+  {
+    "id": "cms-geography-metadata",
+    "url": "https://data.cms.gov/data-api/v1/slug?path=%2Fprovider-summary-by-type-of-service%2Fmedicare-physician-other-practitioners%2Fmedicare-physician-other-practitioners-by-geography-and-service",
+    "bytes": 1033,
+    "sha256": "5132f9031934335b8bbe32947fc78f87ce457271c3f7217b5088bfaae8c81b79",
+    "status": "retrieved",
+    "same_as_prior_bytes": true
+  },
+  {
+    "id": "ipeds-schedule",
+    "url": "https://nces.ed.gov/ipeds/survey-components/data-release-schedule",
+    "bytes": 67221,
+    "sha256": "6883498ce8dfb1df23086179ecf6fa7413dbb3803d05dababffb4b4d0d1d76bb",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fjc-civil-release",
+    "url": "https://www.fjc.gov/research/idb/civil-cases-filed-terminated-and-pending-sy-1988-present",
+    "bytes": 57830,
+    "sha256": "d0ca8c35f11b103589a0bef1730593433c7466449513c27e6a1cf893bf3eed6f",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fjc-criminal-release",
+    "url": "https://www.fjc.gov/research/idb/criminal-defendants-filed-terminated-and-pending-fy-1996-present",
+    "bytes": 56780,
+    "sha256": "9e2067d65b1e08fc74e11adc3d5904e9a1e8def2eb22d9ac0dbcd50849049cc6",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fjc-appeals-release",
+    "url": "https://www.fjc.gov/research/idb/appellate-cases-filed-terminated-and-pending-fy-2008-present",
+    "bytes": 52741,
+    "sha256": "3ac2c4be96823bcbd53f76de05a679fbb6d5edc0b9085d7949bf9cf65983e94d",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "openpayments-catalog",
+    "url": "https://openpaymentsdata.cms.gov/api/1/metastore/schemas/dataset/items",
+    "bytes": 78954,
+    "sha256": "727b696260ae824c330e4c90daee4f52b214d445442cb281ec444ee6f0fa3071",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "website",
+    "url": "https://datapond-db.github.io/website/",
+    "bytes": 36985,
+    "sha256": "611b655aaecd9c82f1f5fb5f7afa4afcf4cd32075a3e60926d1da19b516146f7",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "fee-schedules",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+    "bytes": 290267,
+    "sha256": "9413b602388cd601f5f7177b1badcbadff2c134775dfa20bec163ea710848cfe",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  },
+  {
+    "id": "cms-suppliers",
+    "url": "https://data.cms.gov/provider-data/topics/supplier-directory",
+    "bytes": 2196,
+    "sha256": "11612c367d9de8eaa47ad3b9cda178477e7fc9e12a30113d0e52b3eb029a7ab2",
+    "status": "retrieved",
+    "same_as_prior_bytes": false
+  }
+]

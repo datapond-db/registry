@@ -1,0 +1,33 @@
+{
+  "source_recheck": "all seven current official exports byte-identical to November 26 bundle",
+  "artifact_sha256": "e2486950c396693a50cf8ceeb9c73a18ccd92dc8aafdbeb134543b78ad6121af",
+  "counts": [
+    [
+      "judges",
+      4080
+    ],
+    [
+      "federal_judicial_service",
+      4782
+    ],
+    [
+      "education",
+      8165
+    ],
+    [
+      "professional_career",
+      19349
+    ],
+    [
+      "other_federal_judicial_service",
+      619
+    ],
+    [
+      "other_nominations_recess",
+      837
+    ]
+  ],
+  "baseline": "45e1289e29022bc2159ff42f96873f1a69b58985",
+  "status": "published_identity_verified",
+  "commit": "64fb39660fbf1795521c5fbcf86371bbe19be907"
+}

@@ -1,0 +1,294 @@
+[
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-graphs-and-summaries-for-all-product-category-health-outcomes.zip",
+    "status": 200,
+    "bytes": "1162999"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-commode-chairs-access-group.zip",
+    "status": 200,
+    "bytes": "1170835"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-commode-chairs-utilizers.zip",
+    "status": 200,
+    "bytes": "1169510"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-cpap-rads-access-group.zip",
+    "status": 200,
+    "bytes": "1171941"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-cpap-rads-utilizers.zip",
+    "status": 200,
+    "bytes": "1169087"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-diabetes-access-group.zip",
+    "status": 200,
+    "bytes": "1169818"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-diabetes-supplies-utilizers.zip",
+    "status": 200,
+    "bytes": "1169723"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-enteral-nutrients-access-group.zip",
+    "status": 200,
+    "bytes": "1168683"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-enteral-nutrients-utilizers.zip",
+    "status": 200,
+    "bytes": "1168322"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-hospital-beds-access-group.zip",
+    "status": 200,
+    "bytes": "1171568"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-hospital-beds-utilizers.zip",
+    "status": 200,
+    "bytes": "1169833"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-nebulizers-access-group.zip",
+    "status": 200,
+    "bytes": "1170945"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-nebulizers-utilizers.zip",
+    "status": 200,
+    "bytes": "1168131"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-npwt-access-group.zip",
+    "status": 200,
+    "bytes": "1171330"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-npwt-utilizers.zip",
+    "status": 200,
+    "bytes": "1169253"
+  },
+  {
+    "url": "https://www.cms.gov/files/zip/supporting-data-ots-back-braces-access-group-thru-jun-2024.zip",
+    "status": 200,
+    "bytes": "1167223",
+    "sha256": "c44b15ea3d5303b266de07ec5de8abcac2d994d1023c6f06b709c045bb5d6e77",
+    "actual_bytes": 1167223,
+    "members": [
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024.xlsx",
+        "bytes": 729859
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024.pdf",
+        "bytes": 606045
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Death_Rates.csv",
+        "bytes": 4945
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Emergency_Room_Rates.csv",
+        "bytes": 5292
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Hospital_Rates.csv",
+        "bytes": 5271
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Monthly_Hospital_Days.csv",
+        "bytes": 5145
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Monthly_SNF_Days.csv",
+        "bytes": 4766
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/Physician_Rates.csv",
+        "bytes": 5275
+      },
+      {
+        "name": "OTS_Back_Braces_Access_Group_Thru_Jun_2024/SNF_Rates.csv",
+        "bytes": 5304
+      }
+    ]
+  },
+  {
+    "url": "https://www.cms.gov/files/zip/supporting-data-ots-back-braces-utilizers-thru-jun-2024.zip",
+    "status": 200,
+    "bytes": "1168921"
+  },
+  {
+    "url": "https://www.cms.gov/files/zip/supporting-data-ots-knee-braces-access-group-thru-jun-2024.zip",
+    "status": 200,
+    "bytes": "1171320"
+  },
+  {
+    "url": "https://www.cms.gov/files/zip/supporting-data-ots-knee-braces-utilizers-thru-jun-2024.zip",
+    "status": 200,
+    "bytes": "1169458"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-oxygen-access-group.zip",
+    "status": 200,
+    "bytes": "1170809"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-oxygen-utilizers.zip",
+    "status": 200,
+    "bytes": "1169847"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-patient-lifts-access-group.zip",
+    "status": 200,
+    "bytes": "1170862"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-patient-lifts-utilizers.zip",
+    "status": 200,
+    "bytes": "1169219"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-seat-lifts-access-group.zip",
+    "status": 200,
+    "bytes": "1170660"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-seat-lifts-utilizers.zip",
+    "status": 200,
+    "bytes": "1160466"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-standard-wheelchairs-access-group.zip",
+    "status": 200,
+    "bytes": "1172435"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-standard-wheelchairs-utilizers.zip",
+    "status": 200,
+    "bytes": "1172317"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-support-surfaces-access-group.zip",
+    "status": 200,
+    "bytes": "1171080"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-support-surfaces-utilizers.zip",
+    "status": 200,
+    "bytes": "1170374"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-tens-access-group.zip",
+    "status": 200,
+    "bytes": "1169591"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-tens-utilizers.zip",
+    "status": 200,
+    "bytes": "1157984"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-walkers-access-group.zip",
+    "status": 200,
+    "bytes": "1171753"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-walkers-utilizers.zip",
+    "status": 200,
+    "bytes": "1170140"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-icd9-codebook.zip",
+    "status": 200,
+    "bytes": "61081"
+  },
+  {
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposcompetitivebid/downloads/dme-icd10-codebook.zip",
+    "status": 200,
+    "bytes": "204042",
+    "sha256": "696e03f591168fd9728f9121ba1a2f2de6553c1160a28b8b54ca80e02a2a726f",
+    "actual_bytes": 204042,
+    "members": [
+      {
+        "name": "Access_Groups_ICD10_Codebook.xlsx",
+        "bytes": 173987
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/TENS Access Group.csv",
+        "bytes": 8376
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Nebulizers Access Group.csv",
+        "bytes": 1693
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Seat Lifts Access Group.csv",
+        "bytes": 52855
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Patient Lifts Access Group.csv",
+        "bytes": 21290
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Commode Chairs Access Group.csv",
+        "bytes": 126949
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/CPAP RADs Access Group.csv",
+        "bytes": 497
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Walkers Access Group.csv",
+        "bytes": 40930
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Standard Wheelchairs Access Group.csv",
+        "bytes": 186342
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Oxygen Access Group.csv",
+        "bytes": 3168
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Hospital Beds Access Group.csv",
+        "bytes": 39637
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Support Surfaces Access Group.csv",
+        "bytes": 6311
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Diabetes Access Group.csv",
+        "bytes": 51900
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/Enteral Nutrients Access Group.csv",
+        "bytes": 1746
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/NPWT Access Group.csv",
+        "bytes": 19292
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/OTS Back Braces Access Group.csv",
+        "bytes": 479
+      },
+      {
+        "name": "Access_Groups_ICD10_Codebook/OTS Knee Braces Access Group.csv",
+        "bytes": 1091
+      }
+    ]
+  },
+  {
+    "url": "https://www.cms.gov/files/zip/dmepos-cb-archive.zip",
+    "status": 200,
+    "bytes": "96472629"
+  }
+]

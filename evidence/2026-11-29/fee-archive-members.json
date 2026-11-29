@@ -1,0 +1,109 @@
+{
+  "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+  "sha256": "6b39ba518cb8c1e7f9623a71352e577354fa4f6d04f09775e827233e6a350e47",
+  "bytes": 4586361,
+  "members": [
+    {
+      "name": "Former CBA Fee Schedule File - OCT2026.txt",
+      "bytes": 527978,
+      "compressed_bytes": 176309,
+      "prefix": "\"Durable Medical Equipment,\"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r\"Prosthetics, Orthotics, and Supplies\"\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r(DMEPOS)\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\rOctober 2026 Former CBA Fee Schedule\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\rNote:  the CBA labels are the short CBA names.  Please refer to the Former CBA Zip Code file for the full CBA names.\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t"
+    },
+    {
+      "name": "Former CBA Fee Schedule File - OCT2026.xlsx",
+      "bytes": 515348,
+      "compressed_bytes": 511568,
+      "prefix": null
+    },
+    {
+      "name": "Former CBA National Mail-Order DTS Fee Schedule - OCT2026.csv",
+      "bytes": 1158,
+      "compressed_bytes": 561,
+      "prefix": "\"Durable Medical Equipment,\",,,,,,,,\r\n\"Prosthetics, Orthotics, and Supplies\",,,,,,,,\r\n(DMEPOS),,,,,,,,\r\nOctober 2026 Former CBA National Mail Order Diabetic Testing Supply Fee Schedule (National Mail-Order CBA),,,,,,,,\r\n,,,,,,,,\r\nHCPCS,Mod,Mod2,Mod3,CATG,National Mail-Order,Description,,\r\nA4233,NU,KL,,IN,0.67,Alkalin batt for glucose mon,,\r\nA4234,NU,KL,,IN,3.02,J-cell batt for glucose mon,,\r\nA4235,NU,KL,,IN,1.29,Lithium batt for glucose mon,,\r\nA4236,NU,KL,,IN,1.48,Silvr oxide batt glucose mon,,\r\nA4253,NU,KL,,IN,10.68,Blood glucose/reagent strips,,\r\nA4256,KL,,,SU,4.35,Calibrator solution/chips,,\r\nA4258,KL,,,SU,2.71,Lancet device each,,\r\nA4259,KL,,,SU,1.83,Lancets per box,,\r\n,,,,,,,,\r\n,,,,,,,,\r\n,,,,,,,,\r\n,,,,,,,,\r\n,,,,,,,,\r\nNote:  the above National mail order fee schedule amounts (KL modifier) are for payment of mail order diabetic testing,,,,,,,,\r\n\"supplies in all parts of the United States, including the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands,\",,,,,,"
+    },
+    {
+      "name": "Former CBA National Mail-Order DTS Fee Schedule - OCT2026.txt",
+      "bytes": 1135,
+      "compressed_bytes": 560,
+      "prefix": "\"Durable Medical Equipment,\"\t\t\t\t\t\t\t\t\r\"Prosthetics, Orthotics, and Supplies\"\t\t\t\t\t\t\t\t\r(DMEPOS)\t\t\t\t\t\t\t\t\rOctober 2026 Former CBA National Mail Order Diabetic Testing Supply Fee Schedule (National Mail-Order CBA)\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\rHCPCS\tMod\tMod2\tMod3\tCATG\tNational Mail-Order\tDescription\t\t\rA4233\tNU\tKL\t\tIN\t0.67\tAlkalin batt for glucose mon\t\t\rA4234\tNU\tKL\t\tIN\t3.02\tJ-cell batt for glucose mon\t\t\rA4235\tNU\tKL\t\tIN\t1.29\tLithium batt for glucose mon\t\t\rA4236\tNU\tKL\t\tIN\t1.48\tSilvr oxide batt glucose mon\t\t\rA4253\tNU\tKL\t\tIN\t10.68\tBlood glucose/reagent strips\t\t\rA4256\tKL\t\t\tSU\t4.35\tCalibrator solution/chips\t\t\rA4258\tKL\t\t\tSU\t2.71\tLancet device each\t\t\rA4259\tKL\t\t\tSU\t1.83\tLancets per box\t\t\r\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\r\t\t\t\t\t\t\t\t\rNote:  the above National mail order fee schedule amounts (KL modifier) are for payment of mail order diabetic testing\t\t\t\t\t\t\t\t\r\"supplies in all parts of the United States, including the 50 states, the District of Columbia, Puerto Rico, the U.S. Virgin Islands,\"\t\t\t\t\t\t\t\t\rGuam and the Amer"
+    },
+    {
+      "name": "Former CBA National Mail-Order DTS Fee Schedule - OCT2026.xlsx",
+      "bytes": 9121,
+      "compressed_bytes": 6661,
+      "prefix": null
+    },
+    {
+      "name": "Former CBA ZIP Code File - OCT2026.csv",
+      "bytes": 993370,
+      "compressed_bytes": 54195,
+      "prefix": "\"Durable Medical Equipment,\",,,,\r\n\"Prosthetics, Orthotics, and Supplies\",,,,\r\n(DMEPOS),,,,\r\nOctober 2026 Former CBA ZIP Codes ,,,,\r\n,,,,\r\nCBA State,CBA ZIP Code,CBA Name Short,CBA Name,Year/Qtr\r\nAL,35004,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35005,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35006,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35007,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35013,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35015,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35020,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35021,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35022,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35023,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35031,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35034,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35035,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",202604\r\nAL,35036,\"Birmingham, AL\",\"Birmingham-Hoover, AL\",2"
+    },
+    {
+      "name": "Former CBA ZIP Code File - OCT2026.txt",
+      "bytes": 977239,
+      "compressed_bytes": 54179,
+      "prefix": "\"Durable Medical Equipment,\"\t\t\t\t\r\"Prosthetics, Orthotics, and Supplies\"\t\t\t\t\r(DMEPOS)\t\t\t\t\rOctober 2026 Former CBA ZIP Codes \t\t\t\t\r\t\t\t\t\rCBA State\tCBA ZIP Code\tCBA Name Short\tCBA Name\tYear/Qtr\rAL\t35004\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35005\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35006\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35007\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35013\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35015\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35020\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35021\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35022\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35023\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35031\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35034\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35035\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35036\t\"Birmingham, AL\"\t\"Birmingham-Hoover, AL\"\t202604\rAL\t35038\t\"Bir"
+    },
+    {
+      "name": "Former CBA ZIP Code File - OCT2026.xlsx",
+      "bytes": 443673,
+      "compressed_bytes": 294976,
+      "prefix": null
+    },
+    {
+      "name": "DMEPOS_OCT.xlsx",
+      "bytes": 1406695,
+      "compressed_bytes": 1093756,
+      "prefix": null
+    },
+    {
+      "name": "DMEPOS_OCT.csv",
+      "bytes": 2392323,
+      "compressed_bytes": 280904,
+      "prefix": "\"Durable Medical Equipment,\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,*** Non-continental areas ***,,,,\r\n\"Prosthetics, Orthotics, and Supplies\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,(Not subject to ceiling and floor),,,,\r\n(DMEPOS),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\nOctober 2026 Fee Schedule,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\nHCPCS,Mod,Mod2,JURIS,CATG,Ceiling,Floor,AL (NR),AL (R),AR (NR),AR (R),AZ (NR),AZ (R),CA (NR),CA (R),CO (NR),CO (R),CT (NR),CT (R),DC (NR),DC (R),DE "
+    },
+    {
+      "name": "DMEPOS_OCT.txt",
+      "bytes": 20814054,
+      "compressed_bytes": 1268921,
+      "prefix": "2026~A4216~  ~  ~J~OS~A~00~AK     ~000000.52~000000.63~000000.54~000000.99~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~AL     ~000000.34~000000.63~000000.54~000000.58~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~AR     ~000000.62~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~AZ     ~000000.35~000000.63~000000.54~000000.62~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~CA     ~000000.51~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~CO     ~000000.36~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~CT     ~000000.57~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~DC     ~000000.41~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2026~A4216~  ~  ~J~OS~A~00~DE     ~000000.41~000000.63~000000.54~000000.63~0~0~ ~Sterile water/saline, 10 ml \r\n2"
+    },
+    {
+      "name": "DME Rural Zip Code Quarter 4 2026.csv",
+      "bytes": 270457,
+      "compressed_bytes": 38118,
+      "prefix": "STATE,DMEPOS RURAL ZIP CODE,YEAR/QTR\r\nMA,01223,202604\r\nMA,02535,202604\r\nMA,02539,202604\r\nMA,02552,202604\r\nMA,02554,202604\r\nMA,02557,202604\r\nMA,02564,202604\r\nMA,02568,202604\r\nMA,02575,202604\r\nMA,02584,202604\r\nMA,02713,202604\r\nNH,03046,202604\r\nNH,03106,202604\r\nNH,03215,202604\r\nNH,03216,202604\r\nNH,03217,202604\r\nNH,03218,202604\r\nNH,03220,202604\r\nNH,03221,202604\r\nNH,03222,202604\r\nNH,03223,202604\r\nNH,03224,202604\r\nNH,03225,202604\r\nNH,03226,202604\r\nNH,03227,202604\r\nNH,03229,202604\r\nNH,03230,202604\r\nNH,03231,202604\r\nNH,03233,202604\r\nNH,03234,202604\r\nNH,03235,202604\r\nNH,03237,202604\r\nNH,03238,202604\r\nNH,03240,202604\r\nNH,03241,202604\r\nNH,03242,202604\r\nNH,03243,202604\r\nNH,03245,202604\r\nNH,03246,202604\r\nNH,03247,202604\r\nNH,03249,202604\r\nNH,03251,202604\r\nNH,03252,202604\r\nNH,03253,202604\r\nNH,03254,202604\r\nNH,03255,202604\r\nNH,03256,202604\r\nNH,03257,202604\r\nNH,03258,202604\r\nNH,03259,202604\r\nNH,03260,202604\r\nNH,03262,202604\r\nNH,03263,202604\r\nNH,03264,202604\r\nNH,03266,202604\r\nNH,03268,202604\r\nNH,03269,2"
+    },
+    {
+      "name": "DME Rural Zip Code Quarter 4 2026.txt",
+      "bytes": 254548,
+      "compressed_bytes": 37740,
+      "prefix": "STATE\tDMEPOS RURAL ZIP CODE\tYEAR/QTR\rMA\t01223\t202604\rMA\t02535\t202604\rMA\t02539\t202604\rMA\t02552\t202604\rMA\t02554\t202604\rMA\t02557\t202604\rMA\t02564\t202604\rMA\t02568\t202604\rMA\t02575\t202604\rMA\t02584\t202604\rMA\t02713\t202604\rNH\t03046\t202604\rNH\t03106\t202604\rNH\t03215\t202604\rNH\t03216\t202604\rNH\t03217\t202604\rNH\t03218\t202604\rNH\t03220\t202604\rNH\t03221\t202604\rNH\t03222\t202604\rNH\t03223\t202604\rNH\t03224\t202604\rNH\t03225\t202604\rNH\t03226\t202604\rNH\t03227\t202604\rNH\t03229\t202604\rNH\t03230\t202604\rNH\t03231\t202604\rNH\t03233\t202604\rNH\t03234\t202604\rNH\t03235\t202604\rNH\t03237\t202604\rNH\t03238\t202604\rNH\t03240\t202604\rNH\t03241\t202604\rNH\t03242\t202604\rNH\t03243\t202604\rNH\t03245\t202604\rNH\t03246\t202604\rNH\t03247\t202604\rNH\t03249\t202604\rNH\t03251\t202604\rNH\t03252\t202604\rNH\t03253\t202604\rNH\t03254\t202604\rNH\t03255\t202604\rNH\t03256\t202604\rNH\t03257\t202604\rNH\t03258\t202604\rNH\t03259\t202604\rNH\t03260\t202604\rNH\t03262\t202604\rNH\t03263\t202604\rNH\t03264\t202604\rNH\t03266\t202604\rNH\t03268\t202604\rNH\t03269\t202604\rNH\t03272\t202604\rNH\t03273\t202604\rNH\t03275\t202604\rNH\t"
+    },
+    {
+      "name": "DME Rural Zip Code Quarter 4 2026.xlsx",
+      "bytes": 312364,
+      "compressed_bytes": 206457,
+      "prefix": null
+    },
+    {
+      "name": "DMEBACK 2026.pdf",
+      "bytes": 192365,
+      "compressed_bytes": 178994,
+      "prefix": null
+    },
+    {
+      "name": "DMEREAD 2026.pdf",
+      "bytes": 230146,
+      "compressed_bytes": 202415,
+      "prefix": null
+    },
+    {
+      "name": "Former CBA Fee Schedule File - OCT2026.csv",
+      "bytes": 528603,
+      "compressed_bytes": 176283,
+      "prefix": "\"Durable Medical Equipment,\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n\"Prosthetics, Orthotics, and Supplies\",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n(DMEPOS),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\nOctober 2026 Former CBA Fee Schedule,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,\r\nNote:  the CBA labels are the short CBA names.  Please refer to the Former CBA Zip Code file for the full CBA names.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,"
+    }
+  ]
+}

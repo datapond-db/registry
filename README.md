@@ -62,7 +62,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cbp](https://github.com/ian-nason/cbp-database) | 51,345,742 | 8 | 1.600 GiB | 2000-2026 | 2026-09-15 | Deportation Data Project (CBP FOIA releases) |
 | [ussc](https://github.com/ian-nason/ussc-database) | 13,962,089 | 9 | 0.700 GiB | FY2002-FY2025 | 2026-09-16 | U.S. Sentencing Commission |
 | [cook-sao](https://github.com/ian-nason/cook-sao-database) | 3,171,690 | 5 | 0.400 GiB | 2011-2024 | 2026-09-15 | Cook County State's Attorney's Office (county open-data portal) |
-| [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 37,807 | 6 | 0.003 GiB | 1789-2026 | 2026-11-16 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
+| [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 37,832 | 6 | 0.003 GiB | 1789-2026 | 2026-11-26 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
 | [scdb](https://github.com/ian-nason/scdb-database) | 677,452 | 9 | 0.100 GiB | 1791-2026 | 2026-09-15 | The Supreme Court Database (Washington University in St. Louis) |
 | [open-policing](https://github.com/ian-nason/open-policing-database) | 230,002,705 | 2 | 8.100 GiB | 2000-2020 | 2026-09-16 | Stanford Open Policing Project |
 | [courtlistener](https://github.com/ian-nason/courtlistener-database) | 2,277,934 | 20 | 3.028 GiB | 2026-09-30 snapshot; disclosure reports 1987-2022; other tables vary | 2026-10-18 | Free Law Project (CourtListener bulk data) |

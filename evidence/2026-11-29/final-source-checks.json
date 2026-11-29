@@ -1,0 +1,23 @@
+[
+  {
+    "id": "medicaid-payload",
+    "url": "https://download.medicaid.gov/data/pi-dataset-october-2026-release.csv",
+    "bytes": 4528149,
+    "sha256": "ff5f49d7f01b620b6ac1f3e93fff6e453266471391948cd5a4efada800cfdb06",
+    "status": "retrieved"
+  },
+  {
+    "id": "cms-dme-news",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/durable-medical-equipment-prosthetic-devices-prosthetics-orthotics-supplies/dmepos-news-announcements",
+    "bytes": 293263,
+    "sha256": "fc7cc17479171070ccd179b4b6b21cef1a95102d244190d1f3425ec2cf25a3f8",
+    "status": "retrieved"
+  },
+  {
+    "id": "cms-dme-conditions",
+    "url": "https://www.cms.gov/data-research/monitoring-programs/medicare-fee-service-compliance-programs/medical-review-and-education/master-list-dmepos-items-potentially-subject-conditions-payment",
+    "bytes": 1039091,
+    "sha256": "3b2bb684094d74eca5db2e1e22892bf8f7819c57989d751e44e868fd71c62c76",
+    "status": "retrieved"
+  }
+]

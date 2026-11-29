@@ -1,0 +1,72 @@
+[
+  {
+    "id": "fjc-source-judges",
+    "url": "https://www.fjc.gov/sites/default/files/history/judges.csv",
+    "bytes": 5461219,
+    "sha256": "bc7a19fd4a355fa4e1faf282a2701c18d346c6bb91d58c8e9cea3f421b7e426e",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-demographics",
+    "url": "https://www.fjc.gov/sites/default/files/history/demographics.csv",
+    "bytes": 492674,
+    "sha256": "d606e33ebf06a3ac1d0352259ccc579de9f2046e2b010c7c4ee830ad31184fff",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-education",
+    "url": "https://www.fjc.gov/sites/default/files/history/education.csv",
+    "bytes": 682603,
+    "sha256": "84c2188a96471344370fc46c85388f3ee4ff5d95e648ee05b40592d3b853265b",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-federal-judicial-service",
+    "url": "https://www.fjc.gov/sites/default/files/history/federal-judicial-service.csv",
+    "bytes": 1640894,
+    "sha256": "6aaf36c18035ac029ee27fff187b898247d7340b4e4d85aa82a6e76ae8b016bb",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-other-federal-judicial-service",
+    "url": "https://www.fjc.gov/sites/default/files/history/other-federal-judicial-service.csv",
+    "bytes": 142681,
+    "sha256": "9939dd8fc63a9389615c9c27bc31744a22f9bf9895438c5cc978c3d3c3715be8",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-other-nominations-recess",
+    "url": "https://www.fjc.gov/sites/default/files/history/other-nominations-recess.csv",
+    "bytes": 119012,
+    "sha256": "cc4832c17fda4bcfd528b2d0d5da255b81f1b3105f981b573b8ff419f71745b8",
+    "status": "retrieved"
+  },
+  {
+    "id": "fjc-source-professional-career",
+    "url": "https://www.fjc.gov/sites/default/files/history/professional-career.csv",
+    "bytes": 1958539,
+    "sha256": "234f84e2a57a180f9f9c1303c978ae21f4fe6a45908ce05a2086c5171e575130",
+    "status": "retrieved"
+  },
+  {
+    "id": "medicaid-meta",
+    "url": "https://data.medicaid.gov/api/1/metastore/schemas/dataset/items/6165f45b-ca93-5bb5-9d06-db29c692a360",
+    "bytes": 2163,
+    "sha256": "f41d20f8faa6488d4f7db27d9597c6c2ed397e7bc72b9b95a23b6d6a6c22d40f",
+    "status": "retrieved"
+  },
+  {
+    "id": "aact-snapshots",
+    "url": "https://aact.ctti-clinicaltrials.org/snapshots",
+    "bytes": 9452,
+    "sha256": "29f84e2053c8f2768d11d2fca2e8d71e1516fc91c179899cf07e1caf7d91ebb2",
+    "status": "retrieved"
+  },
+  {
+    "id": "cms-cbp-monitor",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos-competitive-bidding/health-status-monitoring",
+    "bytes": 203914,
+    "sha256": "906d2a0d8e5e8d4ebeb8357254f7011163c59a02efaa1470ff2a4ba5a6232b43",
+    "status": "retrieved"
+  }
+]

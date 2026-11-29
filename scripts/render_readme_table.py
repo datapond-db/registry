@@ -16,13 +16,11 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def fmt_rows(n):
-    return f"{n / 1e9:.2f}B" if n >= 1e9 else f"{n / 1e6:.1f}M" if n >= 1e6 else f"{n / 1e3:.1f}K"
+    return f"{n:,}"
 
 
 def fmt_size(gib):
-    if gib < 1 and gib != round(gib, 1):
-        return f"{gib * 1024:.1f} MiB"
-    return f"{gib:.1f} GiB" if gib < 1 else f"{gib:.2f} GiB"
+    return f"{gib:.3f} GiB"
 
 
 def render(reg):

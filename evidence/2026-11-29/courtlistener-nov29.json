@@ -1,0 +1,375 @@
+{
+  "checked_utc": "2026-11-29T20:11:07.841099+00:00",
+  "objects": 1111,
+  "complete_listing": true,
+  "comparisons": [
+    {
+      "table": "people-db-retention-events",
+      "previous": {
+        "Key": "bulk-data/people-db-retention-events-2026-09-30.csv.bz2",
+        "Size": "118",
+        "ETag": "\"214b529dc538d2960453ae55cb287aa0\"",
+        "LastModified": "2026-09-30T20:31:16.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-retention-events-2026-09-30.csv.bz2",
+        "Size": "118",
+        "ETag": "\"214b529dc538d2960453ae55cb287aa0\"",
+        "LastModified": "2026-09-30T20:31:16.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "search_opinion_joined_by",
+      "previous": {
+        "Key": "bulk-data/search_opinion_joined_by-2026-09-30.csv.bz2",
+        "Size": "6184",
+        "ETag": "\"4a4f5ad599131539fdde988be308b97b\"",
+        "LastModified": "2026-09-30T20:20:58.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/search_opinion_joined_by-2026-09-30.csv.bz2",
+        "Size": "6184",
+        "ETag": "\"4a4f5ad599131539fdde988be308b97b\"",
+        "LastModified": "2026-09-30T20:20:58.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "courthouses",
+      "previous": {
+        "Key": "bulk-data/courthouses-2026-09-30.csv.bz2",
+        "Size": "17268",
+        "ETag": "\"7986edd8f9b0d6bbd13166e640e824d5\"",
+        "LastModified": "2026-09-30T20:20:59.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/courthouses-2026-09-30.csv.bz2",
+        "Size": "17268",
+        "ETag": "\"7986edd8f9b0d6bbd13166e640e824d5\"",
+        "LastModified": "2026-09-30T20:20:59.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "load-bulk-data",
+      "previous": {
+        "Key": "bulk-data/load-bulk-data-2026-09-30.sh",
+        "Size": "18610",
+        "ETag": "\"12ec8449a77db2b26c911c7401426cec\"",
+        "LastModified": "2026-09-30T20:33:19.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/load-bulk-data-2026-09-30.sh",
+        "Size": "18610",
+        "ETag": "\"12ec8449a77db2b26c911c7401426cec\"",
+        "LastModified": "2026-09-30T20:33:19.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-races",
+      "previous": {
+        "Key": "bulk-data/people-db-races-2026-09-30.csv.bz2",
+        "Size": "25734",
+        "ETag": "\"ff37d653a1d6ab9f394583e47af5dd2b\"",
+        "LastModified": "2026-09-30T20:31:18.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-races-2026-09-30.csv.bz2",
+        "Size": "25734",
+        "ETag": "\"ff37d653a1d6ab9f394583e47af5dd2b\"",
+        "LastModified": "2026-09-30T20:31:18.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-schools",
+      "previous": {
+        "Key": "bulk-data/people-db-schools-2026-09-30.csv.bz2",
+        "Size": "65991",
+        "ETag": "\"7b84eaef72db877caad7e035cf331730\"",
+        "LastModified": "2026-09-30T09:00:24.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-schools-2026-09-30.csv.bz2",
+        "Size": "65991",
+        "ETag": "\"7b84eaef72db877caad7e035cf331730\"",
+        "LastModified": "2026-09-30T09:00:24.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-gifts",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-gifts-2026-09-30.csv.bz2",
+        "Size": "68178",
+        "ETag": "\"24f9d6b3c2d3668cc18c3806a3fba3b5\"",
+        "LastModified": "2026-09-30T20:31:47.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-gifts-2026-09-30.csv.bz2",
+        "Size": "68178",
+        "ETag": "\"24f9d6b3c2d3668cc18c3806a3fba3b5\"",
+        "LastModified": "2026-09-30T20:31:47.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "courts",
+      "previous": {
+        "Key": "bulk-data/courts-2026-09-30.csv.bz2",
+        "Size": "81226",
+        "ETag": "\"3408dd2c7196d565d2ac2cc06f7f830b\"",
+        "LastModified": "2026-09-30T09:00:24.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/courts-2026-09-30.csv.bz2",
+        "Size": "81226",
+        "ETag": "\"3408dd2c7196d565d2ac2cc06f7f830b\"",
+        "LastModified": "2026-09-30T09:00:24.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-political-affiliations",
+      "previous": {
+        "Key": "bulk-data/people-db-political-affiliations-2026-09-30.csv.bz2",
+        "Size": "130643",
+        "ETag": "\"996fcaf4ab32366ffcbb1ff60183f132\"",
+        "LastModified": "2026-09-30T20:31:17.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-political-affiliations-2026-09-30.csv.bz2",
+        "Size": "130643",
+        "ETag": "\"996fcaf4ab32366ffcbb1ff60183f132\"",
+        "LastModified": "2026-09-30T20:31:17.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-educations",
+      "previous": {
+        "Key": "bulk-data/people-db-educations-2026-09-30.csv.bz2",
+        "Size": "213281",
+        "ETag": "\"3432b5f244b92322c22816f0a78a9db8\"",
+        "LastModified": "2026-09-30T20:31:17.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-educations-2026-09-30.csv.bz2",
+        "Size": "213281",
+        "ETag": "\"3432b5f244b92322c22816f0a78a9db8\"",
+        "LastModified": "2026-09-30T20:31:17.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-agreements",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-agreements-2026-09-30.csv.bz2",
+        "Size": "318103",
+        "ETag": "\"90fe064ff8a1b8748d0b97f5a4d19c08\"",
+        "LastModified": "2026-09-30T20:31:44.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-agreements-2026-09-30.csv.bz2",
+        "Size": "318103",
+        "ETag": "\"90fe064ff8a1b8748d0b97f5a4d19c08\"",
+        "LastModified": "2026-09-30T20:31:44.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-debts",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-debts-2026-09-30.csv.bz2",
+        "Size": "393432",
+        "ETag": "\"7e9bdc4bd967e01b50d6b7eb65a13ec6\"",
+        "LastModified": "2026-09-30T20:31:48.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-debts-2026-09-30.csv.bz2",
+        "Size": "393432",
+        "ETag": "\"7e9bdc4bd967e01b50d6b7eb65a13ec6\"",
+        "LastModified": "2026-09-30T20:31:48.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-non-investment-income",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-non-investment-income-2026-09-30.csv.bz2",
+        "Size": "441242",
+        "ETag": "\"006777feca07c988eaa85b1c48929ae6\"",
+        "LastModified": "2026-09-30T20:31:45.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-non-investment-income-2026-09-30.csv.bz2",
+        "Size": "441242",
+        "ETag": "\"006777feca07c988eaa85b1c48929ae6\"",
+        "LastModified": "2026-09-30T20:31:45.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-people",
+      "previous": {
+        "Key": "bulk-data/people-db-people-2026-09-30.csv.bz2",
+        "Size": "456021",
+        "ETag": "\"ef9693f7775e16c49eb70b11df84a260\"",
+        "LastModified": "2026-09-30T09:00:22.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-people-2026-09-30.csv.bz2",
+        "Size": "456021",
+        "ETag": "\"ef9693f7775e16c49eb70b11df84a260\"",
+        "LastModified": "2026-09-30T09:00:22.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-spousal-income",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-spousal-income-2026-09-30.csv.bz2",
+        "Size": "515573",
+        "ETag": "\"fffadfc603192ccab2722109dd79e6ce\"",
+        "LastModified": "2026-09-30T20:31:46.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-spousal-income-2026-09-30.csv.bz2",
+        "Size": "515573",
+        "ETag": "\"fffadfc603192ccab2722109dd79e6ce\"",
+        "LastModified": "2026-09-30T20:31:46.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "schema",
+      "previous": {
+        "Key": "bulk-data/schema-2026-09-30.sql",
+        "Size": "555339",
+        "ETag": "\"2490469f496949d8d3e32e85fefd5408\"",
+        "LastModified": "2026-09-30T20:33:19.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/schema-2026-09-30.sql",
+        "Size": "555339",
+        "ETag": "\"2490469f496949d8d3e32e85fefd5408\"",
+        "LastModified": "2026-09-30T20:33:19.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-positions",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-positions-2026-09-30.csv.bz2",
+        "Size": "915384",
+        "ETag": "\"5fe455404a72fe09be319146b25aba8b\"",
+        "LastModified": "2026-09-30T20:31:44.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-positions-2026-09-30.csv.bz2",
+        "Size": "915384",
+        "ETag": "\"5fe455404a72fe09be319146b25aba8b\"",
+        "LastModified": "2026-09-30T20:31:44.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "people-db-positions",
+      "previous": {
+        "Key": "bulk-data/people-db-positions-2026-09-30.csv.bz2",
+        "Size": "1047222",
+        "ETag": "\"027382845576435e1a0488c0bcdc9dea\"",
+        "LastModified": "2026-09-30T09:00:25.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/people-db-positions-2026-09-30.csv.bz2",
+        "Size": "1047222",
+        "ETag": "\"027382845576435e1a0488c0bcdc9dea\"",
+        "LastModified": "2026-09-30T09:00:25.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures-reimbursements",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-reimbursements-2026-09-30.csv.bz2",
+        "Size": "1138508",
+        "ETag": "\"4bea44b8e1a1c8aee9ec365c4cc9cb53\"",
+        "LastModified": "2026-09-30T20:31:47.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-reimbursements-2026-09-30.csv.bz2",
+        "Size": "1138508",
+        "ETag": "\"4bea44b8e1a1c8aee9ec365c4cc9cb53\"",
+        "LastModified": "2026-09-30T20:31:47.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "search_opinioncluster_panel",
+      "previous": {
+        "Key": "bulk-data/search_opinioncluster_panel-2026-09-30.csv.bz2",
+        "Size": "4965939",
+        "ETag": "\"8369acf2ffce4ec2fceacd53d22a9f68\"",
+        "LastModified": "2026-09-30T09:55:19.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/search_opinioncluster_panel-2026-09-30.csv.bz2",
+        "Size": "4965939",
+        "ETag": "\"8369acf2ffce4ec2fceacd53d22a9f68\"",
+        "LastModified": "2026-09-30T09:55:19.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "financial-disclosures",
+      "previous": {
+        "Key": "bulk-data/financial-disclosures-2026-09-30.csv.bz2",
+        "Size": "5635744",
+        "ETag": "\"77545d9ccc418a8ccf5228ca41f24785\"",
+        "LastModified": "2026-09-30T20:31:20.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/financial-disclosures-2026-09-30.csv.bz2",
+        "Size": "5635744",
+        "ETag": "\"77545d9ccc418a8ccf5228ca41f24785\"",
+        "LastModified": "2026-09-30T20:31:20.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "originating-court-information",
+      "previous": {
+        "Key": "bulk-data/originating-court-information-2026-09-30.csv.bz2",
+        "Size": "22541446",
+        "ETag": "\"29334f556957e144e62e2b8b8135fb9a-3\"",
+        "LastModified": "2026-09-30T09:03:33.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/originating-court-information-2026-09-30.csv.bz2",
+        "Size": "22541446",
+        "ETag": "\"29334f556957e144e62e2b8b8135fb9a-3\"",
+        "LastModified": "2026-09-30T09:03:33.000Z"
+      },
+      "unchanged": true
+    },
+    {
+      "table": "oral-arguments",
+      "previous": {
+        "Key": "bulk-data/oral-arguments-2026-09-30.csv.bz2",
+        "Size": "691880446",
+        "ETag": "\"6d6eb546178d83ac9e2e902dc9b1a5dd-83\"",
+        "LastModified": "2026-09-30T20:27:55.000Z"
+      },
+      "current": {
+        "Key": "bulk-data/oral-arguments-2026-09-30.csv.bz2",
+        "Size": "691880446",
+        "ETag": "\"6d6eb546178d83ac9e2e902dc9b1a5dd-83\"",
+        "LastModified": "2026-09-30T20:27:55.000Z"
+      },
+      "unchanged": true
+    }
+  ]
+}

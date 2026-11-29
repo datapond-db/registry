@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "counts": {
+    "judges": 4080,
+    "federal_judicial_service": 4782,
+    "education": 8165,
+    "professional_career": 19349,
+    "other_federal_judicial_service": 619,
+    "other_nominations_recess": 837
+  },
+  "example": [
+    [
+      "Jimmy Carter",
+      1,
+      null
+    ],
+    [
+      "Ronald Reagan",
+      387,
+      57.0
+    ],
+    [
+      "George H.W. Bush",
+      194,
+      99.0
+    ],
+    [
+      "William J. Clinton",
+      383,
+      124.0
+    ],
+    [
+      "George W. Bush",
+      328,
+      141.0
+    ],
+    [
+      "Barack Obama",
+      330,
+      176.0
+    ],
+    [
+      "Donald J. Trump",
+      299,
+      142.0
+    ],
+    [
+      "Joseph R. Biden",
+      235,
+      117.0
+    ]
+  ]
+}

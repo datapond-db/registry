@@ -1,0 +1,1382 @@
+[
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/dfe7f0f8-54d6-4d6f-8c2a-6218635ee22e/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2013-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/dfe7f0f8-54d6-4d6f-8c2a-6218635ee22e/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2013-01-01",
+        "endDate": "2013-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2013-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2020-01/CPS_MDCR_PHYSSUPP_ALL_2.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/dfe7f0f8-54d6-4d6f-8c2a-6218635ee22e",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2013-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2013-01-01",
+            "endDate": "2013-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/ab8042f4-ea13-447d-8e5b-0dc0d9d3edb5/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2014-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/ab8042f4-ea13-447d-8e5b-0dc0d9d3edb5/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2014-01-01",
+        "endDate": "2014-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2014-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2020-01/CPS_MDCR_PHYSSUPP_ALL_1.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/ab8042f4-ea13-447d-8e5b-0dc0d9d3edb5",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2014-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2014-01-01",
+            "endDate": "2014-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/cd1ecf00-8621-4b3a-9435-e69fb943e057/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2015-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/cd1ecf00-8621-4b3a-9435-e69fb943e057/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2015-01-01",
+        "endDate": "2015-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2015-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2020-01/CPS_MDCR_PHYSSUPP_ALL_0.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/cd1ecf00-8621-4b3a-9435-e69fb943e057",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2015-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2015-01-01",
+            "endDate": "2015-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/496b3740-9905-488a-811f-02f94bb31309/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2016-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/496b3740-9905-488a-811f-02f94bb31309/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2016-01-01",
+        "endDate": "2016-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2016-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2020-01/CPS_MDCR_PHYSSUPP_ALL.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/496b3740-9905-488a-811f-02f94bb31309",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2016-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2016-01-01",
+            "endDate": "2016-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/383f1b16-7f3f-48ea-925c-acec7be852be/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2017-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/383f1b16-7f3f-48ea-925c-acec7be852be/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2017-01-01",
+        "endDate": "2017-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2017-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2019-12/CPS_MDCR_PHYSSUPP_2017.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/383f1b16-7f3f-48ea-925c-acec7be852be",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2017-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2017-01-01",
+            "endDate": "2017-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/4ddca1da-90fe-46b3-941a-3bcf5fd1a4f0/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2018-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/4ddca1da-90fe-46b3-941a-3bcf5fd1a4f0/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2018-01-01",
+        "endDate": "2018-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2018-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2020-11/CPS%20MDCR%20TOTAL%20PHYSSUPP%202018.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/4ddca1da-90fe-46b3-941a-3bcf5fd1a4f0",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2018-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2018-01-01",
+            "endDate": "2018-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/607d4bd1-d917-4f1a-a81c-f2ae5f90c811/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2019-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/607d4bd1-d917-4f1a-a81c-f2ae5f90c811/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2019-01-01",
+        "endDate": "2019-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2019-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2021-01/CPS_MDCR_PHYSSUPP_1-7.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/607d4bd1-d917-4f1a-a81c-f2ae5f90c811",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2019-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2019-01-01",
+            "endDate": "2019-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/c5026194-3e62-4b4b-8a25-8bd529d627f7/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2020-12-31",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/c5026194-3e62-4b4b-8a25-8bd529d627f7/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-05-14",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2020-01-01",
+        "endDate": "2020-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2020-12-31 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2022-02/CPS%20MDCR%20PHYSSUPP%202020.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/c5026194-3e62-4b4b-8a25-8bd529d627f7",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2020-12-31",
+        "modified": "2025-05-14",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2020-01-01",
+            "endDate": "2020-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/91f9ad99-ffc7-4b0c-9e27-2fd9d7434dc4/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2021-01-01",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/91f9ad99-ffc7-4b0c-9e27-2fd9d7434dc4/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2025-12-08",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2021-01-01",
+        "endDate": "2021-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2021-01-01 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2023-02/CPS%20MDCR%20PHYSSUPP%202021.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/91f9ad99-ffc7-4b0c-9e27-2fd9d7434dc4",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2021-01-01",
+        "modified": "2025-12-08",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2021-01-01",
+            "endDate": "2021-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/424dd26f-08ee-4c66-91de-1a61bf98a891/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2022-01-01",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/424dd26f-08ee-4c66-91de-1a61bf98a891/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2026-01-30",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2022-01-01",
+        "endDate": "2022-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2022-01-01 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2026-10/d43b2ae3-8a14-488a-a25c-7e43f880f27a/MDCR%20PHYSSUPP_CPS10UPS_2022.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/424dd26f-08ee-4c66-91de-1a61bf98a891",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2022-01-01",
+        "modified": "2026-01-30",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2022-01-01",
+            "endDate": "2022-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/17360514-ed0a-49f2-8347-d476ab8d0ece/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2023-01-01",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/17360514-ed0a-49f2-8347-d476ab8d0ece/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2026-01-30",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2023-01-01",
+        "endDate": "2023-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2023-01-01 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2026-10/f8a0d8fc-0b88-4aad-81b8-6357a35bc942/MDCR%20PHYSSUPP_CPS10UPS_2023.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/17360514-ed0a-49f2-8347-d476ab8d0ece",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2023-01-01",
+        "modified": "2026-01-30",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2023-01-01",
+            "endDate": "2023-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  },
+  {
+    "@id": "https://data.cms.gov/data-api/v1/dataset/a96c1476-daee-4999-9329-0853342c19d8/data-viewer",
+    "@type": "Dataset",
+    "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2024-01-01",
+    "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Office of Enterprise Data and Analytics (OEDA)",
+      "subOrganizationOf": [
+        {
+          "@type": "Organization",
+          "name": "Centers for Medicare and Medicaid Services (CMS)"
+        }
+      ]
+    },
+    "contactPoint": {
+      "@type": "Kind",
+      "fn": "IPAG Data Products - OEDA",
+      "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+    },
+    "identifier": "https://data.cms.gov/data-api/v1/dataset/a96c1476-daee-4999-9329-0853342c19d8/data-viewer",
+    "accessRights": "public",
+    "sourceSite": "data.cms.gov",
+    "sourceCatalog": "https://data.cms.gov/data.json",
+    "modified": "2026-09-30",
+    "language": [
+      "en"
+    ],
+    "temporal": [
+      {
+        "@type": "PeriodOfTime",
+        "startDate": "2024-01-01",
+        "endDate": "2024-12-31"
+      }
+    ],
+    "landingPage": {
+      "@type": "Document",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+      "accessURL": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-service-type-reports/cms-program-statistics-medicare-physician-non-physician-practitioner-supplier"
+    },
+    "describedBy": {
+      "@type": "Distribution",
+      "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2024-01-01 data dictionary",
+      "downloadURL": "https://data.cms.gov/resources/cms-program-statistics-glossary"
+    },
+    "keyword": [
+      "National",
+      "States & Territories",
+      "Medicare",
+      "Original Medicare",
+      "Physicians & Practitioners",
+      "Medical Suppliers & Equipment",
+      "Health Care Use & Payments",
+      "Health Equity"
+    ],
+    "theme": [
+      "Medicare"
+    ],
+    "accrualPeriodicity": "annually",
+    "accessLevel": "public",
+    "bureauCode": [
+      "009:38"
+    ],
+    "programCode": [
+      "009:000"
+    ],
+    "references": [
+      "https://data.cms.gov/resources/cms-program-statistics-methodology"
+    ],
+    "distribution": [
+      {
+        "@type": "Distribution",
+        "downloadURL": "https://data.cms.gov/sites/default/files/2026-10/ff007769-df8c-4f73-a71a-c641b281541c/MDCR%20PHYSSUPP_CPS10UPS_2024.zip",
+        "mediaType": "application/zip",
+        "format": "ZIP",
+        "resourcesAPI": "https://data.cms.gov/data-api/v1/dataset-resources/a96c1476-daee-4999-9329-0853342c19d8",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier : 2024-01-01",
+        "modified": "2026-09-30",
+        "temporal": [
+          {
+            "@type": "PeriodOfTime",
+            "startDate": "2024-01-01",
+            "endDate": "2024-12-31"
+          }
+        ],
+        "license": "https://www.usa.gov/government-works"
+      }
+    ],
+    "inSeries": [
+      {
+        "@id": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data",
+        "@type": "DatasetSeries",
+        "title": "CMS Program Statistics - Medicare Physician, Non-Physician Practitioner & Supplier",
+        "description": "The CMS Program Statistics - Medicare Physician, Non-Physician Practitioner and Supplier tables provide use and payment data for physicians, other practitioners, limited-licensed practitioners, and durable medical equipment, prosthetic, and orthotic (DMEPOS) suppliers. For additional information on enrollment, providers, and Medicare use and payment, visit the CMS Program Statistics page. Below is the list of tables: MDCR PHYSSUPP 1. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Type of Entitlement, Yearly Trend MDCR PHYSSUPP 2. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Demographic Characteristics and Medicare-Medicaid Enrollment Status MDCR PHYSSUPP 3. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, Cost Sharing, and Balance Billing for Original Medicare Beneficiaries, by Area of Residence MDCR PHYSSUPP 4. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Type of Service MDCR PHYSSUPP 5. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Place of Service MDCR PHYSSUPP 6. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization, Program Payments, and Balance Billing for Original Medicare Beneficiaries, by Physician Specialty MDCR PHYSSUPP 7. Medicare Physicians, Non-Physician Practitioners, and Suppliers: Utilization and Program Payments for Original Medicare Beneficiaries, by Restructured BETOS Classification System (RBCS) Category and Subcategory (for data year 2022 and onward) and by BETOS Classification (for data years 2013 \u2013 2021)",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Office of Enterprise Data and Analytics (OEDA)",
+          "subOrganizationOf": [
+            {
+              "@type": "Organization",
+              "name": "Centers for Medicare and Medicaid Services (CMS)"
+            }
+          ]
+        },
+        "contactPoint": [
+          {
+            "@type": "Kind",
+            "fn": "IPAG Data Products - OEDA",
+            "hasEmail": "mailto:IPAG_Data_Products@cms.hhs.gov"
+          }
+        ],
+        "identifier": "https://data.cms.gov/data-api/v1/dataset/5d40af0b-17a7-4f03-b0bb-bee1aa815d73/data"
+      }
+    ]
+  }
+]

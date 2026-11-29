@@ -1,0 +1,452 @@
+[
+  {
+    "id": "eoir",
+    "registered": "https://huggingface.co/datasets/Nason/eoir-database/resolve/5f8c627c46ae3e1f1b0ecc574b35f216e82a3ec7/eoir.duckdb",
+    "commit": "5f8c627c46ae3e1f1b0ecc574b35f216e82a3ec7",
+    "bytes": 4725420032,
+    "lfs": {
+      "size": 4725420032,
+      "sha256": "b86bfdbca2867d5859ba625f76bb51e90218b47a78676712168c4c0fea856634",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/eoir-database/resolve/5f8c627c46ae3e1f1b0ecc574b35f216e82a3ec7/eoir.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/4725420032",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "9b4958304ff62d9ae3e32022f2363995e906c00f15123aa35adcf8d2fd93d70b",
+    "status": "passed"
+  },
+  {
+    "id": "ice",
+    "registered": "https://huggingface.co/datasets/Nason/ice-database/resolve/main/ice.duckdb",
+    "commit": "fdfa9725d1777bfc1872484cda99abdd2d0bd007",
+    "bytes": 1955082240,
+    "lfs": {
+      "size": 1955082240,
+      "sha256": "2affeb1319a19c0a496465bf15e6c27aba135849950c34adb73db87c59c4971a",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ice-database/resolve/fdfa9725d1777bfc1872484cda99abdd2d0bd007/ice.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/1955082240",
+    "header": "94f2c12332905f474455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "80dd0035760149727731b3e83b7d30aeaa7e4e7c8faaac5c8bbe59bfbba6f39c",
+    "status": "passed"
+  },
+  {
+    "id": "fec",
+    "registered": "https://huggingface.co/datasets/Nason/fec-database/resolve/d8a54956e4cd989625e53b88c7b79ef0c199e2f9/fec.duckdb",
+    "commit": "d8a54956e4cd989625e53b88c7b79ef0c199e2f9",
+    "bytes": 22717673472,
+    "lfs": {
+      "size": 22717673472,
+      "sha256": "5bde1896d2d243283c87de295642cf2f6bd3ded749ba9beb9e220a89d07f0e54",
+      "pointer_size": 136
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/fec-database/resolve/d8a54956e4cd989625e53b88c7b79ef0c199e2f9/fec.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/22717673472",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "328a638aec76b0be1685737708b6e7ccb4314c1b625caf3d2ea1fb6e688b6ade",
+    "status": "passed"
+  },
+  {
+    "id": "clinicaltrials",
+    "registered": "https://huggingface.co/datasets/Nason/clinicaltrials-database/resolve/11099b0a844ca13cbe78b6e05001277e08fbbf4d/clinicaltrials.duckdb",
+    "commit": "11099b0a844ca13cbe78b6e05001277e08fbbf4d",
+    "bytes": 6300119040,
+    "lfs": {
+      "size": 6300119040,
+      "sha256": "c69dab5cd5b18b818714dce6c1227dc2d48bd491c624d0639f8811e057bd9c2b",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/clinicaltrials-database/resolve/11099b0a844ca13cbe78b6e05001277e08fbbf4d/clinicaltrials.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/6300119040",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "4688c755946126a7711cae24fb25cbe82e22e5aa0f087a0f6fe64f63f5e7798a",
+    "status": "passed"
+  },
+  {
+    "id": "cms-medicare",
+    "registered": "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/main/cms_medicare.duckdb",
+    "commit": "3607aa64074165ba509312b2b699d7c862b778de",
+    "bytes": 12963557376,
+    "lfs": {
+      "size": 12963557376,
+      "sha256": "14bae15650be4ce8dd0ae41f1018866ef3eb1497f37cd6198d031ebbcb35e76d",
+      "pointer_size": 136
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/3607aa64074165ba509312b2b699d7c862b778de/cms_medicare.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/12963557376",
+    "header": "3d0c3b027feafc2c4455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "46901b624bf654b82d06be5787f97e49d469b61956d0ae68ad6bbccadbe72dc2",
+    "status": "passed"
+  },
+  {
+    "id": "openpayments",
+    "registered": "https://huggingface.co/datasets/Nason/openpayments-database/resolve/main/openpayments.duckdb",
+    "commit": "0873042a8c70fbfb229551043150619e7cbb7925",
+    "bytes": 17460113408,
+    "lfs": {
+      "size": 17460113408,
+      "sha256": "3e0aeb03578c76f5ac119c22f675ed10cb05f90251f7c6effea9a7e7109d4134",
+      "pointer_size": 136
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/openpayments-database/resolve/0873042a8c70fbfb229551043150619e7cbb7925/openpayments.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/17460113408",
+    "header": "8b885df0ba4613984455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "d21fe2489095ab28340f5e2a1c7add862d4ead946bc37d5b08cf2a77fd444b6e",
+    "status": "passed"
+  },
+  {
+    "id": "dol-visas",
+    "registered": "https://huggingface.co/datasets/Nason/dol-visas-database/resolve/0937b08096207829fc23ade27341952c161e52a4/dol_visas.duckdb",
+    "commit": "0937b08096207829fc23ade27341952c161e52a4",
+    "bytes": 3929288704,
+    "lfs": {
+      "size": 3929288704,
+      "sha256": "ccab6347bfa183e013906ce56fc384afe9052d020b514aa31f15ab5ca870d723",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/dol-visas-database/resolve/0937b08096207829fc23ade27341952c161e52a4/dol_visas.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/3929288704",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "40227bbf0f52f7d597471945758aa3a97de177b54a7b2e59ce4f5c1f23e0879e",
+    "status": "passed"
+  },
+  {
+    "id": "ipeds-db",
+    "registered": "https://huggingface.co/datasets/Nason/ipeds-database/resolve/ef6e32006afbe63f877853dcd4f515833e14f5e8/ipeds.duckdb",
+    "commit": "ef6e32006afbe63f877853dcd4f515833e14f5e8",
+    "bytes": 2388144128,
+    "lfs": {
+      "size": 2388144128,
+      "sha256": "30fe29df38121155417455b96b636b8e111ab7aa5a4a9ebca127649700be286f",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ipeds-database/resolve/ef6e32006afbe63f877853dcd4f515833e14f5e8/ipeds.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/2388144128",
+    "header": "94f2c12332905f474455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "cf4af695a258f686787667bfe4c19be3498887f5377eb26eead635add0c7205c",
+    "status": "passed"
+  },
+  {
+    "id": "fjc",
+    "registered": "https://huggingface.co/datasets/Nason/fjc-database/resolve/main/fjc.duckdb",
+    "commit": "bf29bd25838144c832d73bafc3e6a671643cafec",
+    "bytes": 2663919616,
+    "lfs": {
+      "size": 2663919616,
+      "sha256": "c2a3cb540d192b09fe1c49488f5885648d426b0ca6c6642b8a89120ee455352a",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/fjc-database/resolve/bf29bd25838144c832d73bafc3e6a671643cafec/fjc.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/2663919616",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "e4b005a17d1aea13d5ee4fcd88c4de039fbcf7b69e173c38829c2dc0f1f185e7",
+    "status": "passed"
+  },
+  {
+    "id": "cbp",
+    "registered": "https://huggingface.co/datasets/Nason/cbp-database/resolve/main/cbp.duckdb",
+    "commit": "c91fe33e9f837db4af22dee340fe4642ee7f5b61",
+    "bytes": 1705259008,
+    "lfs": {
+      "size": 1705259008,
+      "sha256": "80966410ce60fdb9002a45dc6a012710c7cd69757d69db74e01f7fbd2064f12e",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/cbp-database/resolve/c91fe33e9f837db4af22dee340fe4642ee7f5b61/cbp.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/1705259008",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "3d52e3ab36b3161037ec6628964e42508fa723970f099349b3a1fa12f05e6145",
+    "status": "passed"
+  },
+  {
+    "id": "ussc",
+    "registered": "https://huggingface.co/datasets/Nason/ussc-database/resolve/main/ussc.duckdb",
+    "commit": "13277089a8c8165289a15475ec4cebaaf311fb2e",
+    "bytes": 737423360,
+    "lfs": {
+      "size": 737423360,
+      "sha256": "c7fdcb237d5d0d790171214d3f3ce0a20bf15526a7b154f003ac03adcb1e3d31",
+      "pointer_size": 134
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ussc-database/resolve/13277089a8c8165289a15475ec4cebaaf311fb2e/ussc.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/737423360",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "817a62d0e093b57c6293cef3b48dbc824784d135fd676d946e0501af9faecffa",
+    "status": "passed"
+  },
+  {
+    "id": "cook-sao",
+    "registered": "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/main/cook-sao.duckdb",
+    "commit": "09a0c0c8e3358aa3a963ce9b032567be7557be25",
+    "bytes": 417607680,
+    "lfs": {
+      "size": 417607680,
+      "sha256": "0149709629e17c67c3a52be726ea26a183c80c0225d35e626f42d5374a5d3c3c",
+      "pointer_size": 134
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/09a0c0c8e3358aa3a963ce9b032567be7557be25/cook-sao.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/417607680",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "9caf7f42caa525d63118ab56350af35f2b2c11896b7448ed20168af032c4e15b",
+    "status": "passed"
+  },
+  {
+    "id": "fjc-judges",
+    "registered": "https://huggingface.co/datasets/Nason/fjc-judges-database/resolve/45e1289e29022bc2159ff42f96873f1a69b58985/fjc-judges.duckdb",
+    "commit": "45e1289e29022bc2159ff42f96873f1a69b58985",
+    "bytes": 3682304,
+    "lfs": {
+      "size": 3682304,
+      "sha256": "b39a7a128eec777cf6c89fc43ca1cf944869df5213a6a5d81c05dd2639ac3f02",
+      "pointer_size": 132
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/fjc-judges-database/resolve/45e1289e29022bc2159ff42f96873f1a69b58985/fjc-judges.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/3682304",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "93c7782f66bab59f11a7825abe3b2d162aa5e4647c2bc2d3e7eaeefd2d7a93d7",
+    "status": "passed"
+  },
+  {
+    "id": "scdb",
+    "registered": "https://huggingface.co/datasets/Nason/scdb-database/resolve/main/scdb.duckdb",
+    "commit": "0d8eec1f74b03e599c37281ad1d28db3c90e5fd2",
+    "bytes": 82849792,
+    "lfs": {
+      "size": 82849792,
+      "sha256": "9de7cde6030c554b002c1cf824f0f57acc7e5729eb15af87b422f2e4c2080927",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/scdb-database/resolve/0d8eec1f74b03e599c37281ad1d28db3c90e5fd2/scdb.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/82849792",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "06d21a7641c3a1f1bf28bdd184ecdc27cc73a7671cdea1688a6126acf06b4921",
+    "status": "passed"
+  },
+  {
+    "id": "open-policing",
+    "registered": "https://huggingface.co/datasets/Nason/open-policing-database/resolve/main/open-policing.duckdb",
+    "commit": "f8b1fe6ec43fa112f35e4cfd014b56e592edcfc6",
+    "bytes": 8653123584,
+    "lfs": {
+      "size": 8653123584,
+      "sha256": "5c0724ad66402ec6ed84a8ea6ebcce78766b0d3545806253d166c88cbacfbaa7",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/open-policing-database/resolve/f8b1fe6ec43fa112f35e4cfd014b56e592edcfc6/open-policing.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/8653123584",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "d88599bc1ed9c6b9beb1544a121dc4c1fcf4425bdec5ddcdca00a828fbc1022b",
+    "status": "passed"
+  },
+  {
+    "id": "courtlistener",
+    "registered": "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/main/courtlistener.duckdb",
+    "commit": "d77b7fb8456dd0c67c050dc148c150310392598d",
+    "bytes": 3251122176,
+    "lfs": {
+      "size": 3251122176,
+      "sha256": "71c9f6e11e4d17cdebae91206ed403baa57bb6c519e1f9ab3799a59ab1fa45fb",
+      "pointer_size": 135
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/d77b7fb8456dd0c67c050dc148c150310392598d/courtlistener.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/3251122176",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "68ccb1796b8e63468183045051f0222bb6c45a9230f4b319c6d5cbd2348e6318",
+    "status": "passed"
+  },
+  {
+    "id": "onet",
+    "registered": "https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb",
+    "commit": "d0e84bacef02d4477423edbf7468cc3ec8fb79c2",
+    "bytes": 11284480,
+    "lfs": {
+      "size": 11284480,
+      "sha256": "b7908bb82e50d4aa0310a6400e2193e2b11946a9d663ff2c8f1171037585c11b",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/onet-database/resolve/d0e84bacef02d4477423edbf7468cc3ec8fb79c2/onet.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/11284480",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "72db4a1c3517a5439192ad13b0241e11779c2788547b2828e3aa36f2a902ad60",
+    "status": "passed"
+  },
+  {
+    "id": "qcew",
+    "registered": "https://huggingface.co/datasets/Nason/qcew-database/resolve/334c467dba413928233fb1d8cd1c0ff8de5c0105/qcew.duckdb",
+    "commit": "334c467dba413928233fb1d8cd1c0ff8de5c0105",
+    "bytes": 195571712,
+    "lfs": {
+      "size": 195571712,
+      "sha256": "89bf1cef54f42f821965df6e9079b24fc7c4c0c86046fadc98e6cedf9ebd8a1d",
+      "pointer_size": 134
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/qcew-database/resolve/334c467dba413928233fb1d8cd1c0ff8de5c0105/qcew.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/195571712",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "1231f46e2cd0c8fa5d858e62808a24fb61d81a44712f269af91e6eec32d84cd4",
+    "status": "passed"
+  },
+  {
+    "id": "fars",
+    "registered": "https://huggingface.co/datasets/Nason/fars-database/resolve/adb6da02a314c39d8b6caf776529bf4a373075da/fars.duckdb",
+    "commit": "adb6da02a314c39d8b6caf776529bf4a373075da",
+    "bytes": 26488832,
+    "lfs": {
+      "size": 26488832,
+      "sha256": "2bc31f9e9fdd973ddf728cc4e1e0811a7bacf9450dd80c7671c36fa6a1fc7442",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/fars-database/resolve/adb6da02a314c39d8b6caf776529bf4a373075da/fars.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/26488832",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "c07efbb762e542d22d5cf7ea6f40f33fb1626f0ca3c3f01b240cab7bf21d54cc",
+    "status": "passed"
+  },
+  {
+    "id": "sahie",
+    "registered": "https://huggingface.co/datasets/Nason/sahie-database/resolve/89ff1d4e9c1515a7d777a3deaf8a8c816a271918/sahie.duckdb",
+    "commit": "89ff1d4e9c1515a7d777a3deaf8a8c816a271918",
+    "bytes": 14168064,
+    "lfs": {
+      "size": 14168064,
+      "sha256": "fbed7d134bfbcbf7f26e8edbf01899ea5a354d65f09e4dcd85b704f8046ba307",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/sahie-database/resolve/89ff1d4e9c1515a7d777a3deaf8a8c816a271918/sahie.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/14168064",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "92cfaf8f3d3e3724afa15568f77e2ad5779e4939068a84d80d9b3905f1d13bb2",
+    "status": "passed"
+  },
+  {
+    "id": "ice-287g",
+    "registered": "https://huggingface.co/datasets/Nason/ice-287g-database/resolve/5ed43537101cceb2745e97553d512b1bd8539905/ice-287g.duckdb",
+    "commit": "5ed43537101cceb2745e97553d512b1bd8539905",
+    "bytes": 16003072,
+    "lfs": {
+      "size": 16003072,
+      "sha256": "426cb943d67d3de5537dbe245f889b4e948d0e072d3de8699e3df4911c410970",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ice-287g-database/resolve/5ed43537101cceb2745e97553d512b1bd8539905/ice-287g.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/16003072",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "c9af0ef4f03c6aee0c9b5838f0e64c0a5570370f240faa5c712e69cbb5b97553",
+    "status": "passed"
+  },
+  {
+    "id": "ice-reference",
+    "registered": "https://huggingface.co/datasets/Nason/ice-reference-database/resolve/301dc3e65fb5115afaf633121fe8ea56cddf56e4/ice-reference.duckdb",
+    "commit": "301dc3e65fb5115afaf633121fe8ea56cddf56e4",
+    "bytes": 26226688,
+    "lfs": {
+      "size": 26226688,
+      "sha256": "c0c6f79bea8ad54e84c29103a7d854b68a381d931e104e2a3ccc03c1c80d70a5",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ice-reference-database/resolve/301dc3e65fb5115afaf633121fe8ea56cddf56e4/ice-reference.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/26226688",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "c24d48168c05388a2541e1bde0c31583a55315e26d4901a983db5204989641e7",
+    "status": "passed"
+  },
+  {
+    "id": "ice-detention-management",
+    "registered": "https://huggingface.co/datasets/Nason/ice-detention-management-database/resolve/dea761439770f8339245476f32ca62845d65ab3a/ice-detention-management.duckdb",
+    "commit": "dea761439770f8339245476f32ca62845d65ab3a",
+    "bytes": 10498048,
+    "lfs": {
+      "size": 10498048,
+      "sha256": "b29a199fe88141973912af8b62a3c4d26dc0bf51f7ccc097a528176e385e9201",
+      "pointer_size": 133
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/ice-detention-management-database/resolve/dea761439770f8339245476f32ca62845d65ab3a/ice-detention-management.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/10498048",
+    "header": "06d76f27c2dab3b94455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "e9ba0e63eab8895dd11b91e7b60b5c7c0ac895fa33128a6963ee53733858209a",
+    "status": "passed"
+  },
+  {
+    "id": "uscis",
+    "registered": "https://huggingface.co/datasets/Nason/uscis-database/resolve/db5d5bfed09d433c09f13a3b8bfbef8f5f4c9481/uscis.duckdb",
+    "commit": "db5d5bfed09d433c09f13a3b8bfbef8f5f4c9481",
+    "bytes": 391131136,
+    "lfs": {
+      "size": 391131136,
+      "sha256": "e0957fb5726b990f694b08c86c0bf8f1d785a5b41d5ad5079ecaac2dfe5a2f9f",
+      "pointer_size": 134
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/uscis-database/resolve/db5d5bfed09d433c09f13a3b8bfbef8f5f4c9481/uscis.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/391131136",
+    "header": "942d895a816e8f0f4455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "ab915952a576828d15ae4c793bd4ef2d921945fe3cec807e44ebb285ac3494e8",
+    "status": "passed"
+  },
+  {
+    "id": "medicaid-enrollment",
+    "registered": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/71b2a45751bf18f763a89732f81c42f04587dd97/medicaid-enrollment.duckdb",
+    "commit": "71b2a45751bf18f763a89732f81c42f04587dd97",
+    "bytes": 3944448,
+    "lfs": {
+      "size": 3944448,
+      "sha256": "758abed5548e1cd9ec1f4e0944d17e4f263ca3daf63a08214d534dddf9a85418",
+      "pointer_size": 132
+    },
+    "immutable_url": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/71b2a45751bf18f763a89732f81c42f04587dd97/medicaid-enrollment.duckdb",
+    "http_status": 206,
+    "content_range": "bytes 0-15/3944448",
+    "header": "67fd9328818d2eb34455434b40000000",
+    "dictionary_status": 200,
+    "dictionary_sha256": "390d9ecd095b2a607ea650bc44ab05b0783fe91517350e5b555fb9a4b489a253",
+    "status": "passed"
+  }
+]
