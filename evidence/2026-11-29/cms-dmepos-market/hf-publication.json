@@ -1,0 +1,73 @@
+{
+  "status": "published_identity_verified",
+  "created_head": "186c130a3871da4c1167a109a3786b0f3d5c4211",
+  "repo": "Nason/cms-dmepos-market-database",
+  "commit": "cabac4370d0638632c8061d0bf6b48274c3e2b79",
+  "files": [
+    {
+      "name": "cms-dmepos-market.duckdb",
+      "bytes": 9449472,
+      "sha256": "77cbbcaff087b07b41ab1ae9b0fc555982f667ef645ac6d7dfc648700aa21a43"
+    },
+    {
+      "name": "BACKLOG.json",
+      "bytes": 1810,
+      "sha256": "4df1800d2c60752b6c1504542d6ca78265a51d43b5e634e2fc1c4acb94dae9e2"
+    },
+    {
+      "name": "DICTIONARY.md",
+      "bytes": 8822,
+      "sha256": "a5289d03277db9fb519b7d3b91e4c62f3e73775ca853461bcf801a4efe2c6d73"
+    },
+    {
+      "name": "README.md",
+      "bytes": 2872,
+      "sha256": "96a52a4e2018d0ee5ef322a3d03dd9512c8137d304a00af961b55b84184fef83"
+    },
+    {
+      "name": "build.py",
+      "bytes": 8948,
+      "sha256": "b5ca9c5eab04530def9592b08c703e839a67db4264df804f14ee9ac8ccd22c12"
+    },
+    {
+      "name": "build_extra.py",
+      "bytes": 8653,
+      "sha256": "25ccc62085231e661a8fa864af58c75ecb8bfb93c343b8d1102627e3a8281ae7"
+    },
+    {
+      "name": "catalog-entry.json",
+      "bytes": 1125,
+      "sha256": "0164a119b49a33418285c0499026bc965134d0afd40f5ac00bca7426e91c07e9"
+    },
+    {
+      "name": "cms-source-lock.json",
+      "bytes": 1600635,
+      "sha256": "ad8aa66bf1827b8893ad45bd5aa39e100a4ce72141e9c83f1d8566ace16e3133"
+    },
+    {
+      "name": "cms-source-metadata.json",
+      "bytes": 49412,
+      "sha256": "28b4a2f79f6f59e741b39528780e6a81e55d0ddd0680d0506e24b712cc3e6a7a"
+    },
+    {
+      "name": "source-lock.json",
+      "bytes": 86943,
+      "sha256": "2560526ac4824dc84c7caffae58e95f8ce81b8a865b01d81626bb0bad9e71182"
+    },
+    {
+      "name": "validation.json",
+      "bytes": 85959,
+      "sha256": "92e8415ed1dfd4e4b7e8cfbe068bcdba933c6b95e6864a0fdfc65793fd9760ad"
+    },
+    {
+      "name": "sources/market_cbsa.csv.gz",
+      "bytes": 17939014,
+      "sha256": "e46215137d70818f0acada43b41b4d62dd8ccafa4734ffa9999cad16ce683df7"
+    },
+    {
+      "name": "sources/market_state_county.csv.gz",
+      "bytes": 54856674,
+      "sha256": "8accc686ac90e18ba163a02d896f9102f9303fabfc78925708ddf95dd2461ae3"
+    }
+  ]
+}

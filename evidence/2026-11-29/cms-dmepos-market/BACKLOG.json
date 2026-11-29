@@ -1,0 +1,13 @@
+{
+  "this_artifact": {
+    "id": "cms-dmepos-market",
+    "title": "Market Saturation and Utilization",
+    "scope": "Complete exact Durable Medical Equipment category from the current official State/County and CBSA distributions, released 2025-12-01 and revised 2026-06. 58,202 DME records in two tables. CBSA has annual periods 2015\u20132025; State/County has source-specific annual and overlapping rolling periods 2020\u20132025.",
+    "date": "CBSA 2015\u20132025; State/County 2020\u20132025",
+    "source": "https://data.cms.gov/summary-statistics-on-provider-enrollment/medicare-provider-type-reports/market-saturation-utilization",
+    "notes": "Original Medicare fee-for-service aggregates only; not Medicare Advantage. This is broad DME market data, not supplier/referrer/HCPCS detail for 2025. Never sum overlapping annual/rolling periods or national/state/county/CBSA levels. The two geography universes have distinct national totals. CMS suppression colors and descriptions, blanks and source precision are retained; blanks are not zero. CP1252 CBSA source is reversibly decoded; State/County is UTF-8. One State/County column has a leading tab, retained exactly. API comparison alone permits documented exact Decimal equality for trailing-zero formatting; database values stay source text.",
+    "query": "SELECT reference_period, aggregation_level, number_of_providers FROM market_state_county LIMIT 5"
+  },
+  "remaining": "All other public CMS DMEPOS families/editions remain independently tracked in the registry; utilization 2013 unresolved, no 2025 detail claimed; fee legacy formats and competitive-bidding document-only material require separate review.",
+  "rebuild": "Use build_extra.py in original workspace layout with cms-source-lock.json; no publisher is invoked by the importer."
+}

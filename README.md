@@ -80,6 +80,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-dmepos-referrers](https://github.com/ian-nason/cms-dmepos-referrers-database) | 4,192,271 | 11 | 0.582 GiB | 2014–2024 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-supplier-services](https://github.com/ian-nason/cms-dmepos-supplier-services-database) | 5,982,724 | 11 | 0.317 GiB | 2014–2024 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-directory](https://github.com/ian-nason/cms-dmepos-directory-database) | 56,755 | 1 | 0.014 GiB | Snapshot 2026-11-29 | 2026-11-29 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-market](https://github.com/ian-nason/cms-dmepos-market-database) | 58,202 | 2 | 0.009 GiB | CBSA 2015–2025; State/County 2020–2025 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 

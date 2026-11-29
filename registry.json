@@ -615,6 +615,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-market",
+      "name": "CMS DMEPOS Market Saturation and Utilization",
+      "description": "Complete exact Durable Medical Equipment category from the current official State/County and CBSA distributions, released 2025-12-01 and revised 2026-06. 58,202 DME records in two tables. CBSA has annual periods 2015\u20132025; State/County has source-specific annual and overlapping rolling periods 2020\u20132025.",
+      "rows": 58202,
+      "tables": 2,
+      "size_gb": 0.008800506591796875,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/summary-statistics-on-provider-enrollment/medicare-provider-type-reports/market-saturation-utilization",
+      "github": "https://github.com/ian-nason/cms-dmepos-market-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database",
+      "data_date_range": "CBSA 2015\u20132025; State/County 2020\u20132025",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "CMS source updates",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/DICTIONARY.md"
     }
   ]
 }
