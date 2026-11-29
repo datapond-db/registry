@@ -1,0 +1,56 @@
+{
+  "status": "passed",
+  "mode": "live",
+  "version": "0.1.7",
+  "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/cms-dmepos-geography.duckdb",
+  "counts": {
+    "geography_and_service_2024": 40440,
+    "geography_and_service_2023": 38675,
+    "geography_and_service_2022": 39129,
+    "geography_and_service_2021": 40267,
+    "geography_and_service_2020": 41098,
+    "geography_and_service_2019": 42198,
+    "geography_and_service_2018": 42397,
+    "geography_and_service_2017": 42127,
+    "geography_and_service_2016": 42259,
+    "geography_and_service_2015": 42372,
+    "geography_and_service_2014": 42727
+  },
+  "sample": [
+    [
+      "Alabama",
+      "A4216",
+      "N",
+      "12",
+      "1220"
+    ],
+    [
+      "Alabama",
+      "A4217",
+      "N",
+      "",
+      "1119"
+    ],
+    [
+      "Alabama",
+      "A4221",
+      "N",
+      "221",
+      "5814"
+    ],
+    [
+      "Alabama",
+      "A4222",
+      "N",
+      "113",
+      "7606"
+    ],
+    [
+      "Alabama",
+      "A4224",
+      "N",
+      "1321",
+      "61625"
+    ]
+  ]
+}
