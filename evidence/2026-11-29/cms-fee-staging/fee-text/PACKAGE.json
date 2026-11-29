@@ -1,0 +1,13 @@
+{
+  "status": "validated_portable_not_published",
+  "path": "/workspace/scratch/c767cae16437/cms-next/cms-dmepos-fee-text-validated.zip",
+  "bytes": 244763055,
+  "sha256": "8bf9b2c96348d7bab773c0b390253ee543b7bd02aac655977365561077e4ed71",
+  "database_bytes": 192425984,
+  "rows": 7735668,
+  "tables": 63,
+  "pending_variants": 244,
+  "free_before": 6034878464,
+  "required_preflight": 5778516074,
+  "free_after": 5790113792
+}

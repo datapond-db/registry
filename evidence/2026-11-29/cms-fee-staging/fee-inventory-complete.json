@@ -1,0 +1,1267 @@
+[
+  {
+    "title": "DME26-A",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme26",
+    "sha256": "0390c88c8a087ad54b6287994327fbf122c93bb05485b6705ed538742dca415a",
+    "downloads": [
+      {
+        "title": "DME26-A",
+        "url": "https://www.cms.gov/files/zip/dme26.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME26-B",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme26-b",
+    "sha256": "ead4efd15d78073babe4066a029916443ff44331635805076ab406ab858f7f97",
+    "downloads": [
+      {
+        "title": "DME26-B",
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME26-C",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme26-c",
+    "sha256": "af54b7a318ac0740adeb028e26c965e149ac61b8c5c2f298198d0894b864b6e2",
+    "downloads": [
+      {
+        "title": "DME26-C",
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME26-D",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme26-d",
+    "sha256": "241bf7af96e1d228348a118ff4d33cd0dfb25623c3da36ff58ca4f0697c2ecd5",
+    "downloads": [
+      {
+        "title": "DME26-D",
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME25-A",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme25",
+    "sha256": "19a0e140c7c1e08bea3c00183c3c10d31aad735aec9d26385e4cf816481b7e18",
+    "downloads": [
+      {
+        "title": "DME25-A",
+        "url": "https://www.cms.gov/files/zip/dme25.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME25-B",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme25-b",
+    "sha256": "4a3bbd658a3066a0205048bdf5e4751d6577bd07c8660bef2a418eb8ee16886f",
+    "downloads": [
+      {
+        "title": "DME25-B",
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME25-C",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme25-c",
+    "sha256": "249a27afeebee74e21c36028495316f484221c5277a891fa4b82ddb7f6c84f3a",
+    "downloads": [
+      {
+        "title": "DME25-C - Updated 07/10/2025",
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME25-D",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme25-d",
+    "sha256": "ecdf9829f811c8f6af723afa06465ac0e8e27a687f4d3efeddaa3817fe1b0c46",
+    "downloads": [
+      {
+        "title": "DME25-D",
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME24-A",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme24",
+    "sha256": "5b9f36202270e95c5ede1e82ed532f4ba55311f364c4635c223274b71a733b0f",
+    "downloads": [
+      {
+        "title": "DME24-A",
+        "url": "https://www.cms.gov/files/zip/dme24.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME24-B",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme24-b",
+    "sha256": "d61becb1793b70f927794efdd45554fc6cb63180500f9aa3e957209f63f55445",
+    "downloads": [
+      {
+        "title": "DME24-B (Updated 04/10/2024)",
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME24-C",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme24-c",
+    "sha256": "ddc141e755da42e489de1d91a93b9e79db0eae267265c55cfbca37f9b3268795",
+    "downloads": [
+      {
+        "title": "DME24-C",
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME24-D",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme24-d",
+    "sha256": "ace54ec3b791526ce794b94cb811adbbab537fec03c0a2d6464ae515059ec5a1",
+    "downloads": [
+      {
+        "title": "DME24-D",
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME23-B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-service-payment/dmeposfeesched/dmepos-fee-schedule/dme23-b",
+    "sha256": "10099fb8fa58eba5666aa7d1dbb83bd99954ae0e9e8dc6cda74ba3be2f5bf8b5",
+    "downloads": [
+      {
+        "title": "DME23-B (Updated 03/30/2023) ",
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME23C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-service-payment/dmeposfeesched/dmepos-fee-schedule/dme23c",
+    "sha256": "16f834720c5ea32accde83370c67950e6b91b71971ab17831c400d8b3345b0c0",
+    "downloads": [
+      {
+        "title": "DME23C",
+        "url": "https://www.cms.gov/files/zip/dme23c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME19-A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme19-a",
+    "sha256": "c65a34c6108326be5bf816d6f4b20ebd99e4edd668ca64c79d750958da8dab71",
+    "downloads": [
+      {
+        "title": "DME19-A (updated 05/09/19)",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME19_B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme19-b",
+    "sha256": "a4c8b30aeca0c2628de2e917d7767fc59f1fa19b26da14313eeab17ad2912824",
+    "downloads": [
+      {
+        "title": "DME19-B (updated 5/24/19)",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME19-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme19-c",
+    "sha256": "63092f8c84f345d2ba5a83c26f628ab809748c734c7ae45a0fd76ca333c2760c",
+    "downloads": [
+      {
+        "title": "DME19-C (Updated 6/28/19)",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME19-D",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme19-d",
+    "sha256": "c953f88c7649ef9cfde92cf94a8be35c85d28fce7532c7c5f622ee268c9be27c",
+    "downloads": [
+      {
+        "title": "DME19-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME18-A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme18-a",
+    "sha256": "ef47332031a408eb1e558da86c9f77759d34aedc11606dbda982d1ea523e7c65",
+    "downloads": [
+      {
+        "title": "DME18-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME18-B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme18-b",
+    "sha256": "bf64be46790853ed4341f44ba784472fae03c31f961d051a6bfb4b69d439227b",
+    "downloads": [
+      {
+        "title": "DME18-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME18-IFC",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme18-ifc",
+    "sha256": "12ce4db0d33bbaf4bdd1e77e5819c93cfed744298b19f8d67d03d9d23ca181eb",
+    "downloads": [
+      {
+        "title": "DME18-IFC",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-ifc.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME18-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme18-c",
+    "sha256": "827184c62be59b0682a624ad3765becf3af0548948f7c753f61ecb4b7f9c7d9d",
+    "downloads": [
+      {
+        "title": "DME18-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME18-D",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme18-d",
+    "sha256": "8bd283e5f145c1c8ba75c023ddbed446843dc6aaf42242d27c025df3ff9f49d9",
+    "downloads": [
+      {
+        "title": "DME18-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME17-A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme17-a",
+    "sha256": "6ae7ac7f3f2835c03c10ef4ebbc90d864485a52ab855fc18882691a8e8e842d6",
+    "downloads": [
+      {
+        "title": "DME17-A (Updated 01/06/17)",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME17-B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme17-b",
+    "sha256": "5af3ee06b71773b7b2a435fd619c0246bf3c34eab07c684596007f8369eedb47",
+    "downloads": [
+      {
+        "title": "DME17-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME17-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme17-c",
+    "sha256": "e42d14037ce476e849dfa06ea8494108761a96fe34ff2ac31f8dfa362d6878ff",
+    "downloads": [
+      {
+        "title": "DME17-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME17-D",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme17-d",
+    "sha256": "e945f1edfb797a06c3c5f9c591ef1761af9608e91a0cd1a9c861fd0c14ae217e",
+    "downloads": [
+      {
+        "title": "DME17-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME_Rural Zip and Formats",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme-rural-zip-and-formats",
+    "sha256": "901a1b0a0d4be496253630822f77f6d8e71312a961374df61bcf136f7d80747c",
+    "downloads": [
+      {
+        "title": "DME_Rural Zip and Formats",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-rural-zip-and-formats.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME16-A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme16-a",
+    "sha256": "b2affea2140f9915345619b96dd460daf896a91d5736d8408d5722739c8c9d59",
+    "downloads": [
+      {
+        "title": "DME16-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME-16-B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme16-b",
+    "sha256": "d95af934fc357bf4295c20366887577c537c4f735e3e832cadb76da7beae4ee8",
+    "downloads": [
+      {
+        "title": "DME16-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME16-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme16-c",
+    "sha256": "cd63fd6bd2243900c1ac32d75981da975e1a030f4531e2214106f063357ad4a5",
+    "downloads": [
+      {
+        "title": "DME16-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME16-D",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme16-d",
+    "sha256": "813917719bd229ec386cc50b6082334a005c101d1a2d7d1b1f8bdc1c7137b34e",
+    "downloads": [
+      {
+        "title": "DME16-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME15-A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme15-a",
+    "sha256": "a1f64a84ed44190836cf7a20796e4e65d4c57c0459f14b709c2f826299c36a1a",
+    "downloads": [
+      {
+        "title": "DME15-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME15-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme15-c",
+    "sha256": "d150358642a5493a6ec0b8429ec4293da40808bc4e6ee6935e23b23e0f25a62a",
+    "downloads": [
+      {
+        "title": "DME15-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME15-D",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme15-d",
+    "sha256": "d05e75d9ce236c8f8314a68ad989988d92953a0d111ba815989ba365da4f4573",
+    "downloads": [
+      {
+        "title": "DME15-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME14_A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme14_a",
+    "sha256": "54350c83203ec81a9eb393969c43c0428ad4ac7f84eb5d32507659afcde13ae7",
+    "downloads": [
+      {
+        "title": "DME14_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME14_B",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme14-b-list",
+    "sha256": "a8414016b47eb619bd61398833c2350d25a230bafa367610360b91d939a42dff",
+    "downloads": [
+      {
+        "title": "DME14_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME14_C",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme14c",
+    "sha256": "21e4efd1bcda75fd3ee83532f9881c9da1477c01e4d066b6149cdfa92fea61d0",
+    "downloads": [
+      {
+        "title": "DME14-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME13_A.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme13-a",
+    "sha256": "42ce52945096ec90c615d6a02bc51644eee5b8ccbfbf56c18e7d8afa76a5bfba",
+    "downloads": [
+      {
+        "title": "DME13-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-a.zip"
+      }
+    ]
+  },
+  {
+    "title": "L-Code-Pricing-Update.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/l-code-pricing-update",
+    "sha256": "17ecd38140fa76eb6bcf566bda66bb7b3cf32c3c9178aefc5fdfd3ea0572fd9d",
+    "downloads": [
+      {
+        "title": "L-Code-Pricing-Update",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-l-code-update-file.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME13_B.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme13-b",
+    "sha256": "5229270006373720aeac6cfcc80c45a06450971a840f92514ef518fc8c58c3b2",
+    "downloads": [
+      {
+        "title": "DME13_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13_b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME13-C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme13-c-list",
+    "sha256": "b6e9ae4fcd305f084b51c4aff30a4e73b7b225d3dc78aa94fdfdbe81523e56f9",
+    "downloads": [
+      {
+        "title": "DME13-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-c-file.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME12_A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1254095",
+    "sha256": "c3f75a5f3b09b65aa42524d271be36f2abc1375db878d3b8dbe680bc3e4bbea6",
+    "downloads": [
+      {
+        "title": "DME12_A_EXCEL",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a_excel.zip"
+      },
+      {
+        "title": "DME12_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a.zip"
+      },
+      {
+        "title": "DME12_A_TEXT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a_text.zip"
+      },
+      {
+        "title": "pen2012puf",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2012puf.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME12_C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/dme12_c",
+    "sha256": "96e06dace0b2f47f21974c25258a46dcdf2ca9628e037f2ad6aa693d04a7ba43",
+    "downloads": [
+      {
+        "title": "DME12_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME11_C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1248611",
+    "sha256": "ad505e1bb5b701c8d9840ebfb80b397182042bf8ce70881d430321ebc36e32c3",
+    "downloads": [
+      {
+        "title": "DME11_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c.zip"
+      },
+      {
+        "title": "pen2011puf",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2011puf.zip"
+      },
+      {
+        "title": "DME11_C_TEXT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c_text.zip"
+      },
+      {
+        "title": "DME11_C_EXCEL",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c_excel.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME11_A",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1241981",
+    "sha256": "4ec17aac1be9dd3ad65ef27d0873a5cba4d96a5ec831c1b94d63f91db3d56f9c",
+    "downloads": [
+      {
+        "title": "DME2011_PENPUF_Excel",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_penpuf_excel.zip"
+      },
+      {
+        "title": "DME2011_PENPUF_TEXT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_penpuf_text.zip"
+      },
+      {
+        "title": "DME11_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_a.zip"
+      },
+      {
+        "title": "DME2011_JAN_Text",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_jan_text.zip"
+      },
+      {
+        "title": "DME2011_JAN_Excel",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_jan_excel.zip"
+      }
+    ]
+  },
+  {
+    "title": "DMEPOS2011_ L3660_L3670_L3675",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1242839",
+    "sha256": "da89f90796f8fa49753c42ecdc7ebdb990fff2fc3056c1d35d018d6b96a36ca5",
+    "downloads": [
+      {
+        "title": "DMEPOS2011_ L3660_L3670_L3675_Pricing",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepos2011_-l3660_l3670_l3675_pricing.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME10_OCT",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1238765",
+    "sha256": "afe73e7d4a4bacc7695d8b7f07507abd46325fd410d078eac44a8cf9b238c64f",
+    "downloads": [
+      {
+        "title": "DME10_OCT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_oct.zip"
+      },
+      {
+        "title": "DME_OCT_2010_PUF_08162010",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme_oct_2010_puf_08162010.zip"
+      },
+      {
+        "title": "DMEPOS_Oct_2010_Release",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepos_oct_2010_release.zip"
+      }
+    ]
+  },
+  {
+    "title": "2010 DME Fee Schedule  V2",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1236540",
+    "sha256": "3b54044deaf258a71c0de939a0b3bdcfec200b339d8318e2390a8787ee06049f",
+    "downloads": [
+      {
+        "title": "DMEPUFJul2010V26-18-10_Text",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepufjul2010v26-18-10_text.zip"
+      },
+      {
+        "title": "DMEPUFJul2010V26-18-10",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepufjul2010v26-18-10.zip"
+      },
+      {
+        "title": "pen10puf061810",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen10puf061810.zip"
+      },
+      {
+        "title": "2010DMEV2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/2010dmev2.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME10_C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1235796",
+    "sha256": "88895561dde52fab1ca1828336d9e6b850c74e89fe4904e5902e1d33839f9acf",
+    "downloads": [
+      {
+        "title": "pen2010puf",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2010puf.zip"
+      },
+      {
+        "title": "DME10_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c.zip"
+      },
+      {
+        "title": "DME10_C_EXCEL",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c_excel.zip"
+      },
+      {
+        "title": "DME10_C_TEXT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c_text.zip"
+      }
+    ]
+  },
+  {
+    "title": "d10_janR",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1231049",
+    "sha256": "99119969ec751cfff309c2d80610e7769043ecf4e8151ee746ef3b74447c1783",
+    "downloads": [
+      {
+        "title": "d10_janR",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d10_janr.zip"
+      }
+    ]
+  },
+  {
+    "title": "D09_Jan_C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1223392",
+    "sha256": "ef7cf1ed03c0caf2659b9e08dfa93609c7e3ce543319610654ebdceda9ae1426",
+    "downloads": [
+      {
+        "title": "d09_Jan_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "D09_JanR.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1217786",
+    "sha256": "1fdc6ab858e7cc7c3b8d7a729ae7dbd9c323600443eb371fa8e6409c0df12d4e",
+    "downloads": [
+      {
+        "title": "d09_JanR",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_janr.zip"
+      }
+    ]
+  },
+  {
+    "title": "D08_JANR2.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1206336",
+    "sha256": "8a71e90816a8ddfb8d4b2782dfdc78fa1ae3fe994c94f7d24eab781935d8d780",
+    "downloads": [
+      {
+        "title": "D08_JANR2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip"
+      }
+    ]
+  },
+  {
+    "title": "D08_Jan_C.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1212231",
+    "sha256": "bc98412f3379dab8fb429bf10743f746280317d4bbf5bce2301f857c7138534b",
+    "downloads": [
+      {
+        "title": "d08_jan_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "D07_JAN_R.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1192263",
+    "sha256": "b5b02c39ee31c7c08af93d0cf9fea003f520a8074c9649d63d7c5fcdfacfb5e5",
+    "downloads": [
+      {
+        "title": "D07_JAN_R",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_r.zip"
+      }
+    ]
+  },
+  {
+    "title": "D07_JAN.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1190508",
+    "sha256": "685047ec6956fc3c6236ae21abb01776088d1fe2703ab6bf9117e6099bf8e529",
+    "downloads": [
+      {
+        "title": "d07_jan",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan.zip"
+      }
+    ]
+  },
+  {
+    "title": "D07_Jan_C",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1200462",
+    "sha256": "cda14b8567678ed0609fd4db88ae8d6bde824870fe958b7a58b3fe1f38801232",
+    "downloads": [
+      {
+        "title": "D07_JAN_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_B.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms058453",
+    "sha256": "f0cfe227f23ef6bc2542ee79e0596f49233d2499bd2501104e610b90d1ec5c2e",
+    "downloads": [
+      {
+        "title": "D06_JAN_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_b.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_D.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1186998",
+    "sha256": "ac56acbd7c28feec9b174963e1aab5d83558a155fc3c1b813d107ebe4ed49026",
+    "downloads": [
+      {
+        "title": "D06_JAN_D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_d.zip"
+      }
+    ]
+  },
+  {
+    "title": "d06_jan_r.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms053522",
+    "sha256": "677c855451ffa63870c068cf7567e78e7a68d755742d339f3dab0369a20be6cd",
+    "downloads": [
+      {
+        "title": "d06_jan_r",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_r.zip"
+      }
+    ]
+  },
+  {
+    "title": "d06_jan.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms048794",
+    "sha256": "102380fc173599b709dde044ddd0af995b5f6e92da1e83b9cdf6beca19359bdc",
+    "downloads": [
+      {
+        "title": "d06_jan",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_H.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1190513",
+    "sha256": "13c3eb59953fe5c05e59797ae3a932d77fe84fe30bcb31379491ed47c36d20c2",
+    "downloads": [
+      {
+        "title": "d06_jan_h",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_h.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_I.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1192264",
+    "sha256": "91ffdd43a48e366f852044a989797f43816739db435b201ff6196cf730a00f43",
+    "downloads": [
+      {
+        "title": "D06_JAN_i",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_i.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_C2.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms063443",
+    "sha256": "3c934971a6a3425231c2e848926ad4d48b70b9b17b5b0e59275753595c505bb3",
+    "downloads": [
+      {
+        "title": "d06_jan_c2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_c2.zip"
+      }
+    ]
+  },
+  {
+    "title": "D06_JAN_F.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms1187467",
+    "sha256": "b5106173a23bb80a0e4e2311727ac608b84f4c25f89b4c7ea6606aee75e6d331",
+    "downloads": [
+      {
+        "title": "d06_jan_g",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_g.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jan_c.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039140",
+    "sha256": "e6aa0e8089ba3c05f56307d253b7f14e14976df69e618936c0c759a7d9eb0011",
+    "downloads": [
+      {
+        "title": "d05_Jan_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Janr2.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039160",
+    "sha256": "6338ae6ed2b69f74def6c10a12f87816d97e60c510b9e290897ab4b424f4ebb0",
+    "downloads": [
+      {
+        "title": "d05_Janr2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_janr2.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jan_r.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039167",
+    "sha256": "7113f69fa03ded17f5cb497757c768646d9d4ce8353c27e5d1576f220569ca81",
+    "downloads": [
+      {
+        "title": "d05_Jan_r",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_r.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jan_d.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039128",
+    "sha256": "3014129e3de3ba07f6600546ff08e1e7f61a5dfc036248d3171fdd149d684dba",
+    "downloads": [
+      {
+        "title": "d05_Jan_d",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_d.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jand.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039169",
+    "sha256": "91c59230edcb103e93ffb1de6fb2ca003eb77b0cc9dfbc58740b5a6b5641a8f7",
+    "downloads": [
+      {
+        "title": "d05_Jand",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jand.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jan_b3.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039148",
+    "sha256": "0c5a08959268aece91f9ff8f0e119b0e0a197e16107b8c4b4ee3dbaefce8f8c8",
+    "downloads": [
+      {
+        "title": "d05_Jan_b3",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b3.zip"
+      }
+    ]
+  },
+  {
+    "title": "d05_Jan_b.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039150",
+    "sha256": "5145140c7f675f29c6d9d25ea0896e06227e41a3bf6ea0f665940ddcd401a72e",
+    "downloads": [
+      {
+        "title": "d05_Jan_b",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b.zip"
+      }
+    ]
+  },
+  {
+    "title": "d04_Jan.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039410",
+    "sha256": "a3ed50fcf1f62abe6f29d615bcfac8b879cad976bbc9a2691f840fb83375273f",
+    "downloads": [
+      {
+        "title": "d04_Jan",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jan.zip"
+      }
+    ]
+  },
+  {
+    "title": "d04_Janc.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039408",
+    "sha256": "63893ce047ff0a6d3a4f1d8befb231261f7d4c5c1423ee58eaf0bf39e06ea1af",
+    "downloads": [
+      {
+        "title": "d04_Janc",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janc.zip"
+      }
+    ]
+  },
+  {
+    "title": "d04_Jand.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039407",
+    "sha256": "6246042da864851e95ded274cf82ab1509981a4c14e6296f6c11f0426d0d97ac",
+    "downloads": [
+      {
+        "title": "d04_Jand",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jand.zip"
+      }
+    ]
+  },
+  {
+    "title": "d04_Janb.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039409",
+    "sha256": "b198a0ece8be258cd944f95b4f15d5b4a6474ef8b58b15111338b52ae2c34fd3",
+    "downloads": [
+      {
+        "title": "d04_Janb",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janb.zip"
+      }
+    ]
+  },
+  {
+    "title": "d03_Jan_c.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039589",
+    "sha256": "a0aee97ac0bd54d2f456af2a00f22565748cdb474c89c4d763ddd35717553c8a",
+    "downloads": [
+      {
+        "title": "d03_Jan_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "d03_Jan_r.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039598",
+    "sha256": "2be708d9028cefc66aff7404291c9176252d6e7dac0a3a4448154e31c01d064f",
+    "downloads": [
+      {
+        "title": "d03_Jan_r",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_r.zip"
+      }
+    ]
+  },
+  {
+    "title": "d03_Jan_d.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039584",
+    "sha256": "94eed8a951572a14e7f9853d09dc91436141b400bdf74ac714df7456372de952",
+    "downloads": [
+      {
+        "title": "d03_Jan_d",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_d.zip"
+      }
+    ]
+  },
+  {
+    "title": "d03_Jan_b.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039594",
+    "sha256": "cd7933fce6f6e83d913048b3d71425ee388a3d1e0cb4c99e76a94efc2309e626",
+    "downloads": [
+      {
+        "title": "d03_Jan_b",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_b.zip"
+      }
+    ]
+  },
+  {
+    "title": "d02Jan_c.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039604",
+    "sha256": "9c12b4921542308a964e7742c1764a879091640b8883955a39181d36c06a873f",
+    "downloads": [
+      {
+        "title": "d02Jan_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "d02Jan_d.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039601",
+    "sha256": "48a65f749c8ef0c07cd903eb3df98397038c5fe14caeb8fe5bba5eb980b77e1d",
+    "downloads": [
+      {
+        "title": "d02Jan_d",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_d.zip"
+      }
+    ]
+  },
+  {
+    "title": "d02Jan_a.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039608",
+    "sha256": "192e8805ac2c8a683328e1c8a3085cec80b4590e602262b33f6a8052281eb17a",
+    "downloads": [
+      {
+        "title": "d02Jan_a",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_a.zip"
+      }
+    ]
+  },
+  {
+    "title": "d01Jan_c.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039617",
+    "sha256": "1f9722f25978778ae4db35132708eef08e6bc517dfd00c0c83c4126a0b1c7a0b",
+    "downloads": [
+      {
+        "title": "d01Jan_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01jan_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "d01July_c.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039627",
+    "sha256": "ceeb7876247d6ce3007a64559f96beaf9b86d2ae6c1cc219d4c93a08a4312d77",
+    "downloads": [
+      {
+        "title": "d01July_c",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01july_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME01_A.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039630",
+    "sha256": "4b8390259f5915c1be6fa16ce0f4956dd9d32a94c781ceb11bf170faf19bc062",
+    "downloads": [
+      {
+        "title": "DME01_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme01_a.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME00_B.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039638",
+    "sha256": "addca4780ebf6009ad98ccc2d4c77d42bcf2aa2f5155611516821990bfa2a56f",
+    "downloads": [
+      {
+        "title": "DME00_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_b.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME00_C.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039633",
+    "sha256": "bca63fefb8d0875bc5e3cdde5a4ba7a68f11c4b93060303b7d1460090d37d9b6",
+    "downloads": [
+      {
+        "title": "DME00_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME99_C.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039643",
+    "sha256": "6fd7f55c261210ec2f389769457e7b07490ada829bd2b07dd5aade86138a7bb2",
+    "downloads": [
+      {
+        "title": "DME99_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME98_D.zip",
+    "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/dmepos-fee-schedule-items/cms039647",
+    "sha256": "f3bf899910a474fa11b274e87b71645a3b7595edeaa0f4d80a5873e957fdc159",
+    "downloads": [
+      {
+        "title": "DME98_D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme98_d.zip"
+      }
+    ]
+  },
+  {
+    "title": "DME23-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme23",
+    "downloads": [
+      {
+        "title": "DME23-A (Updated 12/19/2022)",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip"
+      }
+    ],
+    "landing_page_sha256": "a843666a9e2165a22eb8b3978e58869f92cb66639299249f624bd93a85345405",
+    "retrieved_utc": "2026-11-29T22:05:05.817886+00:00"
+  },
+  {
+    "title": "DME23-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme23-d",
+    "downloads": [
+      {
+        "title": "DME23D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip"
+      }
+    ],
+    "landing_page_sha256": "10d252a501774da162ebb299d1d578e798b4f02ab06af8d5d814d0c1b0420e1f",
+    "retrieved_utc": "2026-11-29T22:05:09.483260+00:00"
+  },
+  {
+    "title": "DME22-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22",
+    "downloads": [
+      {
+        "title": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip"
+      }
+    ],
+    "landing_page_sha256": "97b05d62f90bd05b9f44390c29d83683f649e0d75c49e303bd3ec6c26a75a75d",
+    "retrieved_utc": "2026-11-29T22:05:12.797609+00:00"
+  },
+  {
+    "title": "DME22-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-b",
+    "downloads": [
+      {
+        "title": "DME22-B (Posted 03/15/22)",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip"
+      }
+    ],
+    "landing_page_sha256": "712aa60db6c517f1884742cfe350319f578503b4e17b78d180f2376019840586",
+    "retrieved_utc": "2026-11-29T22:05:16.091537+00:00"
+  },
+  {
+    "title": "DME22-C",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-c",
+    "downloads": [
+      {
+        "title": "DME22C - (Posted 06/17/22)",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip"
+      }
+    ],
+    "landing_page_sha256": "f855ad0e9191e96c88bdda3e67cd234c66b249f88d82feb3ff6342c29b2ff923",
+    "retrieved_utc": "2026-11-29T22:05:19.574763+00:00"
+  },
+  {
+    "title": "DME22-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-d",
+    "downloads": [
+      {
+        "title": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip"
+      }
+    ],
+    "landing_page_sha256": "a59de05db29d80f7445b5560e971567c68db59b133f3d8d6c6e7d66b02b55dc7",
+    "retrieved_utc": "2026-11-29T22:05:23.215897+00:00"
+  },
+  {
+    "title": "DME22-R",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-r",
+    "downloads": [
+      {
+        "title": "DME22-R",
+        "url": "https://www.cms.gov/files/zip/dme22-r.zip"
+      }
+    ],
+    "landing_page_sha256": "acfa3ced64e6bb09d4d0178eafdf7a553e1a6db07374c983fe7dd151079afc8b",
+    "retrieved_utc": "2026-11-29T22:05:27.777478+00:00"
+  },
+  {
+    "title": "DME21-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21",
+    "downloads": [
+      {
+        "title": "DME21-A",
+        "url": "https://www.cms.gov/files/zip/dme21.zip"
+      }
+    ],
+    "landing_page_sha256": "7ec298471abb1162e2ab05435bb0cdc8abfcc06b7ee43e2ea06159f1fcb3edac",
+    "retrieved_utc": "2026-11-29T22:05:31.297891+00:00"
+  },
+  {
+    "title": "DME-21AR",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme-21ar",
+    "downloads": [
+      {
+        "title": "DME-21AR",
+        "url": "https://www.cms.gov/files/zip/dme-21ar.zip"
+      }
+    ],
+    "landing_page_sha256": "224dcfd4ba11dd3d8c22989f2d25f8352d1323782e943fdc649cde6f13cae28f",
+    "retrieved_utc": "2026-11-29T22:05:35.514299+00:00"
+  },
+  {
+    "title": "DME21-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21-b",
+    "downloads": [
+      {
+        "title": "DME21-B (Updated 04/06/2021)",
+        "url": "https://www.cms.gov/files/zip/dme21-b-updated-04062021.zip"
+      }
+    ],
+    "landing_page_sha256": "4643d3a8ed015beaa319fe03fb1c241ac4536fd02cc4db48e146bd16fedae24e",
+    "retrieved_utc": "2026-11-29T22:05:38.914268+00:00"
+  },
+  {
+    "title": "DME21-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21-d",
+    "downloads": [
+      {
+        "title": "DME21-D - Updated 09/27/2021",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip"
+      }
+    ],
+    "landing_page_sha256": "bdc962c9e9e6b8a03f176ac07d2babf28ad4b5fa8b233cd6628d32fff24cb503",
+    "retrieved_utc": "2026-11-29T22:05:46.894298+00:00"
+  },
+  {
+    "title": "DME20-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20",
+    "downloads": [
+      {
+        "title": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip"
+      }
+    ],
+    "landing_page_sha256": "ff1c1c1c0bcdd42a9a35ede871b86033173ba13af936eb9450ea156161732100",
+    "retrieved_utc": "2026-11-29T22:05:50.643644+00:00"
+  },
+  {
+    "title": "DME20-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-b",
+    "downloads": [
+      {
+        "title": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip"
+      }
+    ],
+    "landing_page_sha256": "bc53bf5203cabdb74a601608699be0ff8a3f1745f8c8354d59baae47f66afd37",
+    "retrieved_utc": "2026-11-29T22:05:54.789679+00:00"
+  },
+  {
+    "title": "DME20-CARES",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-cares",
+    "downloads": [
+      {
+        "title": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip"
+      }
+    ],
+    "landing_page_sha256": "cf198e9cb2b48438a4049ecd40cc72a4ea8ad94ac1541d3e42dda9cd34432613",
+    "retrieved_utc": "2026-11-29T22:05:58.917057+00:00"
+  },
+  {
+    "title": "DME20-C",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-c",
+    "downloads": [
+      {
+        "title": "DME20-C (Updated 06/29/2020)",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip"
+      }
+    ],
+    "landing_page_sha256": "1086bdd28b8da01c32c83e08995d8d5487a3a6392aed08f6fc7a83e72ae0b55b",
+    "retrieved_utc": "2026-11-29T22:06:02.652043+00:00"
+  },
+  {
+    "title": "DME20-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-d",
+    "downloads": [
+      {
+        "title": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip"
+      }
+    ],
+    "landing_page_sha256": "0475c0cd57ffc8c032433ce888e7910d38df1b5295cb00c37cda156943fb4667",
+    "retrieved_utc": "2026-11-29T22:06:06.390993+00:00"
+  }
+]

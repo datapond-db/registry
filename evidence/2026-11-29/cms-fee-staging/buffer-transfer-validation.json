@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "rows": 2000,
+  "cells": 18000,
+  "strict_parser": true,
+  "ignore_errors": false,
+  "features": [
+    "leading-zero identifiers",
+    "empty strings",
+    "quotes",
+    "commas",
+    "Unicode",
+    "embedded CRLF",
+    "CR",
+    "literal NULL",
+    "literal backslash n"
+  ],
+  "temporary_disk_files": 0,
+  "seconds": 0.03029686300033063
+}

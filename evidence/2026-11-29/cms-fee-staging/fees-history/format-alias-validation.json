@@ -1,0 +1,90 @@
+[
+  {
+    "edition": "DME11_A",
+    "member": "DME2011_JAN.xlsx",
+    "canonical_table": "fees_dme11_a_15d874fd6d60_6",
+    "validation": {
+      "status": "verified_format_alias",
+      "rows": 2986,
+      "monetary_cells_checked": 164230,
+      "display_rounding_comparisons": 153185,
+      "rule": "Exact identifiers/descriptions; numeric equality or explicit two-decimal workbook currency display. Original CSV and workbook bytes remain unchanged."
+    }
+  },
+  {
+    "edition": "DME11_A",
+    "member": "DME2011_PENPUF.xlsx",
+    "canonical_table": "fees_dme11_a_15d874fd6d60_3",
+    "validation": {
+      "status": "verified_format_alias",
+      "rows": 48,
+      "monetary_cells_checked": 48,
+      "display_rounding_comparisons": 0,
+      "binary_representation_comparisons": [
+        {
+          "cell": "D19",
+          "workbook_xml": "18.510000000000002",
+          "csv": "18.51",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        },
+        {
+          "cell": "D27",
+          "workbook_xml": "304.58999999999997",
+          "csv": "304.59",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        },
+        {
+          "cell": "D30",
+          "workbook_xml": "8.7200000000000006",
+          "csv": "8.72",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        },
+        {
+          "cell": "D34",
+          "workbook_xml": "5.0599999999999996",
+          "csv": "5.06",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        },
+        {
+          "cell": "D43",
+          "workbook_xml": "2061.2600000000002",
+          "csv": "2061.26",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        },
+        {
+          "cell": "D46",
+          "workbook_xml": "2061.2600000000002",
+          "csv": "2061.26",
+          "rule": "At most one IEEE-754 ULP and 1e-12 absolute difference; stored binary representation only, original values unchanged"
+        }
+      ],
+      "rule": "Exact identifiers/descriptions; numeric equality, explicit two-decimal workbook currency display, or individually recorded one-ULP binary representation comparisons. Original CSV and workbook bytes remain unchanged."
+    }
+  },
+  {
+    "edition": "DME11_C",
+    "member": "DME11_JULY .xlsx",
+    "canonical_table": "fees_dme11_c_ce0b1aa9c713_7",
+    "validation": {
+      "status": "verified_format_alias",
+      "rows": 2984,
+      "monetary_cells_checked": 164120,
+      "display_rounding_comparisons": 153345,
+      "binary_representation_comparisons": [],
+      "rule": "Exact identifiers/descriptions; numeric equality, explicit two-decimal workbook currency display, or individually recorded one-ULP binary representation comparisons. Original CSV and workbook bytes remain unchanged."
+    }
+  },
+  {
+    "edition": "DME12_A",
+    "member": "DME2012 JAN.xlsx",
+    "canonical_table": "fees_dme12_a_cba11b35dcd0_4",
+    "validation": {
+      "status": "verified_format_alias",
+      "rows": 2987,
+      "monetary_cells_checked": 164285,
+      "display_rounding_comparisons": 152231,
+      "binary_representation_comparisons": [],
+      "rule": "Exact identifiers/descriptions; numeric equality, explicit two-decimal workbook currency display, or individually recorded one-ULP binary representation comparisons. Original CSV and workbook bytes remain unchanged."
+    }
+  }
+]

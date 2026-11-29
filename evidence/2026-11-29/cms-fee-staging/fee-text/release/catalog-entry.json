@@ -1,0 +1,18 @@
+{
+  "id": "cms-dmepos-fee-text",
+  "name": "CMS DMEPOS Fee Long Records",
+  "description": "Complete selected CMS DMEPOS/PEN tilde-delimited long-record fee files, with byte-identical file aliases and unresolved layouts listed separately. These add base-year, status, region and pricing-change fields absent from the grid products. Per-table source editions define coverage; no claim of every historical quarter or format.",
+  "rows": 7735668,
+  "tables": 63,
+  "size_gb": 0.17921066284179688,
+  "source": "Centers for Medicare & Medicaid Services",
+  "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+  "github": "https://github.com/ian-nason/cms-dmepos-fee-text-database",
+  "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-fee-text-database",
+  "data_date_range": "Per-file source years and editions; see source lock",
+  "last_rebuilt": "2026-11-29",
+  "update_frequency": "CMS source updates",
+  "maintainer": "Ian Nason",
+  "license": "U.S. government works; CMS and third-party notices apply",
+  "updated": "2026-11-29"
+}

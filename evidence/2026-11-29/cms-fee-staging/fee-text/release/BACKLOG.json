@@ -1,0 +1,1616 @@
+{
+  "this_artifact": "Complete selected CMS DMEPOS/PEN tilde-delimited long-record fee files, with byte-identical file aliases and unresolved layouts listed separately. These add base-year, status, region and pricing-change fields absent from the grid products. Per-table source editions define coverage; no claim of every historical quarter or format.",
+  "pending": [
+    {
+      "edition": "DME26-D",
+      "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+      "member": "Former CBA Fee Schedule File - OCT2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-D",
+      "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule - OCT2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-D",
+      "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+      "member": "Former CBA ZIP Code File - OCT2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-D",
+      "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+      "member": "DME Rural Zip Code Quarter 4 2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-C",
+      "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+      "member": "Former CBA Fee Schedule File - JUL2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-C",
+      "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule - JUL2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-C",
+      "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+      "member": "Former CBA ZIP Code File  - JUL2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-C",
+      "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+      "member": "DME Rural Zip Code Quarter 3 2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-B",
+      "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+      "member": "Former CBA Fee Schedule File - APR2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-B",
+      "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule- APR2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-B",
+      "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+      "member": "Former CBA ZIP Code File - APR2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-B",
+      "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+      "member": "DME Rural Zip Code Quarter 2 2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-A",
+      "url": "https://www.cms.gov/files/zip/dme26.zip",
+      "member": "Former CBA Fee schedule File- JAN2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-A",
+      "url": "https://www.cms.gov/files/zip/dme26.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule- JAN2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-A",
+      "url": "https://www.cms.gov/files/zip/dme26.zip",
+      "member": "Former CBA ZIP Code File- JAN2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME26-A",
+      "url": "https://www.cms.gov/files/zip/dme26.zip",
+      "member": "DME Rural ZIP Code Quarter 1 2026.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-D",
+      "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+      "member": "DME Rural ZIP Code Quarter 4, 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-D",
+      "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+      "member": "Former CBA Fee Schedule File- OCT2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-D",
+      "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule- OCT2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-D",
+      "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+      "member": "Former CBA ZIP Code File- OCT2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-C",
+      "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+      "member": "DME Rural ZIP Code Quarter 3 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-C",
+      "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+      "member": "Former CBA ZIP Code File- JUL2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-C",
+      "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule- JUL2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-C",
+      "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+      "member": "Former CBA Fee Schedule File- July2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-B",
+      "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+      "member": "DME Rural ZIP Code Quarter 2, 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-B",
+      "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+      "member": "Former CBA Fee Schedule File- APR2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-B",
+      "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule- APR2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-B",
+      "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+      "member": "Former CBA ZIP Code File- APR2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-A",
+      "url": "https://www.cms.gov/files/zip/dme25.zip",
+      "member": "DME Rural ZIP Code Quarter 1, 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-A",
+      "url": "https://www.cms.gov/files/zip/dme25.zip",
+      "member": "Former CBA Fee Schedule File_JAN 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-A",
+      "url": "https://www.cms.gov/files/zip/dme25.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule - JAN 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME25-A",
+      "url": "https://www.cms.gov/files/zip/dme25.zip",
+      "member": "Former CBA ZIP Code File - JAN 2025.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-D",
+      "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+      "member": "DME Rural ZIP Code Quarter 4, 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-D",
+      "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+      "member": "Former CBA Fee Schedule File_OCT 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-D",
+      "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule_OCT 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-D",
+      "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+      "member": "Former CBA ZIP Code File_OCT 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-C",
+      "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+      "member": "DME Rural ZIP Code Quarter 3, 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-C",
+      "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+      "member": "Former CBA Fee Schedule File_July 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-C",
+      "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule_July 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-C",
+      "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+      "member": "Former CBA ZIP Code File_July 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-B",
+      "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+      "member": "DME Rural ZIP Code Quarter 2, 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-B",
+      "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+      "member": "Former CBA Fee Schedule File_April 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-B",
+      "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule_April 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-B",
+      "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+      "member": "Former CBA ZIP Code File_April 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-A",
+      "url": "https://www.cms.gov/files/zip/dme24.zip",
+      "member": "DME Rural ZIP Code Quarter 1, 2024.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-A",
+      "url": "https://www.cms.gov/files/zip/dme24.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-A",
+      "url": "https://www.cms.gov/files/zip/dme24.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME24-A",
+      "url": "https://www.cms.gov/files/zip/dme24.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23C",
+      "url": "https://www.cms.gov/files/zip/dme23c.zip",
+      "member": "DME Rural ZIP Code Quarter 3, 2023.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23C",
+      "url": "https://www.cms.gov/files/zip/dme23c.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23C",
+      "url": "https://www.cms.gov/files/zip/dme23c.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23C",
+      "url": "https://www.cms.gov/files/zip/dme23c.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-D",
+      "url": "https://www.cms.gov/files/zip/dme23d.zip",
+      "member": "DME Rural ZIP Code Quarter 4, 2023.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-D",
+      "url": "https://www.cms.gov/files/zip/dme23d.zip",
+      "member": "Former CBA Fee schedule.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-D",
+      "url": "https://www.cms.gov/files/zip/dme23d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-D",
+      "url": "https://www.cms.gov/files/zip/dme23d.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-B",
+      "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+      "member": "DME Rural ZIP Code Quarter 2, 2023.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-B",
+      "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-B",
+      "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-B",
+      "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+      "member": "Former CBA ZIP code file.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-A",
+      "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+      "member": "DME Rural Zip Code Quarter 1, 2023.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-A",
+      "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-A",
+      "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME23-A",
+      "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+      "member": "Former CBA ZIP Code File PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-R",
+      "url": "https://www.cms.gov/files/zip/dme22-r.zip",
+      "member": "List of HCPCS Codes Impacted_11-10-22 .txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-D",
+      "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-D",
+      "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-D",
+      "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-D",
+      "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+      "member": "Rural ZIP Code Quarter 4, 2022 File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-C",
+      "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+      "member": "DMERuralZip_Q32022.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-C",
+      "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-C",
+      "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-C",
+      "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-B",
+      "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+      "member": "DMERuralZIP_Q220222.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-B",
+      "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-B",
+      "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-B",
+      "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+      "member": "Former CBA Zip Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-A",
+      "url": "https://www.cms.gov/files/zip/dme22.zip",
+      "member": "DMERuralZip_Q12022.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-A",
+      "url": "https://www.cms.gov/files/zip/dme22.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-A",
+      "url": "https://www.cms.gov/files/zip/dme22.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME22-A",
+      "url": "https://www.cms.gov/files/zip/dme22.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME21-D",
+      "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+      "member": "DMERuralZip_Q42021.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME21-D",
+      "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME21-D",
+      "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME21-D",
+      "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-D",
+      "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+      "member": "DMERuralZip_Q42020.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-D",
+      "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-D",
+      "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-D",
+      "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-CARES",
+      "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+      "member": "DMERuralZip_Q22020.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-CARES",
+      "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-CARES",
+      "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-CARES",
+      "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-C",
+      "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+      "member": "DMERuralZip_Q32020.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-C",
+      "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-C",
+      "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-C",
+      "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-B",
+      "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+      "member": "DMERuralZip_Q22020.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-B",
+      "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-B",
+      "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-B",
+      "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-A",
+      "url": "https://www.cms.gov/files/zip/dme20.zip",
+      "member": "DMERuralZip_Q12020.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-A",
+      "url": "https://www.cms.gov/files/zip/dme20.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-A",
+      "url": "https://www.cms.gov/files/zip/dme20.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME20-A",
+      "url": "https://www.cms.gov/files/zip/dme20.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+      "member": "DMERuralZip_Q22019.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+      "member": "DMERuralZip_Q42019.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+      "member": "DMERuralzip_Q32019.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+      "member": "Former CBA ZIP Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+      "member": "DMEPOS_JAN.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6063423488,
+      "required_bytes": 6107079455
+    },
+    {
+      "edition": "DME19-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+      "member": "DMERuralZip_Q12019.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+      "member": "Former CBA Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+      "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME19-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+      "member": "Former CBA Zip Code File.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME18-IFC",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-ifc.zip",
+      "member": "DMERuralZip_Q22018.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME18-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-d.zip",
+      "member": "DMERuralZip_Q42018.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME18-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-c.zip",
+      "member": "DMERuralZip_Q32018.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME18-B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-b.zip",
+      "member": "DMERuralZip_Q22018.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME18-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-a.zip",
+      "member": "DMERuralZip_Q12018.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME17-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-d.zip",
+      "member": "DMEPOS_OCT.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6047404032,
+      "required_bytes": 6048018269
+    },
+    {
+      "edition": "DME17-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-d.zip",
+      "member": "DMERuralZip_Q42017.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME17-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-c.zip",
+      "member": "DME2017_JUL_V0620.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6047404032,
+      "required_bytes": 6048035918
+    },
+    {
+      "edition": "DME17-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-c.zip",
+      "member": "DMERuralZip_Q32017.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME17-B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-b.zip",
+      "member": "DMEPOS_PUBLIC_PC2_V0223_V2.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6047404032,
+      "required_bytes": 6047983130
+    },
+    {
+      "edition": "DME17-B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-b.zip",
+      "member": "DMERuralZip_Q22017.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME17-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip",
+      "member": "DME2017_JAN_12222016.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6047404032,
+      "required_bytes": 6053267654
+    },
+    {
+      "edition": "DME17-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip",
+      "member": "DMERuralZip_Q12017_V11142017.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME16-D",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-d.zip",
+      "member": "DME RuralZip_Q42016.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME16-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip",
+      "member": "DMEP2 PUBLIC_2016_CURES RERUN_V0426.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6046875648,
+      "required_bytes": 6052698434
+    },
+    {
+      "edition": "DME16-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip",
+      "member": "Q 3 2016 ZIP CODE PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME16-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip",
+      "member": "DME2016_JAN_V1208.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6046347264,
+      "required_bytes": 6047637941
+    },
+    {
+      "edition": "DME16-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip",
+      "member": "DMERuralZIP_Q12016_V1123.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME-16-B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-b.zip",
+      "member": "DMERuralZIP_Q22016.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME15-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-c.zip",
+      "member": "DME2015_July.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6045517199
+    },
+    {
+      "edition": "DME15-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-c.zip",
+      "member": "DMEPEN_JAN_V1110.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME15-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-a.zip",
+      "member": "DME2015_JAN_V1125.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6045550907
+    },
+    {
+      "edition": "DME15-A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-a.zip",
+      "member": "DMEPEN_JAN_V1110.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME14_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-c.zip",
+      "member": "DME2014 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME14_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-c.zip",
+      "member": "DME2014 OCT.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6045524831
+    },
+    {
+      "edition": "DME14_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-b.zip",
+      "member": "DME2014 APR_V4.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6045499709
+    },
+    {
+      "edition": "DME14_B",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-b.zip",
+      "member": "DME2014 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME14_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-a.zip",
+      "member": "DME2014 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME14_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-a.zip",
+      "member": "DME2014 Jan_v3.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6047674034
+    },
+    {
+      "edition": "DME13_B.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13_b.zip",
+      "member": "DME2013 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME13_A.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-a.zip",
+      "member": "DME2013 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME13-C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-c-file.zip",
+      "member": "DME2013 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME12_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_c.zip",
+      "member": "DME2012 PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME12_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a.zip",
+      "member": "DME2012 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME12_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2012puf.zip",
+      "member": "DME2012 JAN PEN PUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME11_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c.zip",
+      "member": "DME2011 PENPUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME11_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2011puf.zip",
+      "member": "DME2011 PENPUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME11_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_penpuf_text.zip",
+      "member": "DME2011_PENPUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME11_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_a.zip",
+      "member": "DME2011 PENPUF.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME10_OCT",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_oct.zip",
+      "member": "pen10puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME10_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c.zip",
+      "member": "pen10puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d10_janR",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d10_janr.zip",
+      "member": "pen10puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "2010 DME Fee Schedule  V2",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepufjul2010v26-18-10_text.zip",
+      "member": "DME JULY 2010 PUF JUNE 18 2010.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6047386877
+    },
+    {
+      "edition": "2010 DME Fee Schedule  V2",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/2010dmev2.zip",
+      "member": "DME JULY 2010 PUF JUNE 18 2010.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6047386877
+    },
+    {
+      "edition": "2010 DME Fee Schedule  V2",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/2010dmev2.zip",
+      "member": "pen10puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D09_JanR.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_janr.zip",
+      "member": "pen09puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D09_JanR.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_janr.zip",
+      "member": "d09_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6047514716
+    },
+    {
+      "edition": "D09_Jan_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_jan_c.zip",
+      "member": "d09_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6042406912,
+      "required_bytes": 6047514239
+    },
+    {
+      "edition": "D09_Jan_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_jan_c.zip",
+      "member": "pen09puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D08_JANR2.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip",
+      "member": "pen08puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D08_JANR2.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip",
+      "member": "d08chg.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D08_Jan_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_jan_c.zip",
+      "member": "pen08puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D08_Jan_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_jan_c.zip",
+      "member": "d08_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041509136
+    },
+    {
+      "edition": "D07_JAN_R.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_r.zip",
+      "member": "pen07puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D07_JAN_R.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_r.zip",
+      "member": "d07_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041685617
+    },
+    {
+      "edition": "D07_Jan_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_c.zip",
+      "member": "pen07puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D07_Jan_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_c.zip",
+      "member": "d07_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041644913
+    },
+    {
+      "edition": "D07_JAN.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan.zip",
+      "member": "d07_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041685617
+    },
+    {
+      "edition": "D07_JAN.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan.zip",
+      "member": "pen07puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d06_jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_r.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d06_jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_r.zip",
+      "member": "D06_JAN.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6040404872
+    },
+    {
+      "edition": "D06_JAN_I.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_i.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D06_JAN_I.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_i.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041570978
+    },
+    {
+      "edition": "D06_JAN_H.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_h.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041570978
+    },
+    {
+      "edition": "D06_JAN_H.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_h.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D06_JAN_F.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_g.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6041570978
+    },
+    {
+      "edition": "D06_JAN_F.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_g.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D06_JAN_D.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_d.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D06_JAN_D.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_d.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6040804757
+    },
+    {
+      "edition": "D06_JAN_C2.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_c2.zip",
+      "member": "d06_jan2.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6040741157
+    },
+    {
+      "edition": "D06_JAN_C2.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_c2.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "D06_JAN_B.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_b.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6040469585
+    },
+    {
+      "edition": "D06_JAN_B.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_b.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d06_jan.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan.zip",
+      "member": "pen06puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d06_jan.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan.zip",
+      "member": "d06_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6038994944,
+      "required_bytes": 6040421567
+    },
+    {
+      "edition": "d05_Janr2.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_janr2.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jand.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jand.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037481657
+    },
+    {
+      "edition": "d05_Jand.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jand.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_r.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037672934
+    },
+    {
+      "edition": "d05_Jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_r.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_d.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6038969738
+    },
+    {
+      "edition": "d05_Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_d.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_c.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6038668274
+    },
+    {
+      "edition": "d05_Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_c.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jan_b3.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b3.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037718408
+    },
+    {
+      "edition": "d05_Jan_b3.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b3.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d05_Jan_b.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b.zip",
+      "member": "d05_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037650833
+    },
+    {
+      "edition": "d05_Jan_b.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b.zip",
+      "member": "pen05puf.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d04_Jand.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jand.zip",
+      "member": "d04_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6040547495
+    },
+    {
+      "edition": "d04_Jand.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jand.zip",
+      "member": "pen04puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d04_Janc.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janc.zip",
+      "member": "d04_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6041276033
+    },
+    {
+      "edition": "d04_Janc.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janc.zip",
+      "member": "pen04puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d04_Janb.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janb.zip",
+      "member": "d04_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6041142155
+    },
+    {
+      "edition": "d04_Janb.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janb.zip",
+      "member": "pen04puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d04_Jan.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jan.zip",
+      "member": "d04_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6041026403
+    },
+    {
+      "edition": "d04_Jan.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jan.zip",
+      "member": "pen04puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d03_Jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_r.zip",
+      "member": "d03_jan.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6036427487
+    },
+    {
+      "edition": "d03_Jan_r.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_r.zip",
+      "member": "pen03puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d03_Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_d.zip",
+      "member": "d03_Jan_d.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037242521
+    },
+    {
+      "edition": "d03_Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_d.zip",
+      "member": "pen03puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d03_Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_c.zip",
+      "member": "pen03puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d03_Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_c.zip",
+      "member": "d03_Jan_C.TXT",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6037145690
+    },
+    {
+      "edition": "d03_Jan_b.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_b.zip",
+      "member": "d03_Jan_b.txt",
+      "reason": "disk preflight",
+      "free_bytes": 6035582976,
+      "required_bytes": 6036579173
+    },
+    {
+      "edition": "d03_Jan_b.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_b.zip",
+      "member": "pen03puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_d.zip",
+      "member": "d02_jan_0912.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_d.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_d.zip",
+      "member": "pen02puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_c.zip",
+      "member": "pen02puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_c.zip",
+      "member": "d02_jan_0627.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_a.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_a.zip",
+      "member": "pen02puf.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d02Jan_a.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_a.zip",
+      "member": "dme_a_1217.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME01_A.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme01_a.zip",
+      "member": "DME01.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d01July_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01july_c.zip",
+      "member": "dme0701.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "d01Jan_c.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01jan_c.zip",
+      "member": "dme0101.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME00_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_c.zip",
+      "member": "dme00st.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME00_B.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_b.zip",
+      "member": "dme00st.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME99_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+      "member": "DMEREAD.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME99_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+      "member": "DMEBACK.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME99_C.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+      "member": "DME99ST.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME98_D.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme98_d.zip",
+      "member": "DMEBACK.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME98_D.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme98_d.zip",
+      "member": "DMEREAD.TXT",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "L-Code-Pricing-Update.zip",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-l-code-update-file.zip",
+      "member": "L Code Pricing Update.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    },
+    {
+      "edition": "DME_Rural Zip and Formats",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-rural-zip-and-formats.zip",
+      "member": "DMERuralZIP.txt",
+      "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+    }
+  ],
+  "aliases": [
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME-21AR",
+      "url": "https://www.cms.gov/files/zip/dme-21ar.zip",
+      "archive_path": "fees-history/archives/54d5e4da37e4.zip",
+      "archive_sha256": "e6c340724637fc938d2fd85efbad2c93888c276f8c112573ccdc086489a253c2",
+      "member": "DMEPEN_Jan.txt",
+      "member_sha256": "9deb2aad17b03cb02ecfb6fe48de881ec445e08b05a069c32d47882436027458",
+      "alias_table": "text_4df6d28cae26_33fed5111d"
+    },
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME12_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a_text.zip",
+      "archive_path": "fees/archives/7f4aa694b2f2.zip",
+      "archive_sha256": "5ee7607582b6468a0351480219342e6aa37c26a6daed5312ed931e70f9737b15",
+      "member": "DME2012 JAN.txt",
+      "member_sha256": "5d45432ec25f4d7657b2ba1ab5cf158c47e30c3ac8612dc26cd17bdb313f8993",
+      "alias_table": "text_cba11b35dcd0_aaf8d90df0"
+    },
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME11_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c_text.zip",
+      "archive_path": "fees/archives/3c6a63d9de06.zip",
+      "archive_sha256": "49fd9128cf93fe47a01f789bad56d59ae8f473e65fd08afeed7eb596f8c159c4",
+      "member": "DME11_JULY.TXT",
+      "member_sha256": "ccbb47c37da251154e91a85b4a0d7a8065fa6a43febc19371d7f21172ce0bb25",
+      "alias_table": "text_ce0b1aa9c713_c0056afdae"
+    },
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME11_A",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_jan_text.zip",
+      "archive_path": "fees/archives/dfa279d56e17.zip",
+      "archive_sha256": "5a61411a87af4525057c200eac74b67d069a37b0906f804493f3a7f1ae7d34b6",
+      "member": "DME2011_JAN.TXT",
+      "member_sha256": "09e0806a0690fbc8303563d798ee0d5a1659f780af6d5239689d2f7bbe4f272b",
+      "alias_table": "text_15d874fd6d60_7cff4078ae"
+    },
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME10_OCT",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme_oct_2010_puf_08162010.zip",
+      "archive_path": "fees/archives/118adee1bf3a.zip",
+      "archive_sha256": "a226cd5511c9e4d8458e6e8a118db78851163bcb5bd632ccd46a5aa72ca2f900",
+      "member": "DME OCT 2010 PUF AUG 16 2010.txt",
+      "member_sha256": "3318b9b57f58b5f250802d91cb7825a0351d8e4349ca756f63c8a0cea0f3eaf6",
+      "alias_table": "text_39e01a877a05_0095dc972d"
+    },
+    {
+      "status": "byte_identical_alias",
+      "edition": "DME10_C",
+      "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c_text.zip",
+      "archive_path": "fees/archives/f7f2b26bdb0e.zip",
+      "archive_sha256": "80ee793d070e506fd87ed91dbf0dfa9cabfa795f00b65d0d365bff13f265d94b",
+      "member": "DME10_C_JULY_2010_PUF.txt",
+      "member_sha256": "36b09f04f8952951ef6466704aab3a275cc1d2165772ada7a40e592fa541b0fc",
+      "alias_table": "text_dbce01b2ed30_7bfe31e0d4"
+    }
+  ],
+  "publication_blocker": "Authenticated HojosDojo volume is below the 5 GiB reserve; cloud has no publishing session."
+}

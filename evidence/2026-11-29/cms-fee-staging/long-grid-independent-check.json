@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "edition": "DME26-D",
+  "long_member": "DMEPOS_OCT.txt",
+  "grid_member": "DMEPOS_OCT.csv",
+  "hcpcs": "A4216",
+  "state": "AK",
+  "grid_column": "AK (NR)",
+  "long_updated_fee": "000000.99",
+  "grid_fee": "0.99",
+  "note": "Independent source representation check for the contemporary long-record field mapping; complete source-byte checks are separately recorded for every ingested long file."
+}

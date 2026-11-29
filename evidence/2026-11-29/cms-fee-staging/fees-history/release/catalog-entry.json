@@ -1,0 +1,18 @@
+{
+  "id": "cms-dmepos-fees-history",
+  "name": "CMS DMEPOS Historical Fee Products",
+  "description": "Complete selected CSV and tab-delimited fee products plus a legacy binary grid mislabeled CSV from the 121 inventoried pre-2026 CMS downloads, covering listed editions 1998\u20132025. Individual tables and omitted representations are enumerated. This is not a claim of every historical quarter or every distinct legacy text/workbook variant.",
+  "rows": 1408459,
+  "tables": 294,
+  "size_gb": 0.4336051940917969,
+  "source": "Centers for Medicare & Medicaid Services",
+  "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+  "github": "https://github.com/ian-nason/cms-dmepos-fees-history-database",
+  "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-history-database",
+  "data_date_range": "Listed editions 1998\u20132025; per-file scope",
+  "last_rebuilt": "2026-11-29",
+  "update_frequency": "CMS source updates",
+  "maintainer": "Ian Nason",
+  "license": "U.S. government works; CMS and third-party notices apply",
+  "updated": "2026-11-29"
+}

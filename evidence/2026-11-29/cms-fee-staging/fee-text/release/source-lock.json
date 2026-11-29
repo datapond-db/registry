@@ -1,0 +1,4562 @@
+{
+  "schema_version": 2,
+  "dataset": "cms-dmepos-fee-text",
+  "scope": "Complete selected CMS DMEPOS/PEN tilde-delimited long-record fee files, with byte-identical file aliases and unresolved layouts listed separately. These add base-year, status, region and pricing-change fields absent from the grid products. Per-table source editions define coverage; no claim of every historical quarter or format.",
+  "database": {
+    "database_sha256": "5c038a5110f14c2b17a1fa4b4e2ad35e364d3301244fb536268e5951d3450eca",
+    "bytes": 192425984,
+    "rows": 7735668,
+    "tables": [
+      {
+        "table": "text_257a6a8b5aa5_048fae9eee",
+        "rows": 187514,
+        "member": "DMEPOS_OCT.txt"
+      },
+      {
+        "table": "text_057b00beb8bd_be3ede6086",
+        "rows": 187143,
+        "member": "DMEPOS_JUL.txt"
+      },
+      {
+        "table": "text_b866d4cd6cb8_90db17dd95",
+        "rows": 187143,
+        "member": "DMEPOS_APR.txt"
+      },
+      {
+        "table": "text_a646dff868c0_c606f65977",
+        "rows": 186295,
+        "member": "DMEPOS26_JAN.txt"
+      },
+      {
+        "table": "text_a646dff868c0_dbc00b3425",
+        "rows": 2650,
+        "member": "DMEPEN26_JAN.txt"
+      },
+      {
+        "table": "text_1c225243ba73_dfb80d880f",
+        "rows": 186136,
+        "member": "DMEPOS25_Oct.txt"
+      },
+      {
+        "table": "text_b7537e8ae7b2_3827333983",
+        "rows": 186083,
+        "member": "DMEPOS25_JUL.txt"
+      },
+      {
+        "table": "text_b7537e8ae7b2_dc9f7fa92b",
+        "rows": 2650,
+        "member": "DMEPEN25_JUL.txt"
+      },
+      {
+        "table": "text_9716ff33d7b4_321a9e3d56",
+        "rows": 186083,
+        "member": "DMEPOS25_APR.txt"
+      },
+      {
+        "table": "text_4f40c0439259_46c5647a00",
+        "rows": 2650,
+        "member": "DMEPEN_JAN.txt"
+      },
+      {
+        "table": "text_4f40c0439259_cc002a7696",
+        "rows": 184811,
+        "member": "DMEPOS_JAN.txt"
+      },
+      {
+        "table": "text_9fb488023d8e_048fae9eee",
+        "rows": 184122,
+        "member": "DMEPOS_OCT.txt"
+      },
+      {
+        "table": "text_7ac3037e756a_20d5f3ca10",
+        "rows": 183327,
+        "member": "DMEPOS_Jul.txt"
+      },
+      {
+        "table": "text_f45e4398b6b0_e2cc614cc9",
+        "rows": 2809,
+        "member": "DMEPEN_APR.txt"
+      },
+      {
+        "table": "text_f45e4398b6b0_90db17dd95",
+        "rows": 183327,
+        "member": "DMEPOS_APR.txt"
+      },
+      {
+        "table": "text_8b4c6e43ffd0_46c5647a00",
+        "rows": 2597,
+        "member": "DMEPEN_JAN.txt"
+      },
+      {
+        "table": "text_8b4c6e43ffd0_cc002a7696",
+        "rows": 182691,
+        "member": "DMEPOS_JAN.txt"
+      },
+      {
+        "table": "text_2886030d7890_048fae9eee",
+        "rows": 178716,
+        "member": "DMEPOS_OCT.txt"
+      },
+      {
+        "table": "text_bfc4cc5c2746_790b3da305",
+        "rows": 178451,
+        "member": "DMEPOS_Apr.txt"
+      },
+      {
+        "table": "text_34cdbb157bf2_c8da9df692",
+        "rows": 2597,
+        "member": "DMEPEN_Jan.txt"
+      },
+      {
+        "table": "text_34cdbb157bf2_22659b411a",
+        "rows": 177921,
+        "member": "DMEPOS_Jan.txt"
+      },
+      {
+        "table": "text_b379da0d4de5_bf27ce361a",
+        "rows": 177921,
+        "member": "DMEPOS_Nov.txt"
+      },
+      {
+        "table": "text_47a54d24b6c1_84ddb8573f",
+        "rows": 177921,
+        "member": "DMEPOS_Oct.txt"
+      },
+      {
+        "table": "text_f0d9b2520b13_c8da9df692",
+        "rows": 2597,
+        "member": "DMEPEN_Jan.txt"
+      },
+      {
+        "table": "text_f0d9b2520b13_22659b411a",
+        "rows": 176861,
+        "member": "DMEPOS_Jan.txt"
+      },
+      {
+        "table": "text_c7143ed0d8b7_84ddb8573f",
+        "rows": 176808,
+        "member": "DMEPOS_Oct.txt"
+      },
+      {
+        "table": "text_4df6d28cae26_33fed5111d",
+        "rows": 2597,
+        "member": "DMEPEN_Apr.txt"
+      },
+      {
+        "table": "text_4df6d28cae26_790b3da305",
+        "rows": 176808,
+        "member": "DMEPOS_Apr.txt"
+      },
+      {
+        "table": "text_7c87b749f39a_c8da9df692",
+        "rows": 2597,
+        "member": "DMEPEN_Jan.txt"
+      },
+      {
+        "table": "text_7c87b749f39a_22659b411a",
+        "rows": 176808,
+        "member": "DMEPOS_Jan.txt"
+      },
+      {
+        "table": "text_54d5e4da37e4_22659b411a",
+        "rows": 176808,
+        "member": "DMEPOS_Jan.txt"
+      },
+      {
+        "table": "text_36bc2f19b2df_ef56f37998",
+        "rows": 2544,
+        "member": "DMEPEN_CARES.txt"
+      },
+      {
+        "table": "text_36bc2f19b2df_a46fac02e9",
+        "rows": 171349,
+        "member": "DMEPOS_CARES.txt"
+      },
+      {
+        "table": "text_89a13b89f01f_c859ca110f",
+        "rows": 2597,
+        "member": "DMEPEN20_JUL.txt"
+      },
+      {
+        "table": "text_89a13b89f01f_431efa7d32",
+        "rows": 176967,
+        "member": "DMEPOS20_JUL.txt"
+      },
+      {
+        "table": "text_42ed9fa0a608_46c5647a00",
+        "rows": 2544,
+        "member": "DMEPEN_JAN.txt"
+      },
+      {
+        "table": "text_42ed9fa0a608_cc002a7696",
+        "rows": 171349,
+        "member": "DMEPOS_JAN.txt"
+      },
+      {
+        "table": "text_9ee9d694e356_9c977034a7",
+        "rows": 170925,
+        "member": "DME19_APR.txt"
+      },
+      {
+        "table": "text_3dc6aab85704_048fae9eee",
+        "rows": 171349,
+        "member": "DMEPOS_OCT.txt"
+      },
+      {
+        "table": "text_e5983de62f9d_be3ede6086",
+        "rows": 171296,
+        "member": "DMEPOS_JUL.txt"
+      },
+      {
+        "table": "text_734922e75828_46c5647a00",
+        "rows": 2544,
+        "member": "DMEPEN_JAN.txt"
+      },
+      {
+        "table": "text_f6bc8efe2f54_a83ef29c42",
+        "rows": 170766,
+        "member": "DMEPOS_IFC.txt"
+      },
+      {
+        "table": "text_f6bc8efe2f54_dec40f0a82",
+        "rows": 2544,
+        "member": "PEN_IFC.txt"
+      },
+      {
+        "table": "text_9d16378626e3_be3ede6086",
+        "rows": 170766,
+        "member": "DMEPOS_JUL.txt"
+      },
+      {
+        "table": "text_7646c4c4cb2c_90db17dd95",
+        "rows": 155608,
+        "member": "DMEPOS_APR.txt"
+      },
+      {
+        "table": "text_4c67d09b48a7_46c5647a00",
+        "rows": 2385,
+        "member": "DMEPEN_JAN.txt"
+      },
+      {
+        "table": "text_4c67d09b48a7_cc002a7696",
+        "rows": 155078,
+        "member": "DMEPOS_JAN.txt"
+      },
+      {
+        "table": "text_28fa18c3615a_f879a0a1d8",
+        "rows": 2385,
+        "member": "DMEPEN_JAN_12222016.txt"
+      },
+      {
+        "table": "text_e9d00c7f3d2f_e737c54465",
+        "rows": 2756,
+        "member": "DMEPENP2 PUBLIC_2016_CURES RERUN_V0418.txt"
+      },
+      {
+        "table": "text_55e0cfbc4c53_fc16b12253",
+        "rows": 2756,
+        "member": "DMEPEN_JAN_V1208.txt"
+      },
+      {
+        "table": "text_88ffa76413ab_08669413b6",
+        "rows": 153117,
+        "member": "DME2015_October.txt"
+      },
+      {
+        "table": "text_007c3f301d73_bc62afdba9",
+        "rows": 158417,
+        "member": "DME2013 APR.txt"
+      },
+      {
+        "table": "text_2b2583d6e336_dab0e72db9",
+        "rows": 158417,
+        "member": "DME2013 JAN.txt"
+      },
+      {
+        "table": "text_83226d3baeb1_c230627850",
+        "rows": 158470,
+        "member": "DME2013 JUL.txt"
+      },
+      {
+        "table": "text_dc50fc31a74a_3e88aead3b",
+        "rows": 158311,
+        "member": "DME2012 JUL.txt"
+      },
+      {
+        "table": "text_cba11b35dcd0_aaf8d90df0",
+        "rows": 158311,
+        "member": "DME2012 JAN.txt"
+      },
+      {
+        "table": "text_ce0b1aa9c713_c0056afdae",
+        "rows": 158152,
+        "member": "DME11_JULY.TXT"
+      },
+      {
+        "table": "text_15d874fd6d60_7cff4078ae",
+        "rows": 158258,
+        "member": "DME2011JAN.TXT"
+      },
+      {
+        "table": "text_39e01a877a05_0095dc972d",
+        "rows": 158470,
+        "member": "DME OCT 2010 Release.txt"
+      },
+      {
+        "table": "text_dbce01b2ed30_7bfe31e0d4",
+        "rows": 158470,
+        "member": "DME JULY 2010 PUF MAY 25 2010.txt"
+      },
+      {
+        "table": "text_90e7e141eda2_4eb98a2c38",
+        "rows": 158470,
+        "member": "d10_janR.txt"
+      },
+      {
+        "table": "text_9b8dc1a8691a_6e11f43c72",
+        "rows": 139443,
+        "member": "d08_jan.txt"
+      },
+      {
+        "table": "text_80f0dbab2530_4fe90624ad",
+        "rows": 127412,
+        "member": "d05_jan.txt"
+      }
+    ],
+    "smoke_query": "SELECT * FROM \"text_257a6a8b5aa5_048fae9eee\" LIMIT 5"
+  },
+  "files": [
+    {
+      "path": "sources/257a6a8b5aa5.zip",
+      "bytes": 4586361,
+      "sha256": "6b39ba518cb8c1e7f9623a71352e577354fa4f6d04f09775e827233e6a350e47"
+    },
+    {
+      "path": "sources/057b00beb8bd.zip",
+      "bytes": 5085402,
+      "sha256": "78bcc2956f2e00f70fb4016bd44be470fb34ac1cc65b7321aa25e8dadb8be478"
+    },
+    {
+      "path": "sources/b866d4cd6cb8.zip",
+      "bytes": 5105146,
+      "sha256": "24fcdd90166e75b6dc1301407ffd9485dcda040d609ea1f262e60384ffd4cfa7"
+    },
+    {
+      "path": "sources/a646dff868c0.zip",
+      "bytes": 5136538,
+      "sha256": "0c833db83f78e39a81aa0e2072b6e5f76e898045897033f2249c3d8f854e2349"
+    },
+    {
+      "path": "sources/1c225243ba73.zip",
+      "bytes": 4989898,
+      "sha256": "51e94b5b6c55becd2ff9c074223a9227de6cefe1852cf78f2f9e179445d91bf2"
+    },
+    {
+      "path": "sources/b7537e8ae7b2.zip",
+      "bytes": 5029750,
+      "sha256": "a7e1bb0efa0889950ff274fab8916d391d6e43f3f8709f56701f3fe568c526c9"
+    },
+    {
+      "path": "sources/9716ff33d7b4.zip",
+      "bytes": 4992327,
+      "sha256": "012139d8d6be3df3a8c4ea045a1801bc5638d3d0e1f194f3a2a9abfb04aa1054"
+    },
+    {
+      "path": "sources/4f40c0439259.zip",
+      "bytes": 5133497,
+      "sha256": "e76c295967d01ad8dd13f657bc5bc74856e478e814a3b1d92cb1b629a20e3712"
+    },
+    {
+      "path": "sources/9fb488023d8e.zip",
+      "bytes": 5087174,
+      "sha256": "351fce0268f5f220b152958210f442166700d04174bd6b3a0f5023799f520866"
+    },
+    {
+      "path": "sources/7ac3037e756a.zip",
+      "bytes": 5072445,
+      "sha256": "502fc40614b3c42711d5b6654cf8e783a571718eafba1214d51f67344d5c3035"
+    },
+    {
+      "path": "sources/f45e4398b6b0.zip",
+      "bytes": 5113623,
+      "sha256": "25107057d110c02865adaa7ddc28071142ac7a51c7f751fec59fd368f2ed4691"
+    },
+    {
+      "path": "sources/8b4c6e43ffd0.zip",
+      "bytes": 5100820,
+      "sha256": "1c5ce6330308e108edf9dcd887ea4a7addcf1d6696812e0b69d7154c7c162803"
+    },
+    {
+      "path": "sources/2886030d7890.zip",
+      "bytes": 5077019,
+      "sha256": "24a1295deed451aba46111e5c6a039137f6706a00c40851016a40049d8c34dcd"
+    },
+    {
+      "path": "sources/bfc4cc5c2746.zip",
+      "bytes": 5043319,
+      "sha256": "74888eaca8480b0dbcb5d97f3eb0d29968793937360785b093bf60f018e1fb15"
+    },
+    {
+      "path": "sources/34cdbb157bf2.zip",
+      "bytes": 5080379,
+      "sha256": "79c4eb5f50490f90525fd46531393d774f3429eef17befdbae63f6befbfa5a69"
+    },
+    {
+      "path": "sources/b379da0d4de5.zip",
+      "bytes": 3117468,
+      "sha256": "a3b7b41242886a6eed909b084792b2633bb936388e15f213bf5a476578c7761b"
+    },
+    {
+      "path": "sources/47a54d24b6c1.zip",
+      "bytes": 5030535,
+      "sha256": "eee5dccde5848451d195441fe5c4dc74e74107c605b3b4aecb0b7e3354771275"
+    },
+    {
+      "path": "sources/f0d9b2520b13.zip",
+      "bytes": 5116266,
+      "sha256": "019b2dbced7943086b340d9977ca930a73f4ed84564a3fd86a33a9989687fec0"
+    },
+    {
+      "path": "sources/c7143ed0d8b7.zip",
+      "bytes": 4732526,
+      "sha256": "48342ef7fcbfd8f5443750b0d0a4aea0ab2f0483df7e4024089a87ae331b4cdf"
+    },
+    {
+      "path": "sources/4df6d28cae26.zip",
+      "bytes": 4670257,
+      "sha256": "ff3b4045c958c617cf037f2e1fc1eec16cb6a764678594c0d70933dd4a6ab6cb"
+    },
+    {
+      "path": "sources/7c87b749f39a.zip",
+      "bytes": 4813074,
+      "sha256": "051785898e3ae3e3c873ee7e09b77b6b2e1019e766e26eb343f2e036fd3b9d6d"
+    },
+    {
+      "path": "sources/54d5e4da37e4.zip",
+      "bytes": 3150422,
+      "sha256": "e6c340724637fc938d2fd85efbad2c93888c276f8c112573ccdc086489a253c2"
+    },
+    {
+      "path": "sources/36bc2f19b2df.zip",
+      "bytes": 4664931,
+      "sha256": "f1e90281be988d5625638512eb1b33350e57f9bee12d0512fa7c675c74e0447e"
+    },
+    {
+      "path": "sources/89a13b89f01f.zip",
+      "bytes": 4758289,
+      "sha256": "5e2ed6dca3515373d937e29c92a14b66bd180818fdc13b01b6702a6e9634da63"
+    },
+    {
+      "path": "sources/42ed9fa0a608.zip",
+      "bytes": 4577352,
+      "sha256": "aaf521646970de2567639cdd4e62c76909b9ba3e2c2cebcd085ddcd6689dcd6b"
+    },
+    {
+      "path": "sources/9ee9d694e356.zip",
+      "bytes": 4546495,
+      "sha256": "5b5f27e91660aa6a8ddb0bc7d196d0b7f5e3082c350c91475d69413e8d668b04"
+    },
+    {
+      "path": "sources/3dc6aab85704.zip",
+      "bytes": 4545069,
+      "sha256": "60d66c451ce9c3b4f18bc1e89152528c04af7ffa82005d00ac12d3283d769198"
+    },
+    {
+      "path": "sources/e5983de62f9d.zip",
+      "bytes": 4547979,
+      "sha256": "0d53c7a8685871345f74ad79ded06b95d8656a99e8bdaa27c9ff76aa652a4b61"
+    },
+    {
+      "path": "sources/734922e75828.zip",
+      "bytes": 5601859,
+      "sha256": "a3069a1baca95d6841093befe6a4ad9c52543d64fd8d070518800a964f8f91ec"
+    },
+    {
+      "path": "sources/f6bc8efe2f54.zip",
+      "bytes": 3383520,
+      "sha256": "9511d532637f7e4b5bdc6a516484ac1432455c0a46de1b81c6a04c88a8a1ed81"
+    },
+    {
+      "path": "sources/9d16378626e3.zip",
+      "bytes": 3337963,
+      "sha256": "2d3b4687496e22bf28f5ec22a100808126e8fb4c602f9198695db5056f97663d"
+    },
+    {
+      "path": "sources/7646c4c4cb2c.zip",
+      "bytes": 3097230,
+      "sha256": "cd7ec03d644506f6b4a684429db758f32e1718f5e81957eabb6c0db66a2a48aa"
+    },
+    {
+      "path": "sources/4c67d09b48a7.zip",
+      "bytes": 3121306,
+      "sha256": "fc8a9f23ffb0c862d91dd271eb9de913a1886c1a0e284fe5e244a8ff2016b2fe"
+    },
+    {
+      "path": "sources/28fa18c3615a.zip",
+      "bytes": 3157293,
+      "sha256": "efa45834edf7e9fb9bded6d676bd017e1bb1293d903e8d2d6a27d5b8662dae98"
+    },
+    {
+      "path": "sources/e9d00c7f3d2f.zip",
+      "bytes": 3446709,
+      "sha256": "2ec51dfb846a4720920a9f6f33b4eb9f8f7723c4e41ba5c9a8e8dd9110f98e33"
+    },
+    {
+      "path": "sources/55e0cfbc4c53.zip",
+      "bytes": 3113235,
+      "sha256": "d557d058f553d0220dcecdf667397a28fad87b1f479f0802c988abdaf178bebe"
+    },
+    {
+      "path": "sources/88ffa76413ab.zip",
+      "bytes": 2204630,
+      "sha256": "7c9b6c3b6262e3b1fd1d9618ead7cf04533a2ae0db5739af6eddebec6a0e97ef"
+    },
+    {
+      "path": "sources/007c3f301d73.zip",
+      "bytes": 2483123,
+      "sha256": "622c1c109c6be4e099c7ba301d88927cbddd8307aab4f99f4cb37188682f2efa"
+    },
+    {
+      "path": "sources/2b2583d6e336.zip",
+      "bytes": 2472905,
+      "sha256": "0a207b284536aaa377618fd8be62ce60ea3c8103d2fe65057b8680ff1df652b9"
+    },
+    {
+      "path": "sources/83226d3baeb1.zip",
+      "bytes": 2474074,
+      "sha256": "0d36a3f31a5c2711a61a6da30390f9fb1772b493c6224b1474bde6360012a83b"
+    },
+    {
+      "path": "sources/dc50fc31a74a.zip",
+      "bytes": 2301621,
+      "sha256": "ad9fba68f705188268caa3a47e60cbb6a51d44946c56dabdbbad290abc23fab4"
+    },
+    {
+      "path": "sources/cba11b35dcd0.zip",
+      "bytes": 2358628,
+      "sha256": "e60759b44e9629941c7ddcf2ebd2684235e6a3d81eaca9dfc156cccbac73f41a"
+    },
+    {
+      "path": "sources/7f4aa694b2f2.zip",
+      "bytes": 1081913,
+      "sha256": "5ee7607582b6468a0351480219342e6aa37c26a6daed5312ed931e70f9737b15"
+    },
+    {
+      "path": "sources/ce0b1aa9c713.zip",
+      "bytes": 2354887,
+      "sha256": "588da8d38e8eed4afa687a71ada0b79c03b8c82656e556a9698349066e78b86d"
+    },
+    {
+      "path": "sources/3c6a63d9de06.zip",
+      "bytes": 1082490,
+      "sha256": "49fd9128cf93fe47a01f789bad56d59ae8f473e65fd08afeed7eb596f8c159c4"
+    },
+    {
+      "path": "sources/15d874fd6d60.zip",
+      "bytes": 2308058,
+      "sha256": "0a67a50bb599f6a2c79a0f70decc706c35ec80f5f8692c992e684f6b5d87b144"
+    },
+    {
+      "path": "sources/dfa279d56e17.zip",
+      "bytes": 1083489,
+      "sha256": "5a61411a87af4525057c200eac74b67d069a37b0906f804493f3a7f1ae7d34b6"
+    },
+    {
+      "path": "sources/39e01a877a05.zip",
+      "bytes": 2284500,
+      "sha256": "d4cd513b99f9cb83a165e431f7e9b30d17e2a990865590a57ae7dc0c195245c1"
+    },
+    {
+      "path": "sources/118adee1bf3a.zip",
+      "bytes": 1084427,
+      "sha256": "a226cd5511c9e4d8458e6e8a118db78851163bcb5bd632ccd46a5aa72ca2f900"
+    },
+    {
+      "path": "sources/dbce01b2ed30.zip",
+      "bytes": 1883986,
+      "sha256": "f48b56849849199bb1d4537feffc4d1fe4ed065a3388301e265b83ea93eddef5"
+    },
+    {
+      "path": "sources/f7f2b26bdb0e.zip",
+      "bytes": 1084371,
+      "sha256": "80ee793d070e506fd87ed91dbf0dfa9cabfa795f00b65d0d365bff13f265d94b"
+    },
+    {
+      "path": "sources/90e7e141eda2.zip",
+      "bytes": 2261231,
+      "sha256": "5181fb66e1feb29b1a12379f238c9e37eb3366208c6f3bc61cb564cbe3e49589"
+    },
+    {
+      "path": "sources/9b8dc1a8691a.zip",
+      "bytes": 1808675,
+      "sha256": "717fbdcad8483945acc9887e6ccd6a8f6bfd7aeab4dd0c81c88379ec89d88ed6"
+    },
+    {
+      "path": "sources/80f0dbab2530.zip",
+      "bytes": 1632966,
+      "sha256": "5047d02e420e59bcb6fa8418db656631a8f2d3b729aad8d2ba4c0efcd188b04d"
+    }
+  ],
+  "source_validation": {
+    "status": "Selected complete source files staged; public release and unresolved variants pending",
+    "tables": [
+      {
+        "status": "passed",
+        "table": "text_257a6a8b5aa5_048fae9eee",
+        "rows": 187514,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME26-D",
+        "source_years": [
+          "2026"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+        "archive_path": "fees/archives/257a6a8b5aa5.zip",
+        "archive_sha256": "6b39ba518cb8c1e7f9623a71352e577354fa4f6d04f09775e827233e6a350e47",
+        "member": "DMEPOS_OCT.txt",
+        "member_bytes": 20814054,
+        "member_sha256": "8edd942c647ab507cbaac73f70495c09b5c9570d941992be47064fd783217025",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6228295680,
+        "required_preflight": 6060296882,
+        "free_after": 6223056896
+      },
+      {
+        "status": "passed",
+        "table": "text_057b00beb8bd_be3ede6086",
+        "rows": 187143,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME26-C",
+        "source_years": [
+          "2026"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+        "archive_path": "fees/archives/057b00beb8bd.zip",
+        "archive_sha256": "78bcc2956f2e00f70fb4016bd44be470fb34ac1cc65b7321aa25e8dadb8be478",
+        "member": "DMEPOS_JUL.txt",
+        "member_bytes": 20772871,
+        "member_sha256": "ff1e71155d495c276ff2adb4350f870acb102a08346cf40a838bdac7c50f618a",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6223052800,
+        "required_preflight": 6060173333,
+        "free_after": 6218072064
+      },
+      {
+        "status": "passed",
+        "table": "text_b866d4cd6cb8_90db17dd95",
+        "rows": 187143,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME26-B",
+        "source_years": [
+          "2026"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+        "archive_path": "fees/archives/b866d4cd6cb8.zip",
+        "archive_sha256": "24fcdd90166e75b6dc1301407ffd9485dcda040d609ea1f262e60384ffd4cfa7",
+        "member": "DMEPOS_APR.txt",
+        "member_bytes": 20772873,
+        "member_sha256": "4167dec9897c471cc1400c3cdca45c6fe4cafee56da865bafae447131399659b",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6218067968,
+        "required_preflight": 6060173339,
+        "free_after": 6213611520
+      },
+      {
+        "status": "passed",
+        "table": "text_a646dff868c0_c606f65977",
+        "rows": 186295,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME26-A",
+        "source_years": [
+          "2026"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "archive_path": "fees/archives/a646dff868c0.zip",
+        "archive_sha256": "0c833db83f78e39a81aa0e2072b6e5f76e898045897033f2249c3d8f854e2349",
+        "member": "DMEPOS26_JAN.txt",
+        "member_bytes": 20678745,
+        "member_sha256": "e1d7120af368a0fe0a3d9b92a3d19a481911ce605cfe573089163c7468a98721",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6213607424,
+        "required_preflight": 6059890955,
+        "free_after": 6209146880
+      },
+      {
+        "status": "passed",
+        "table": "text_a646dff868c0_dbc00b3425",
+        "rows": 2650,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME26-A",
+        "source_years": [
+          "2026"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "archive_path": "fees/archives/a646dff868c0.zip",
+        "archive_sha256": "0c833db83f78e39a81aa0e2072b6e5f76e898045897033f2249c3d8f854e2349",
+        "member": "DMEPEN26_JAN.txt",
+        "member_bytes": 222600,
+        "member_sha256": "5ba162337eba7a6ebb4266816cb36b40a6abaedf7cea6b3cccfab2b940f60b8c",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6209142784,
+        "required_preflight": 5998522520,
+        "free_after": 6208880640
+      },
+      {
+        "status": "passed",
+        "table": "text_1c225243ba73_dfb80d880f",
+        "rows": 186136,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-D",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+        "archive_path": "fees/archives/1c225243ba73.zip",
+        "archive_sha256": "51e94b5b6c55becd2ff9c074223a9227de6cefe1852cf78f2f9e179445d91bf2",
+        "member": "DMEPOS25_Oct.txt",
+        "member_bytes": 20661096,
+        "member_sha256": "61d4c6cce48343a8a958051bd91b9c1bd524e16eb330a3d792edc1c19debbc01",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6208876544,
+        "required_preflight": 6059838008,
+        "free_after": 6204682240
+      },
+      {
+        "status": "passed",
+        "table": "text_b7537e8ae7b2_3827333983",
+        "rows": 186083,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-C",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "archive_path": "fees/archives/b7537e8ae7b2.zip",
+        "archive_sha256": "a7e1bb0efa0889950ff274fab8916d391d6e43f3f8709f56701f3fe568c526c9",
+        "member": "DMEPOS25_JUL.txt",
+        "member_bytes": 20655213,
+        "member_sha256": "3f1d3377db92dc3aa0d243fe231465a222b49d11e4617ac6f30f2d2257993e4a",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6204678144,
+        "required_preflight": 6059820359,
+        "free_after": 6200221696
+      },
+      {
+        "status": "passed",
+        "table": "text_b7537e8ae7b2_dc9f7fa92b",
+        "rows": 2650,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-C",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "archive_path": "fees/archives/b7537e8ae7b2.zip",
+        "archive_sha256": "a7e1bb0efa0889950ff274fab8916d391d6e43f3f8709f56701f3fe568c526c9",
+        "member": "DMEPEN25_JUL.txt",
+        "member_bytes": 222600,
+        "member_sha256": "e69d015b22190d4c0ad3bbc4ca220f5a60820595146d1354eebe6ff8df2d7ed9",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6200217600,
+        "required_preflight": 5998522520,
+        "free_after": 6199693312
+      },
+      {
+        "status": "passed",
+        "table": "text_9716ff33d7b4_321a9e3d56",
+        "rows": 186083,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-B",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+        "archive_path": "fees/archives/9716ff33d7b4.zip",
+        "archive_sha256": "012139d8d6be3df3a8c4ea045a1801bc5638d3d0e1f194f3a2a9abfb04aa1054",
+        "member": "DMEPOS25_APR.txt",
+        "member_bytes": 20189238,
+        "member_sha256": "b6195f2707137d9ab07e13d5b050edd964af25665beed71004053165a01cbe2d",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6161604608,
+        "required_preflight": 6058422434,
+        "free_after": 6157148160
+      },
+      {
+        "status": "passed",
+        "table": "text_4f40c0439259_46c5647a00",
+        "rows": 2650,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-A",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "archive_path": "fees/archives/4f40c0439259.zip",
+        "archive_sha256": "e76c295967d01ad8dd13f657bc5bc74856e478e814a3b1d92cb1b629a20e3712",
+        "member": "DMEPEN_JAN.txt",
+        "member_bytes": 208609,
+        "member_sha256": "a8264a780aa808e7e868871a9aec087cff951c9eb7d68165137f1c017747aa8a",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6157144064,
+        "required_preflight": 5998480547,
+        "free_after": 6156881920
+      },
+      {
+        "status": "passed",
+        "table": "text_4f40c0439259_cc002a7696",
+        "rows": 184811,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME25-A",
+        "source_years": [
+          "2025"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "archive_path": "fees/archives/4f40c0439259.zip",
+        "archive_sha256": "e76c295967d01ad8dd13f657bc5bc74856e478e814a3b1d92cb1b629a20e3712",
+        "member": "DMEPOS_JAN.txt",
+        "member_bytes": 20049742,
+        "member_sha256": "13e70a5136b24c8139939eca6d2eaefc4eabab9d4715e7ac50b1e3773534e81f",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6156877824,
+        "required_preflight": 6058003946,
+        "free_after": 6152421376
+      },
+      {
+        "status": "passed",
+        "table": "text_9fb488023d8e_048fae9eee",
+        "rows": 184122,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-D",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+        "archive_path": "fees/archives/9fb488023d8e.zip",
+        "archive_sha256": "351fce0268f5f220b152958210f442166700d04174bd6b3a0f5023799f520866",
+        "member": "DMEPOS_OCT.txt",
+        "member_bytes": 19974535,
+        "member_sha256": "61f6987c568338c0ba07facc28ad60042422da6b18dbfcbc6e3d40a00b110cfc",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6152417280,
+        "required_preflight": 6057778325,
+        "free_after": 6148485120
+      },
+      {
+        "status": "passed",
+        "table": "text_7ac3037e756a_20d5f3ca10",
+        "rows": 183327,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-C",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+        "archive_path": "fees/archives/7ac3037e756a.zip",
+        "archive_sha256": "502fc40614b3c42711d5b6654cf8e783a571718eafba1214d51f67344d5c3035",
+        "member": "DMEPOS_Jul.txt",
+        "member_bytes": 19888145,
+        "member_sha256": "5767d8f3f798b9012ec14ce4a2b748fe22d5e2aec1a53a8641605d6e7ce6e2d4",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6148481024,
+        "required_preflight": 6057519155,
+        "free_after": 6144024576
+      },
+      {
+        "status": "passed",
+        "table": "text_f45e4398b6b0_e2cc614cc9",
+        "rows": 2809,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-B",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "archive_path": "fees/archives/f45e4398b6b0.zip",
+        "archive_sha256": "25107057d110c02865adaa7ddc28071142ac7a51c7f751fec59fd368f2ed4691",
+        "member": "DMEPEN_APR.txt",
+        "member_bytes": 221647,
+        "member_sha256": "f192d7f8ae60403c3f653b154d9dcc9f9f2ebecf1bff1d19721459e3ea3dee39",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6144020480,
+        "required_preflight": 5998519661,
+        "free_after": 6143496192
+      },
+      {
+        "status": "passed",
+        "table": "text_f45e4398b6b0_90db17dd95",
+        "rows": 183327,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-B",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "archive_path": "fees/archives/f45e4398b6b0.zip",
+        "archive_sha256": "25107057d110c02865adaa7ddc28071142ac7a51c7f751fec59fd368f2ed4691",
+        "member": "DMEPOS_APR.txt",
+        "member_bytes": 19888145,
+        "member_sha256": "2679e3bd1c5187a59e1a8e64c55f7a4303fbd65bb83532832c55c411e2a256aa",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6143492096,
+        "required_preflight": 6057519155,
+        "free_after": 6139035648
+      },
+      {
+        "status": "passed",
+        "table": "text_8b4c6e43ffd0_46c5647a00",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-A",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "archive_path": "fees/archives/8b4c6e43ffd0.zip",
+        "archive_sha256": "1c5ce6330308e108edf9dcd887ea4a7addcf1d6696812e0b69d7154c7c162803",
+        "member": "DMEPEN_JAN.txt",
+        "member_bytes": 204263,
+        "member_sha256": "4b4c443324cf07e7c56b19d89c46c8933c74bc39ae6519d2417f3cc35acc4484",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6139031552,
+        "required_preflight": 5998467509,
+        "free_after": 6138769408
+      },
+      {
+        "status": "passed",
+        "table": "text_8b4c6e43ffd0_cc002a7696",
+        "rows": 182691,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME24-A",
+        "source_years": [
+          "2024"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "archive_path": "fees/archives/8b4c6e43ffd0.zip",
+        "archive_sha256": "1c5ce6330308e108edf9dcd887ea4a7addcf1d6696812e0b69d7154c7c162803",
+        "member": "DMEPOS_JAN.txt",
+        "member_bytes": 19818821,
+        "member_sha256": "fea73510fb6f0cc9634776186ce3774f50f44d3601bc4c9ad1e54dd530bbd465",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6138765312,
+        "required_preflight": 6057311183,
+        "free_after": 6134833152
+      },
+      {
+        "status": "passed",
+        "table": "text_2886030d7890_048fae9eee",
+        "rows": 178716,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME23-D",
+        "source_years": [
+          "2023"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme23d.zip",
+        "archive_path": "fees-history/archives/2886030d7890.zip",
+        "archive_sha256": "24a1295deed451aba46111e5c6a039137f6706a00c40851016a40049d8c34dcd",
+        "member": "DMEPOS_OCT.txt",
+        "member_bytes": 19380617,
+        "member_sha256": "03d5e5289231f021825a0cf7a0ab37edf6ed14e123e441fc5d8ac01f58ceaaa4",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6134829056,
+        "required_preflight": 6055996571,
+        "free_after": 6130372608
+      },
+      {
+        "status": "passed",
+        "table": "text_bfc4cc5c2746_790b3da305",
+        "rows": 178451,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME23-B",
+        "source_years": [
+          "2023"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+        "archive_path": "fees/archives/bfc4cc5c2746.zip",
+        "archive_sha256": "74888eaca8480b0dbcb5d97f3eb0d29968793937360785b093bf60f018e1fb15",
+        "member": "DMEPOS_Apr.txt",
+        "member_bytes": 19352209,
+        "member_sha256": "fbb5e10ce9db63a488874ac2b28d93e3273fbec378af437da59389fe460bc156",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6130368512,
+        "required_preflight": 6055911347,
+        "free_after": 6125912064
+      },
+      {
+        "status": "passed",
+        "table": "text_34cdbb157bf2_c8da9df692",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME23-A",
+        "source_years": [
+          "2023"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "archive_path": "fees-history/archives/34cdbb157bf2.zip",
+        "archive_sha256": "79c4eb5f50490f90525fd46531393d774f3429eef17befdbae63f6befbfa5a69",
+        "member": "DMEPEN_Jan.txt",
+        "member_bytes": 204263,
+        "member_sha256": "bd804d95a89757dd1ae328464757b5b173be15ea3fefa5d1cc3e47c052b88522",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6125907968,
+        "required_preflight": 5998467509,
+        "free_after": 6125383680
+      },
+      {
+        "status": "passed",
+        "table": "text_34cdbb157bf2_22659b411a",
+        "rows": 177921,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME23-A",
+        "source_years": [
+          "2023"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "archive_path": "fees-history/archives/34cdbb157bf2.zip",
+        "archive_sha256": "79c4eb5f50490f90525fd46531393d774f3429eef17befdbae63f6befbfa5a69",
+        "member": "DMEPOS_Jan.txt",
+        "member_bytes": 19296612,
+        "member_sha256": "3e5e852d1551e238982112dba6ad974b5f3962595fd878f4fbf38882cba0b799",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6125379584,
+        "required_preflight": 6055744556,
+        "free_after": 6121185280
+      },
+      {
+        "status": "passed",
+        "table": "text_b379da0d4de5_bf27ce361a",
+        "rows": 177921,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME22-R",
+        "source_years": [
+          "2022"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme22-r.zip",
+        "archive_path": "fees-history/archives/b379da0d4de5.zip",
+        "archive_sha256": "a3b7b41242886a6eed909b084792b2633bb936388e15f213bf5a476578c7761b",
+        "member": "DMEPOS_Nov.txt",
+        "member_bytes": 19296612,
+        "member_sha256": "d3fbc00ac0f6519d0dcf31bad3aa9ddef8e33490eb42d9bb5c3cf14955edeba7",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6121181184,
+        "required_preflight": 6055744556,
+        "free_after": 6116986880
+      },
+      {
+        "status": "passed",
+        "table": "text_47a54d24b6c1_84ddb8573f",
+        "rows": 177921,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME22-D",
+        "source_years": [
+          "2022"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+        "archive_path": "fees-history/archives/47a54d24b6c1.zip",
+        "archive_sha256": "eee5dccde5848451d195441fe5c4dc74e74107c605b3b4aecb0b7e3354771275",
+        "member": "DMEPOS_Oct.txt",
+        "member_bytes": 19296612,
+        "member_sha256": "19cd71dd30feccb1321a7d0232c543c0ffca44c9137caa2bdf06f9032c984cae",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6116982784,
+        "required_preflight": 6055744556,
+        "free_after": 6112788480
+      },
+      {
+        "status": "passed",
+        "table": "text_f0d9b2520b13_c8da9df692",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME22-A",
+        "source_years": [
+          "2022"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "archive_path": "fees-history/archives/f0d9b2520b13.zip",
+        "archive_sha256": "019b2dbced7943086b340d9977ca930a73f4ed84564a3fd86a33a9989687fec0",
+        "member": "DMEPEN_Jan.txt",
+        "member_bytes": 204263,
+        "member_sha256": "6d44808d6c91a0f2c39546d7eb9054c529b3560787f90ef26ccd1982a20a75e5",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6112784384,
+        "required_preflight": 5998467509,
+        "free_after": 6112260096
+      },
+      {
+        "status": "passed",
+        "table": "text_f0d9b2520b13_22659b411a",
+        "rows": 176861,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME22-A",
+        "source_years": [
+          "2022"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "archive_path": "fees-history/archives/f0d9b2520b13.zip",
+        "archive_sha256": "019b2dbced7943086b340d9977ca930a73f4ed84564a3fd86a33a9989687fec0",
+        "member": "DMEPOS_Jan.txt",
+        "member_bytes": 19181337,
+        "member_sha256": "3ed7e8803a5598dcbcb631a9ec9250c892d582b3c4f041161f52193e10ef4870",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6112256000,
+        "required_preflight": 6055398731,
+        "free_after": 6108061696
+      },
+      {
+        "status": "passed",
+        "table": "text_c7143ed0d8b7_84ddb8573f",
+        "rows": 176808,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME21-D",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+        "archive_path": "fees-history/archives/c7143ed0d8b7.zip",
+        "archive_sha256": "48342ef7fcbfd8f5443750b0d0a4aea0ab2f0483df7e4024089a87ae331b4cdf",
+        "member": "DMEPOS_Oct.txt",
+        "member_bytes": 19175242,
+        "member_sha256": "b92c255fe22951170937cb0e6caf5037eb5b633ef5753de6c54c429d0e0d211d",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6108057600,
+        "required_preflight": 6055380446,
+        "free_after": 6103863296
+      },
+      {
+        "status": "passed",
+        "table": "text_4df6d28cae26_33fed5111d",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME21-B",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme21-b-updated-04062021.zip",
+        "archive_path": "fees-history/archives/4df6d28cae26.zip",
+        "archive_sha256": "ff3b4045c958c617cf037f2e1fc1eec16cb6a764678594c0d70933dd4a6ab6cb",
+        "member": "DMEPEN_Apr.txt",
+        "member_bytes": 204263,
+        "member_sha256": "9deb2aad17b03cb02ecfb6fe48de881ec445e08b05a069c32d47882436027458",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6103859200,
+        "required_preflight": 5998467509,
+        "free_after": 6103597056
+      },
+      {
+        "status": "passed",
+        "table": "text_4df6d28cae26_790b3da305",
+        "rows": 176808,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME21-B",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme21-b-updated-04062021.zip",
+        "archive_path": "fees-history/archives/4df6d28cae26.zip",
+        "archive_sha256": "ff3b4045c958c617cf037f2e1fc1eec16cb6a764678594c0d70933dd4a6ab6cb",
+        "member": "DMEPOS_Apr.txt",
+        "member_bytes": 19175242,
+        "member_sha256": "7615a2f883efc52ab802e701afa301f4a371d1d0ec95cf42b1dac88f55562525",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6103592960,
+        "required_preflight": 6055380446,
+        "free_after": 6099136512
+      },
+      {
+        "status": "passed",
+        "table": "text_7c87b749f39a_c8da9df692",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME21-A",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme21.zip",
+        "archive_path": "fees-history/archives/7c87b749f39a.zip",
+        "archive_sha256": "051785898e3ae3e3c873ee7e09b77b6b2e1019e766e26eb343f2e036fd3b9d6d",
+        "member": "DMEPEN_Jan.txt",
+        "member_bytes": 204263,
+        "member_sha256": "a5f31c3520db0331e349ac4e738d9c22080babc69d55213af94da5cb7cecbebf",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6099132416,
+        "required_preflight": 5998467509,
+        "free_after": 6098608128
+      },
+      {
+        "status": "passed",
+        "table": "text_7c87b749f39a_22659b411a",
+        "rows": 176808,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME21-A",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme21.zip",
+        "archive_path": "fees-history/archives/7c87b749f39a.zip",
+        "archive_sha256": "051785898e3ae3e3c873ee7e09b77b6b2e1019e766e26eb343f2e036fd3b9d6d",
+        "member": "DMEPOS_Jan.txt",
+        "member_bytes": 19175242,
+        "member_sha256": "49f2a7244a20000718d882ab1930e7908969a2425ecfaf61d60ed481882e94b4",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6098604032,
+        "required_preflight": 6055380446,
+        "free_after": 6094671872
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME-21AR",
+        "url": "https://www.cms.gov/files/zip/dme-21ar.zip",
+        "archive_path": "fees-history/archives/54d5e4da37e4.zip",
+        "archive_sha256": "e6c340724637fc938d2fd85efbad2c93888c276f8c112573ccdc086489a253c2",
+        "member": "DMEPEN_Jan.txt",
+        "member_sha256": "9deb2aad17b03cb02ecfb6fe48de881ec445e08b05a069c32d47882436027458",
+        "alias_table": "text_4df6d28cae26_33fed5111d"
+      },
+      {
+        "status": "passed",
+        "table": "text_54d5e4da37e4_22659b411a",
+        "rows": 176808,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME-21AR",
+        "source_years": [
+          "2021"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme-21ar.zip",
+        "archive_path": "fees-history/archives/54d5e4da37e4.zip",
+        "archive_sha256": "e6c340724637fc938d2fd85efbad2c93888c276f8c112573ccdc086489a253c2",
+        "member": "DMEPOS_Jan.txt",
+        "member_bytes": 19175242,
+        "member_sha256": "807aa2e42e0a82cb250bf6cee959bf15edde4977bae5ad6e28c42ade22d76c0b",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6094663680,
+        "required_preflight": 6055380446,
+        "free_after": 6090207232
+      },
+      {
+        "status": "passed",
+        "table": "text_36bc2f19b2df_ef56f37998",
+        "rows": 2544,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-CARES",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "archive_path": "fees-history/archives/36bc2f19b2df.zip",
+        "archive_sha256": "f1e90281be988d5625638512eb1b33350e57f9bee12d0512fa7c675c74e0447e",
+        "member": "DMEPEN_CARES.txt",
+        "member_bytes": 200076,
+        "member_sha256": "3a23dca73bbe2ebb7a45e930bcadce992beb71c6ea23186180948317a1e7e703",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6090203136,
+        "required_preflight": 5998454948,
+        "free_after": 6089416704
+      },
+      {
+        "status": "passed",
+        "table": "text_36bc2f19b2df_a46fac02e9",
+        "rows": 171349,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-CARES",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "archive_path": "fees-history/archives/36bc2f19b2df.zip",
+        "archive_sha256": "f1e90281be988d5625638512eb1b33350e57f9bee12d0512fa7c675c74e0447e",
+        "member": "DMEPOS_CARES.txt",
+        "member_bytes": 18574964,
+        "member_sha256": "7aefdc7b2b16189acb0d31bc672f0e4fdce5f96e292de35dec81a02f93d16653",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6089412608,
+        "required_preflight": 6053579612,
+        "free_after": 6085480448
+      },
+      {
+        "status": "passed",
+        "table": "text_89a13b89f01f_c859ca110f",
+        "rows": 2597,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-C",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "archive_path": "fees-history/archives/89a13b89f01f.zip",
+        "archive_sha256": "5e2ed6dca3515373d937e29c92a14b66bd180818fdc13b01b6702a6e9634da63",
+        "member": "DMEPEN20_JUL.txt",
+        "member_bytes": 204263,
+        "member_sha256": "e938d8a4df9de14f3a37c11dc898ddafa02d93aaceeecf111ec5b94307ef592b",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6085476352,
+        "required_preflight": 5998467509,
+        "free_after": 6084952064
+      },
+      {
+        "status": "passed",
+        "table": "text_89a13b89f01f_431efa7d32",
+        "rows": 176967,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-C",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "archive_path": "fees-history/archives/89a13b89f01f.zip",
+        "archive_sha256": "5e2ed6dca3515373d937e29c92a14b66bd180818fdc13b01b6702a6e9634da63",
+        "member": "DMEPOS20_JUL.txt",
+        "member_bytes": 19188439,
+        "member_sha256": "f017f2da42c830f0bc75f2c35ffda3f45ef299308659bae1ab8fb0fac5ffa44d",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6084947968,
+        "required_preflight": 6055420037,
+        "free_after": 6080753664
+      },
+      {
+        "status": "passed",
+        "table": "text_42ed9fa0a608_46c5647a00",
+        "rows": 2544,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-A",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "archive_path": "fees-history/archives/42ed9fa0a608.zip",
+        "archive_sha256": "aaf521646970de2567639cdd4e62c76909b9ba3e2c2cebcd085ddcd6689dcd6b",
+        "member": "DMEPEN_JAN.txt",
+        "member_bytes": 200076,
+        "member_sha256": "d3b2c9517510c7cdd6bc8f8292974d2652f20361a81dc32223a247d444f46ab3",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6080749568,
+        "required_preflight": 5998454948,
+        "free_after": 6080487424
+      },
+      {
+        "status": "passed",
+        "table": "text_42ed9fa0a608_cc002a7696",
+        "rows": 171349,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME20-A",
+        "source_years": [
+          "2020"
+        ],
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "archive_path": "fees-history/archives/42ed9fa0a608.zip",
+        "archive_sha256": "aaf521646970de2567639cdd4e62c76909b9ba3e2c2cebcd085ddcd6689dcd6b",
+        "member": "DMEPOS_JAN.txt",
+        "member_bytes": 18574964,
+        "member_sha256": "b24ec728e5d3368d5a2dc6908bc2655a81758f785f953825a8da134374e698a8",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6080483328,
+        "required_preflight": 6053579612,
+        "free_after": 6076551168
+      },
+      {
+        "status": "passed",
+        "table": "text_9ee9d694e356_9c977034a7",
+        "rows": 170925,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME19_B",
+        "source_years": [
+          "2019"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+        "archive_path": "fees/archives/9ee9d694e356.zip",
+        "archive_sha256": "5b5f27e91660aa6a8ddb0bc7d196d0b7f5e3082c350c91475d69413e8d668b04",
+        "member": "DME19_APR.txt",
+        "member_bytes": 18533094,
+        "member_sha256": "2b54abee807f8b6753b96bdc18c4e5cd411f1d56b7f98a6456b1f1c450d9b98a",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6076547072,
+        "required_preflight": 6053454002,
+        "free_after": 6072614912
+      },
+      {
+        "status": "passed",
+        "table": "text_3dc6aab85704_048fae9eee",
+        "rows": 171349,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME19-D",
+        "source_years": [
+          "2019"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+        "archive_path": "fees/archives/3dc6aab85704.zip",
+        "archive_sha256": "60d66c451ce9c3b4f18bc1e89152528c04af7ffa82005d00ac12d3283d769198",
+        "member": "DMEPOS_OCT.txt",
+        "member_bytes": 18574964,
+        "member_sha256": "f58d8bae2e2a4815d2c098a9cd18724a1b1352614d8813b9015fd67993ae773a",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6072610816,
+        "required_preflight": 6053579612,
+        "free_after": 6068416512
+      },
+      {
+        "status": "passed",
+        "table": "text_e5983de62f9d_be3ede6086",
+        "rows": 171296,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME19-C",
+        "source_years": [
+          "2019"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+        "archive_path": "fees/archives/e5983de62f9d.zip",
+        "archive_sha256": "0d53c7a8685871345f74ad79ded06b95d8656a99e8bdaa27c9ff76aa652a4b61",
+        "member": "DMEPOS_JUL.txt",
+        "member_bytes": 18569187,
+        "member_sha256": "702636afb33f5b42280d9cde8e09fb5459b1478b0901aef5780e456e0c72b65e",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6068412416,
+        "required_preflight": 6053562281,
+        "free_after": 6064218112
+      },
+      {
+        "status": "passed",
+        "table": "text_734922e75828_46c5647a00",
+        "rows": 2544,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME19-A",
+        "source_years": [
+          "2019"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "archive_path": "fees/archives/734922e75828.zip",
+        "archive_sha256": "a3069a1baca95d6841093befe6a4ad9c52543d64fd8d070518800a964f8f91ec",
+        "member": "DMEPEN_JAN.txt",
+        "member_bytes": 200076,
+        "member_sha256": "9d8f17165356b07f1dd4ded59bf411e080e7d957fb76f0e66033b3decd6dab17",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6064214016,
+        "required_preflight": 5998454948,
+        "free_after": 6063427584
+      },
+      {
+        "status": "passed",
+        "table": "text_f6bc8efe2f54_a83ef29c42",
+        "rows": 170766,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-IFC",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-ifc.zip",
+        "archive_path": "fees/archives/f6bc8efe2f54.zip",
+        "archive_sha256": "9511d532637f7e4b5bdc6a516484ac1432455c0a46de1b81c6a04c88a8a1ed81",
+        "member": "DMEPOS_IFC.txt",
+        "member_bytes": 18508767,
+        "member_sha256": "6e910ef7fa6fbe7613125dd3117a81c69db1d2efbd2b5a504ee9c5856cb58afb",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6063423488,
+        "required_preflight": 6053381021,
+        "free_after": 6059487232
+      },
+      {
+        "status": "passed",
+        "table": "text_f6bc8efe2f54_dec40f0a82",
+        "rows": 2544,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-IFC",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-ifc.zip",
+        "archive_path": "fees/archives/f6bc8efe2f54.zip",
+        "archive_sha256": "9511d532637f7e4b5bdc6a516484ac1432455c0a46de1b81c6a04c88a8a1ed81",
+        "member": "PEN_IFC.txt",
+        "member_bytes": 200076,
+        "member_sha256": "9d6904e06c7e10895b5aa7ebb27483a871f2c7e1c8a64498c928550c25d11add",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6059483136,
+        "required_preflight": 5998454948,
+        "free_after": 6059220992
+      },
+      {
+        "status": "passed",
+        "table": "text_9d16378626e3_be3ede6086",
+        "rows": 170766,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-C",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-c.zip",
+        "archive_path": "fees/archives/9d16378626e3.zip",
+        "archive_sha256": "2d3b4687496e22bf28f5ec22a100808126e8fb4c602f9198695db5056f97663d",
+        "member": "DMEPOS_JUL.txt",
+        "member_bytes": 18508767,
+        "member_sha256": "4ac0e671b65a3b56bccdc3bf915e28651e4a7f1b910b58c0a059fc11951d12e1",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6059216896,
+        "required_preflight": 6053381021,
+        "free_after": 6055022592
+      },
+      {
+        "status": "passed",
+        "table": "text_7646c4c4cb2c_90db17dd95",
+        "rows": 155608,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-B",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-b.zip",
+        "archive_path": "fees/archives/7646c4c4cb2c.zip",
+        "archive_sha256": "cd7ec03d644506f6b4a684429db758f32e1718f5e81957eabb6c0db66a2a48aa",
+        "member": "DMEPOS_APR.txt",
+        "member_bytes": 16879653,
+        "member_sha256": "0992cad06665a8e4778342f9975a3324af93be0b5b219304a70366fda27157b0",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6055018496,
+        "required_preflight": 6048493679,
+        "free_after": 6051348480
+      },
+      {
+        "status": "passed",
+        "table": "text_4c67d09b48a7_46c5647a00",
+        "rows": 2385,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-A",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-a.zip",
+        "archive_path": "fees/archives/4c67d09b48a7.zip",
+        "archive_sha256": "fc8a9f23ffb0c862d91dd271eb9de913a1886c1a0e284fe5e244a8ff2016b2fe",
+        "member": "DMEPEN_JAN.txt",
+        "member_bytes": 190377,
+        "member_sha256": "fe4f01dfe92845288ac64669246a398afb0103f73e3ef6f58859aa155569d3e9",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6051344384,
+        "required_preflight": 5998425851,
+        "free_after": 6051082240
+      },
+      {
+        "status": "passed",
+        "table": "text_4c67d09b48a7_cc002a7696",
+        "rows": 155078,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME18-A",
+        "source_years": [
+          "2018"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-a.zip",
+        "archive_path": "fees/archives/4c67d09b48a7.zip",
+        "archive_sha256": "fc8a9f23ffb0c862d91dd271eb9de913a1886c1a0e284fe5e244a8ff2016b2fe",
+        "member": "DMEPOS_JAN.txt",
+        "member_bytes": 16825805,
+        "member_sha256": "061e2e49d55aaa1af57ceaf1ab1832471950bcc51b0cbaac7fd5322e5a5e464c",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6051078144,
+        "required_preflight": 6048332135,
+        "free_after": 6047408128
+      },
+      {
+        "status": "passed",
+        "table": "text_28fa18c3615a_f879a0a1d8",
+        "rows": 2385,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME17-A",
+        "source_years": [
+          "2017"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip",
+        "archive_path": "fees/archives/28fa18c3615a.zip",
+        "archive_sha256": "efa45834edf7e9fb9bded6d676bd017e1bb1293d903e8d2d6a27d5b8662dae98",
+        "member": "DMEPEN_JAN_12222016.txt",
+        "member_bytes": 190377,
+        "member_sha256": "40017665c6a97a8a5ee8ea8262ada65fbb5a342a6062b0e64d2e348799f34ada",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6047404032,
+        "required_preflight": 5998425851,
+        "free_after": 6046879744
+      },
+      {
+        "status": "passed",
+        "table": "text_e9d00c7f3d2f_e737c54465",
+        "rows": 2756,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME16-C",
+        "source_years": [
+          "2016"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip",
+        "archive_path": "fees/archives/e9d00c7f3d2f.zip",
+        "archive_sha256": "2ec51dfb846a4720920a9f6f33b4eb9f8f7723c4e41ba5c9a8e8dd9110f98e33",
+        "member": "DMEPENP2 PUBLIC_2016_CURES RERUN_V0418.txt",
+        "member_bytes": 217460,
+        "member_sha256": "51bd405d5645a7d780712f11e5bb5f6f3abca968680f1004db874a567d6c98be",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6046875648,
+        "required_preflight": 5998507100,
+        "free_after": 6046351360
+      },
+      {
+        "status": "passed",
+        "table": "text_55e0cfbc4c53_fc16b12253",
+        "rows": 2756,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "original_base_year_fee",
+          "state",
+          "updated_fee_schedule_amount",
+          "rural_indicator",
+          "short_description"
+        ],
+        "edition": "DME16-A",
+        "source_years": [
+          "2016"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip",
+        "archive_path": "fees/archives/55e0cfbc4c53.zip",
+        "archive_sha256": "d557d058f553d0220dcecdf667397a28fad87b1f479f0802c988abdaf178bebe",
+        "member": "DMEPEN_JAN_V1208.txt",
+        "member_bytes": 217460,
+        "member_sha256": "a371513a7e2e280cd3363a6b08e29e846b30c6595905a6a7771f5cacad3d8fe5",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6046347264,
+        "required_preflight": 5998507100,
+        "free_after": 6046085120
+      },
+      {
+        "status": "passed",
+        "table": "text_88ffa76413ab_08669413b6",
+        "rows": 153117,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME15-D",
+        "source_years": [
+          "2015"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-d.zip",
+        "archive_path": "fees/archives/88ffa76413ab.zip",
+        "archive_sha256": "7c9b6c3b6262e3b1fd1d9618ead7cf04533a2ae0db5739af6eddebec6a0e97ef",
+        "member": "DME2015_October.txt",
+        "member_bytes": 15987716,
+        "member_sha256": "64243220d82dc01f346224a2c3e6ccfa7b51c5c0014513288443ba6ddb6b3308",
+        "encoding": "utf-8",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6046081024,
+        "required_preflight": 6045817868,
+        "free_after": 6042411008
+      },
+      {
+        "status": "passed",
+        "table": "text_007c3f301d73_bc62afdba9",
+        "rows": 158417,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME13_B.zip",
+        "source_years": [
+          "2013"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13_b.zip",
+        "archive_path": "fees/archives/007c3f301d73.zip",
+        "archive_sha256": "622c1c109c6be4e099c7ba301d88927cbddd8307aab4f99f4cb37188682f2efa",
+        "member": "DME2013 APR.txt",
+        "member_bytes": 16506744,
+        "member_sha256": "2dc2c69f60762f22c8f7aabea9d8b8a88c4f0151fa34b50efb445863bfe7a68f",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6196277248,
+        "required_preflight": 6047374952,
+        "free_after": 6195752960
+      },
+      {
+        "status": "passed",
+        "table": "text_2b2583d6e336_dab0e72db9",
+        "rows": 158417,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME13_A.zip",
+        "source_years": [
+          "2013"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-a.zip",
+        "archive_path": "fees/archives/2b2583d6e336.zip",
+        "archive_sha256": "0a207b284536aaa377618fd8be62ce60ea3c8103d2fe65057b8680ff1df652b9",
+        "member": "DME2013 JAN.txt",
+        "member_bytes": 16506744,
+        "member_sha256": "f86df2291d2898e42780d93ef25a4ff8358955e9723de2035c21bfd4a8d864bd",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6195748864,
+        "required_preflight": 6047374952,
+        "free_after": 6191816704
+      },
+      {
+        "status": "passed",
+        "table": "text_83226d3baeb1_c230627850",
+        "rows": 158470,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME13-C",
+        "source_years": [
+          "2013"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-c-file.zip",
+        "archive_path": "fees/archives/83226d3baeb1.zip",
+        "archive_sha256": "0d36a3f31a5c2711a61a6da30390f9fb1772b493c6224b1474bde6360012a83b",
+        "member": "DME2013 JUL.txt",
+        "member_bytes": 16512415,
+        "member_sha256": "0e748f6b2a9123e12c64367061142bebc1d8806ad3c9fd52f6aba82b52c53155",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6191812608,
+        "required_preflight": 6047391965,
+        "free_after": 6187880448
+      },
+      {
+        "status": "passed",
+        "table": "text_dc50fc31a74a_3e88aead3b",
+        "rows": 158311,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME12_C",
+        "source_years": [
+          "2012"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_c.zip",
+        "archive_path": "fees/archives/dc50fc31a74a.zip",
+        "archive_sha256": "ad9fba68f705188268caa3a47e60cbb6a51d44946c56dabdbbad290abc23fab4",
+        "member": "DME2012 JUL.txt",
+        "member_bytes": 16495826,
+        "member_sha256": "c89738d1c19c71442c433532830309c0c184218487a3c7d49c0be52b34aa3db4",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6187876352,
+        "required_preflight": 6047342198,
+        "free_after": 6183944192
+      },
+      {
+        "status": "passed",
+        "table": "text_cba11b35dcd0_aaf8d90df0",
+        "rows": 158311,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME12_A",
+        "source_years": [
+          "2012"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a.zip",
+        "archive_path": "fees/archives/cba11b35dcd0.zip",
+        "archive_sha256": "e60759b44e9629941c7ddcf2ebd2684235e6a3d81eaca9dfc156cccbac73f41a",
+        "member": "DME2012 JAN.txt",
+        "member_bytes": 16495826,
+        "member_sha256": "5d45432ec25f4d7657b2ba1ab5cf158c47e30c3ac8612dc26cd17bdb313f8993",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6183940096,
+        "required_preflight": 6047342198,
+        "free_after": 6180270080
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME12_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a_text.zip",
+        "archive_path": "fees/archives/7f4aa694b2f2.zip",
+        "archive_sha256": "5ee7607582b6468a0351480219342e6aa37c26a6daed5312ed931e70f9737b15",
+        "member": "DME2012 JAN.txt",
+        "member_sha256": "5d45432ec25f4d7657b2ba1ab5cf158c47e30c3ac8612dc26cd17bdb313f8993",
+        "alias_table": "text_cba11b35dcd0_aaf8d90df0"
+      },
+      {
+        "status": "passed",
+        "table": "text_ce0b1aa9c713_c0056afdae",
+        "rows": 158152,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME11_C",
+        "source_years": [
+          "2011"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c.zip",
+        "archive_path": "fees/archives/ce0b1aa9c713.zip",
+        "archive_sha256": "588da8d38e8eed4afa687a71ada0b79c03b8c82656e556a9698349066e78b86d",
+        "member": "DME11_JULY.TXT",
+        "member_bytes": 16479767,
+        "member_sha256": "ccbb47c37da251154e91a85b4a0d7a8065fa6a43febc19371d7f21172ce0bb25",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6180261888,
+        "required_preflight": 6047294021,
+        "free_after": 6176591872
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME11_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c_text.zip",
+        "archive_path": "fees/archives/3c6a63d9de06.zip",
+        "archive_sha256": "49fd9128cf93fe47a01f789bad56d59ae8f473e65fd08afeed7eb596f8c159c4",
+        "member": "DME11_JULY.TXT",
+        "member_sha256": "ccbb47c37da251154e91a85b4a0d7a8065fa6a43febc19371d7f21172ce0bb25",
+        "alias_table": "text_ce0b1aa9c713_c0056afdae"
+      },
+      {
+        "status": "passed",
+        "table": "text_15d874fd6d60_7cff4078ae",
+        "rows": 158258,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME11_A",
+        "source_years": [
+          "2011"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_a.zip",
+        "archive_path": "fees/archives/15d874fd6d60.zip",
+        "archive_sha256": "0a67a50bb599f6a2c79a0f70decc706c35ec80f5f8692c992e684f6b5d87b144",
+        "member": "DME2011JAN.TXT",
+        "member_bytes": 16491109,
+        "member_sha256": "09e0806a0690fbc8303563d798ee0d5a1659f780af6d5239689d2f7bbe4f272b",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6176583680,
+        "required_preflight": 6047328047,
+        "free_after": 6172913664
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME11_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_jan_text.zip",
+        "archive_path": "fees/archives/dfa279d56e17.zip",
+        "archive_sha256": "5a61411a87af4525057c200eac74b67d069a37b0906f804493f3a7f1ae7d34b6",
+        "member": "DME2011_JAN.TXT",
+        "member_sha256": "09e0806a0690fbc8303563d798ee0d5a1659f780af6d5239689d2f7bbe4f272b",
+        "alias_table": "text_15d874fd6d60_7cff4078ae"
+      },
+      {
+        "status": "passed",
+        "table": "text_39e01a877a05_0095dc972d",
+        "rows": 158470,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME10_OCT",
+        "source_years": [
+          "2010"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_oct.zip",
+        "archive_path": "fees/archives/39e01a877a05.zip",
+        "archive_sha256": "d4cd513b99f9cb83a165e431f7e9b30d17e2a990865590a57ae7dc0c195245c1",
+        "member": "DME OCT 2010 Release.txt",
+        "member_bytes": 16510719,
+        "member_sha256": "3318b9b57f58b5f250802d91cb7825a0351d8e4349ca756f63c8a0cea0f3eaf6",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6172905472,
+        "required_preflight": 6047386877,
+        "free_after": 6169235456
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME10_OCT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme_oct_2010_puf_08162010.zip",
+        "archive_path": "fees/archives/118adee1bf3a.zip",
+        "archive_sha256": "a226cd5511c9e4d8458e6e8a118db78851163bcb5bd632ccd46a5aa72ca2f900",
+        "member": "DME OCT 2010 PUF AUG 16 2010.txt",
+        "member_sha256": "3318b9b57f58b5f250802d91cb7825a0351d8e4349ca756f63c8a0cea0f3eaf6",
+        "alias_table": "text_39e01a877a05_0095dc972d"
+      },
+      {
+        "status": "passed",
+        "table": "text_dbce01b2ed30_7bfe31e0d4",
+        "rows": 158470,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "DME10_C",
+        "source_years": [
+          "2010"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c.zip",
+        "archive_path": "fees/archives/dbce01b2ed30.zip",
+        "archive_sha256": "f48b56849849199bb1d4537feffc4d1fe4ed065a3388301e265b83ea93eddef5",
+        "member": "DME JULY 2010 PUF MAY 25 2010.txt",
+        "member_bytes": 16510719,
+        "member_sha256": "36b09f04f8952951ef6466704aab3a275cc1d2165772ada7a40e592fa541b0fc",
+        "encoding": "utf-8",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6169227264,
+        "required_preflight": 6047386877,
+        "free_after": 6165295104
+      },
+      {
+        "status": "byte_identical_alias",
+        "edition": "DME10_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c_text.zip",
+        "archive_path": "fees/archives/f7f2b26bdb0e.zip",
+        "archive_sha256": "80ee793d070e506fd87ed91dbf0dfa9cabfa795f00b65d0d365bff13f265d94b",
+        "member": "DME10_C_JULY_2010_PUF.txt",
+        "member_sha256": "36b09f04f8952951ef6466704aab3a275cc1d2165772ada7a40e592fa541b0fc",
+        "alias_table": "text_dbce01b2ed30_7bfe31e0d4"
+      },
+      {
+        "status": "passed",
+        "table": "text_90e7e141eda2_4eb98a2c38",
+        "rows": 158470,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "d10_janR",
+        "source_years": [
+          "2010"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d10_janr.zip",
+        "archive_path": "fees/archives/90e7e141eda2.zip",
+        "archive_sha256": "5181fb66e1feb29b1a12379f238c9e37eb3366208c6f3bc61cb564cbe3e49589",
+        "member": "d10_janR.txt",
+        "member_bytes": 16510719,
+        "member_sha256": "f8ddc1da91b47901fe01ae08f94badf0011a60497a6e8218a39780d378e0d482",
+        "encoding": "cp1252",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6163709952,
+        "required_preflight": 6047386877,
+        "free_after": 6161612800
+      },
+      {
+        "status": "passed",
+        "table": "text_9b8dc1a8691a_6e11f43c72",
+        "rows": 139443,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "D08_JANR2.zip",
+        "source_years": [
+          "2008"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip",
+        "archive_path": "fees/archives/9b8dc1a8691a.zip",
+        "archive_sha256": "717fbdcad8483945acc9887e6ccd6a8f6bfd7aeab4dd0c81c88379ec89d88ed6",
+        "member": "d08_jan.txt",
+        "member_bytes": 14543307,
+        "member_sha256": "ec73ec41098d4f354ddaadbe67830475a9f450792e5954db50da85efb76c7b1c",
+        "encoding": "cp1252",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6042406912,
+        "required_preflight": 6041484641,
+        "free_after": 6038999040
+      },
+      {
+        "status": "passed",
+        "table": "text_80f0dbab2530_4fe90624ad",
+        "rows": 127412,
+        "columns": [
+          "year",
+          "hcpcs",
+          "modifier",
+          "second_modifier",
+          "jurisdiction",
+          "category",
+          "status",
+          "region",
+          "state",
+          "original_base_year_fee",
+          "ceiling",
+          "floor",
+          "updated_fee_schedule_amount",
+          "gap_fill_indicator",
+          "pricing_change_indicator",
+          "short_description"
+        ],
+        "edition": "d05_Janr2.zip",
+        "source_years": [
+          "2005"
+        ],
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_janr2.zip",
+        "archive_path": "fees/archives/80f0dbab2530.zip",
+        "archive_sha256": "5047d02e420e59bcb6fa8418db656631a8f2d3b729aad8d2ba4c0efcd188b04d",
+        "member": "d05_jan.txt",
+        "member_bytes": 13272738,
+        "member_sha256": "ddf993ff83886d23223e334b21ecfb6438c019c7384d9c22ed6e3e3200128251",
+        "encoding": "cp1252",
+        "source_terminal_marker": "\u001a",
+        "all_cells_and_source_bytes_roundtrip": true,
+        "free_before": 6038994944,
+        "required_preflight": 6037672934,
+        "free_after": 6035587072
+      }
+    ],
+    "pending": [
+      {
+        "edition": "DME26-D",
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+        "member": "Former CBA Fee Schedule File - OCT2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-D",
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule - OCT2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-D",
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+        "member": "Former CBA ZIP Code File - OCT2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-D",
+        "url": "https://www.cms.gov/files/zip/dme26-d.zip",
+        "member": "DME Rural Zip Code Quarter 4 2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-C",
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+        "member": "Former CBA Fee Schedule File - JUL2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-C",
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule - JUL2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-C",
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+        "member": "Former CBA ZIP Code File  - JUL2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-C",
+        "url": "https://www.cms.gov/files/zip/dme26-c.zip",
+        "member": "DME Rural Zip Code Quarter 3 2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-B",
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+        "member": "Former CBA Fee Schedule File - APR2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-B",
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule- APR2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-B",
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+        "member": "Former CBA ZIP Code File - APR2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-B",
+        "url": "https://www.cms.gov/files/zip/dme26-b.zip",
+        "member": "DME Rural Zip Code Quarter 2 2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-A",
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "member": "Former CBA Fee schedule File- JAN2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-A",
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule- JAN2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-A",
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "member": "Former CBA ZIP Code File- JAN2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME26-A",
+        "url": "https://www.cms.gov/files/zip/dme26.zip",
+        "member": "DME Rural ZIP Code Quarter 1 2026.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-D",
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+        "member": "DME Rural ZIP Code Quarter 4, 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-D",
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+        "member": "Former CBA Fee Schedule File- OCT2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-D",
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule- OCT2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-D",
+        "url": "https://www.cms.gov/files/zip/dme25-d.zip",
+        "member": "Former CBA ZIP Code File- OCT2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-C",
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "member": "DME Rural ZIP Code Quarter 3 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-C",
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "member": "Former CBA ZIP Code File- JUL2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-C",
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule- JUL2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-C",
+        "url": "https://www.cms.gov/files/zip/dme25-c-updated-07/10/2025.zip",
+        "member": "Former CBA Fee Schedule File- July2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-B",
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+        "member": "DME Rural ZIP Code Quarter 2, 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-B",
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+        "member": "Former CBA Fee Schedule File- APR2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-B",
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule- APR2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-B",
+        "url": "https://www.cms.gov/files/zip/dme25-b.zip",
+        "member": "Former CBA ZIP Code File- APR2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-A",
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "member": "DME Rural ZIP Code Quarter 1, 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-A",
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "member": "Former CBA Fee Schedule File_JAN 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-A",
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule - JAN 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME25-A",
+        "url": "https://www.cms.gov/files/zip/dme25.zip",
+        "member": "Former CBA ZIP Code File - JAN 2025.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-D",
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+        "member": "DME Rural ZIP Code Quarter 4, 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-D",
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+        "member": "Former CBA Fee Schedule File_OCT 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-D",
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule_OCT 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-D",
+        "url": "https://www.cms.gov/files/zip/dme24-d.zip",
+        "member": "Former CBA ZIP Code File_OCT 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-C",
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+        "member": "DME Rural ZIP Code Quarter 3, 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-C",
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+        "member": "Former CBA Fee Schedule File_July 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-C",
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule_July 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-C",
+        "url": "https://www.cms.gov/files/zip/dme24-c.zip",
+        "member": "Former CBA ZIP Code File_July 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-B",
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "member": "DME Rural ZIP Code Quarter 2, 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-B",
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "member": "Former CBA Fee Schedule File_April 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-B",
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule_April 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-B",
+        "url": "https://www.cms.gov/files/zip/dme24-b-updated-04/10/2024.zip",
+        "member": "Former CBA ZIP Code File_April 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-A",
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "member": "DME Rural ZIP Code Quarter 1, 2024.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-A",
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-A",
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME24-A",
+        "url": "https://www.cms.gov/files/zip/dme24.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23C",
+        "url": "https://www.cms.gov/files/zip/dme23c.zip",
+        "member": "DME Rural ZIP Code Quarter 3, 2023.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23C",
+        "url": "https://www.cms.gov/files/zip/dme23c.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23C",
+        "url": "https://www.cms.gov/files/zip/dme23c.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23C",
+        "url": "https://www.cms.gov/files/zip/dme23c.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip",
+        "member": "DME Rural ZIP Code Quarter 4, 2023.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip",
+        "member": "Former CBA Fee schedule.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-B",
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+        "member": "DME Rural ZIP Code Quarter 2, 2023.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-B",
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-B",
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-B",
+        "url": "https://www.cms.gov/files/zip/dme23-b-updated-03/30/2023.zip",
+        "member": "Former CBA ZIP code file.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-A",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "member": "DME Rural Zip Code Quarter 1, 2023.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-A",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-A",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME23-A",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip",
+        "member": "Former CBA ZIP Code File PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-R",
+        "url": "https://www.cms.gov/files/zip/dme22-r.zip",
+        "member": "List of HCPCS Codes Impacted_11-10-22 .txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip",
+        "member": "Rural ZIP Code Quarter 4, 2022 File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-C",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+        "member": "DMERuralZip_Q32022.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-C",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-C",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-C",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-B",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+        "member": "DMERuralZIP_Q220222.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-B",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-B",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-B",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip",
+        "member": "Former CBA Zip Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "member": "DMERuralZip_Q12022.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME21-D",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+        "member": "DMERuralZip_Q42021.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME21-D",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME21-D",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME21-D",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+        "member": "DMERuralZip_Q42020.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "member": "DMERuralZip_Q22020.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-C",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "member": "DMERuralZip_Q32020.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-C",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-C",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-C",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+        "member": "DMERuralZip_Q22020.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "member": "DMERuralZip_Q12020.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+        "member": "DMERuralZip_Q22019.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-b.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+        "member": "DMERuralZip_Q42019.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-d.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+        "member": "DMERuralzip_Q32019.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-c.zip",
+        "member": "Former CBA ZIP Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "member": "DMEPOS_JAN.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6063423488,
+        "required_bytes": 6107079455
+      },
+      {
+        "edition": "DME19-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "member": "DMERuralZip_Q12019.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "member": "Former CBA Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "member": "Former CBA National Mail-Order DTS Fee Schedule File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME19-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme19-a.zip",
+        "member": "Former CBA Zip Code File.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME18-IFC",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-ifc.zip",
+        "member": "DMERuralZip_Q22018.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME18-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-d.zip",
+        "member": "DMERuralZip_Q42018.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME18-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-c.zip",
+        "member": "DMERuralZip_Q32018.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME18-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-b.zip",
+        "member": "DMERuralZip_Q22018.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME18-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme18-a.zip",
+        "member": "DMERuralZip_Q12018.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME17-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-d.zip",
+        "member": "DMEPOS_OCT.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6047404032,
+        "required_bytes": 6048018269
+      },
+      {
+        "edition": "DME17-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-d.zip",
+        "member": "DMERuralZip_Q42017.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME17-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-c.zip",
+        "member": "DME2017_JUL_V0620.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6047404032,
+        "required_bytes": 6048035918
+      },
+      {
+        "edition": "DME17-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-c.zip",
+        "member": "DMERuralZip_Q32017.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME17-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-b.zip",
+        "member": "DMEPOS_PUBLIC_PC2_V0223_V2.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6047404032,
+        "required_bytes": 6047983130
+      },
+      {
+        "edition": "DME17-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-b.zip",
+        "member": "DMERuralZip_Q22017.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME17-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip",
+        "member": "DME2017_JAN_12222016.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6047404032,
+        "required_bytes": 6053267654
+      },
+      {
+        "edition": "DME17-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme17-a.zip",
+        "member": "DMERuralZip_Q12017_V11142017.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME16-D",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-d.zip",
+        "member": "DME RuralZip_Q42016.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME16-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip",
+        "member": "DMEP2 PUBLIC_2016_CURES RERUN_V0426.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6046875648,
+        "required_bytes": 6052698434
+      },
+      {
+        "edition": "DME16-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-c.zip",
+        "member": "Q 3 2016 ZIP CODE PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME16-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip",
+        "member": "DME2016_JAN_V1208.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6046347264,
+        "required_bytes": 6047637941
+      },
+      {
+        "edition": "DME16-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-a.zip",
+        "member": "DMERuralZIP_Q12016_V1123.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME-16-B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme16-b.zip",
+        "member": "DMERuralZIP_Q22016.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME15-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-c.zip",
+        "member": "DME2015_July.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6045517199
+      },
+      {
+        "edition": "DME15-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-c.zip",
+        "member": "DMEPEN_JAN_V1110.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME15-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-a.zip",
+        "member": "DME2015_JAN_V1125.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6045550907
+      },
+      {
+        "edition": "DME15-A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme15-a.zip",
+        "member": "DMEPEN_JAN_V1110.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME14_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-c.zip",
+        "member": "DME2014 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME14_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-c.zip",
+        "member": "DME2014 OCT.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6045524831
+      },
+      {
+        "edition": "DME14_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-b.zip",
+        "member": "DME2014 APR_V4.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6045499709
+      },
+      {
+        "edition": "DME14_B",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-b.zip",
+        "member": "DME2014 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME14_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-a.zip",
+        "member": "DME2014 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME14_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme14-a.zip",
+        "member": "DME2014 Jan_v3.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6047674034
+      },
+      {
+        "edition": "DME13_B.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13_b.zip",
+        "member": "DME2013 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME13_A.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-a.zip",
+        "member": "DME2013 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME13-C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme13-c-file.zip",
+        "member": "DME2013 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME12_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_c.zip",
+        "member": "DME2012 PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME12_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme12_a.zip",
+        "member": "DME2012 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME12_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2012puf.zip",
+        "member": "DME2012 JAN PEN PUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME11_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_c.zip",
+        "member": "DME2011 PENPUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME11_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/pen2011puf.zip",
+        "member": "DME2011 PENPUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME11_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme2011_penpuf_text.zip",
+        "member": "DME2011_PENPUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME11_A",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme11_a.zip",
+        "member": "DME2011 PENPUF.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME10_OCT",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_oct.zip",
+        "member": "pen10puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME10_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme10_c.zip",
+        "member": "pen10puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d10_janR",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d10_janr.zip",
+        "member": "pen10puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "2010 DME Fee Schedule  V2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dmepufjul2010v26-18-10_text.zip",
+        "member": "DME JULY 2010 PUF JUNE 18 2010.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6047386877
+      },
+      {
+        "edition": "2010 DME Fee Schedule  V2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/2010dmev2.zip",
+        "member": "DME JULY 2010 PUF JUNE 18 2010.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6047386877
+      },
+      {
+        "edition": "2010 DME Fee Schedule  V2",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/2010dmev2.zip",
+        "member": "pen10puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D09_JanR.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_janr.zip",
+        "member": "pen09puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D09_JanR.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_janr.zip",
+        "member": "d09_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6047514716
+      },
+      {
+        "edition": "D09_Jan_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_jan_c.zip",
+        "member": "d09_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6042406912,
+        "required_bytes": 6047514239
+      },
+      {
+        "edition": "D09_Jan_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d09_jan_c.zip",
+        "member": "pen09puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D08_JANR2.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip",
+        "member": "pen08puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D08_JANR2.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_janr2.zip",
+        "member": "d08chg.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D08_Jan_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_jan_c.zip",
+        "member": "pen08puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D08_Jan_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d08_jan_c.zip",
+        "member": "d08_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041509136
+      },
+      {
+        "edition": "D07_JAN_R.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_r.zip",
+        "member": "pen07puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D07_JAN_R.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_r.zip",
+        "member": "d07_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041685617
+      },
+      {
+        "edition": "D07_Jan_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_c.zip",
+        "member": "pen07puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D07_Jan_C",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan_c.zip",
+        "member": "d07_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041644913
+      },
+      {
+        "edition": "D07_JAN.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan.zip",
+        "member": "d07_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041685617
+      },
+      {
+        "edition": "D07_JAN.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d07_jan.zip",
+        "member": "pen07puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d06_jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_r.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d06_jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_r.zip",
+        "member": "D06_JAN.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6040404872
+      },
+      {
+        "edition": "D06_JAN_I.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_i.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D06_JAN_I.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_i.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041570978
+      },
+      {
+        "edition": "D06_JAN_H.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_h.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041570978
+      },
+      {
+        "edition": "D06_JAN_H.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_h.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D06_JAN_F.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_g.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6041570978
+      },
+      {
+        "edition": "D06_JAN_F.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_g.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D06_JAN_D.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_d.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D06_JAN_D.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_d.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6040804757
+      },
+      {
+        "edition": "D06_JAN_C2.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_c2.zip",
+        "member": "d06_jan2.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6040741157
+      },
+      {
+        "edition": "D06_JAN_C2.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_c2.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "D06_JAN_B.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_b.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6040469585
+      },
+      {
+        "edition": "D06_JAN_B.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan_b.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d06_jan.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan.zip",
+        "member": "pen06puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d06_jan.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d06_jan.zip",
+        "member": "d06_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6038994944,
+        "required_bytes": 6040421567
+      },
+      {
+        "edition": "d05_Janr2.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_janr2.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jand.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jand.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037481657
+      },
+      {
+        "edition": "d05_Jand.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jand.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_r.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037672934
+      },
+      {
+        "edition": "d05_Jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_r.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_d.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6038969738
+      },
+      {
+        "edition": "d05_Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_d.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_c.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6038668274
+      },
+      {
+        "edition": "d05_Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_c.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jan_b3.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b3.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037718408
+      },
+      {
+        "edition": "d05_Jan_b3.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b3.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d05_Jan_b.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b.zip",
+        "member": "d05_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037650833
+      },
+      {
+        "edition": "d05_Jan_b.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d05_jan_b.zip",
+        "member": "pen05puf.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d04_Jand.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jand.zip",
+        "member": "d04_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6040547495
+      },
+      {
+        "edition": "d04_Jand.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jand.zip",
+        "member": "pen04puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d04_Janc.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janc.zip",
+        "member": "d04_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6041276033
+      },
+      {
+        "edition": "d04_Janc.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janc.zip",
+        "member": "pen04puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d04_Janb.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janb.zip",
+        "member": "d04_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6041142155
+      },
+      {
+        "edition": "d04_Janb.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_janb.zip",
+        "member": "pen04puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d04_Jan.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jan.zip",
+        "member": "d04_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6041026403
+      },
+      {
+        "edition": "d04_Jan.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d04_jan.zip",
+        "member": "pen04puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d03_Jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_r.zip",
+        "member": "d03_jan.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6036427487
+      },
+      {
+        "edition": "d03_Jan_r.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_r.zip",
+        "member": "pen03puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d03_Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_d.zip",
+        "member": "d03_Jan_d.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037242521
+      },
+      {
+        "edition": "d03_Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_d.zip",
+        "member": "pen03puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d03_Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_c.zip",
+        "member": "pen03puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d03_Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_c.zip",
+        "member": "d03_Jan_C.TXT",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6037145690
+      },
+      {
+        "edition": "d03_Jan_b.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_b.zip",
+        "member": "d03_Jan_b.txt",
+        "reason": "disk preflight",
+        "free_bytes": 6035582976,
+        "required_bytes": 6036579173
+      },
+      {
+        "edition": "d03_Jan_b.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d03_jan_b.zip",
+        "member": "pen03puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_d.zip",
+        "member": "d02_jan_0912.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_d.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_d.zip",
+        "member": "pen02puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_c.zip",
+        "member": "pen02puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_c.zip",
+        "member": "d02_jan_0627.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_a.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_a.zip",
+        "member": "pen02puf.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d02Jan_a.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d02jan_a.zip",
+        "member": "dme_a_1217.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME01_A.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme01_a.zip",
+        "member": "DME01.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d01July_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01july_c.zip",
+        "member": "dme0701.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "d01Jan_c.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/d01jan_c.zip",
+        "member": "dme0101.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME00_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_c.zip",
+        "member": "dme00st.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME00_B.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme00_b.zip",
+        "member": "dme00st.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME99_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+        "member": "DMEREAD.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME99_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+        "member": "DMEBACK.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME99_C.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme99_c.zip",
+        "member": "DME99ST.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME98_D.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme98_d.zip",
+        "member": "DMEBACK.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME98_D.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme98_d.zip",
+        "member": "DMEREAD.TXT",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "L-Code-Pricing-Update.zip",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-l-code-update-file.zip",
+        "member": "L Code Pricing Update.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      },
+      {
+        "edition": "DME_Rural Zip and Formats",
+        "url": "https://www.cms.gov/medicare/medicare-fee-for-service-payment/dmeposfeesched/downloads/dme-rural-zip-and-formats.zip",
+        "member": "DMERuralZIP.txt",
+        "reason": "Not a supported tilde long-record layout; many TSV files duplicate selected grid products, fixed-width variants need separate review"
+      }
+    ],
+    "database_sha256": "5c038a5110f14c2b17a1fa4b4e2ad35e364d3301244fb536268e5951d3450eca",
+    "free_bytes": 6035582976
+  }
+}

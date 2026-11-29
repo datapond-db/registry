@@ -1,0 +1,12 @@
+{
+  "started_utc": "2026-11-29T22:36:13.582592+00:00",
+  "checked_utc": "2026-11-29T22:43:00.531551+00:00",
+  "free_at_start": 6627008512,
+  "minimum_free": 5790085120,
+  "latest_free": 5790085120,
+  "sampled_additional_bytes": 836923392,
+  "samples": 1623,
+  "sample_interval_seconds": 0.25,
+  "reserve_bytes": 5368709120,
+  "note": "Late-history and long-record staging/packaging filesystem samples, not an exact or exclusively attributable high-water mark."
+}

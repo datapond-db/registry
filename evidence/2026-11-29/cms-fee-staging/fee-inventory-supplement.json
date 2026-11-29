@@ -1,0 +1,194 @@
+[
+  {
+    "title": "DME23-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme23",
+    "downloads": [
+      {
+        "title": "DME23-A (Updated 12/19/2022)",
+        "url": "https://www.cms.gov/files/zip/dme23-updated-12192022.zip"
+      }
+    ],
+    "landing_page_sha256": "a843666a9e2165a22eb8b3978e58869f92cb66639299249f624bd93a85345405",
+    "retrieved_utc": "2026-11-29T22:05:05.817886+00:00"
+  },
+  {
+    "title": "DME23-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme23-d",
+    "downloads": [
+      {
+        "title": "DME23D",
+        "url": "https://www.cms.gov/files/zip/dme23d.zip"
+      }
+    ],
+    "landing_page_sha256": "10d252a501774da162ebb299d1d578e798b4f02ab06af8d5d814d0c1b0420e1f",
+    "retrieved_utc": "2026-11-29T22:05:09.483260+00:00"
+  },
+  {
+    "title": "DME22-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22",
+    "downloads": [
+      {
+        "title": "DME22-A",
+        "url": "https://www.cms.gov/files/zip/dme22.zip"
+      }
+    ],
+    "landing_page_sha256": "97b05d62f90bd05b9f44390c29d83683f649e0d75c49e303bd3ec6c26a75a75d",
+    "retrieved_utc": "2026-11-29T22:05:12.797609+00:00"
+  },
+  {
+    "title": "DME22-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-b",
+    "downloads": [
+      {
+        "title": "DME22-B (Posted 03/15/22)",
+        "url": "https://www.cms.gov/files/zip/dme22-b-posted-031522.zip"
+      }
+    ],
+    "landing_page_sha256": "712aa60db6c517f1884742cfe350319f578503b4e17b78d180f2376019840586",
+    "retrieved_utc": "2026-11-29T22:05:16.091537+00:00"
+  },
+  {
+    "title": "DME22-C",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-c",
+    "downloads": [
+      {
+        "title": "DME22C - (Posted 06/17/22)",
+        "url": "https://www.cms.gov/files/zip/dme22c-posted-061722.zip"
+      }
+    ],
+    "landing_page_sha256": "f855ad0e9191e96c88bdda3e67cd234c66b249f88d82feb3ff6342c29b2ff923",
+    "retrieved_utc": "2026-11-29T22:05:19.574763+00:00"
+  },
+  {
+    "title": "DME22-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-d",
+    "downloads": [
+      {
+        "title": "DME22-D",
+        "url": "https://www.cms.gov/files/zip/dme22-d.zip"
+      }
+    ],
+    "landing_page_sha256": "a59de05db29d80f7445b5560e971567c68db59b133f3d8d6c6e7d66b02b55dc7",
+    "retrieved_utc": "2026-11-29T22:05:23.215897+00:00"
+  },
+  {
+    "title": "DME22-R",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme22-r",
+    "downloads": [
+      {
+        "title": "DME22-R",
+        "url": "https://www.cms.gov/files/zip/dme22-r.zip"
+      }
+    ],
+    "landing_page_sha256": "acfa3ced64e6bb09d4d0178eafdf7a553e1a6db07374c983fe7dd151079afc8b",
+    "retrieved_utc": "2026-11-29T22:05:27.777478+00:00"
+  },
+  {
+    "title": "DME21-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21",
+    "downloads": [
+      {
+        "title": "DME21-A",
+        "url": "https://www.cms.gov/files/zip/dme21.zip"
+      }
+    ],
+    "landing_page_sha256": "7ec298471abb1162e2ab05435bb0cdc8abfcc06b7ee43e2ea06159f1fcb3edac",
+    "retrieved_utc": "2026-11-29T22:05:31.297891+00:00"
+  },
+  {
+    "title": "DME-21AR",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme-21ar",
+    "downloads": [
+      {
+        "title": "DME-21AR",
+        "url": "https://www.cms.gov/files/zip/dme-21ar.zip"
+      }
+    ],
+    "landing_page_sha256": "224dcfd4ba11dd3d8c22989f2d25f8352d1323782e943fdc649cde6f13cae28f",
+    "retrieved_utc": "2026-11-29T22:05:35.514299+00:00"
+  },
+  {
+    "title": "DME21-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21-b",
+    "downloads": [
+      {
+        "title": "DME21-B (Updated 04/06/2021)",
+        "url": "https://www.cms.gov/files/zip/dme21-b-updated-04062021.zip"
+      }
+    ],
+    "landing_page_sha256": "4643d3a8ed015beaa319fe03fb1c241ac4536fd02cc4db48e146bd16fedae24e",
+    "retrieved_utc": "2026-11-29T22:05:38.914268+00:00"
+  },
+  {
+    "title": "DME21-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme21-d",
+    "downloads": [
+      {
+        "title": "DME21-D - Updated 09/27/2021",
+        "url": "https://www.cms.gov/files/zip/dme21-d-updated-09272021.zip"
+      }
+    ],
+    "landing_page_sha256": "bdc962c9e9e6b8a03f176ac07d2babf28ad4b5fa8b233cd6628d32fff24cb503",
+    "retrieved_utc": "2026-11-29T22:05:46.894298+00:00"
+  },
+  {
+    "title": "DME20-A",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20",
+    "downloads": [
+      {
+        "title": "DME20-A",
+        "url": "https://www.cms.gov/files/zip/dme20.zip"
+      }
+    ],
+    "landing_page_sha256": "ff1c1c1c0bcdd42a9a35ede871b86033173ba13af936eb9450ea156161732100",
+    "retrieved_utc": "2026-11-29T22:05:50.643644+00:00"
+  },
+  {
+    "title": "DME20-B",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-b",
+    "downloads": [
+      {
+        "title": "DME20-B",
+        "url": "https://www.cms.gov/files/zip/dme20-b.zip"
+      }
+    ],
+    "landing_page_sha256": "bc53bf5203cabdb74a601608699be0ff8a3f1745f8c8354d59baae47f66afd37",
+    "retrieved_utc": "2026-11-29T22:05:54.789679+00:00"
+  },
+  {
+    "title": "DME20-CARES",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-cares",
+    "downloads": [
+      {
+        "title": "DME20-CARES",
+        "url": "https://www.cms.gov/files/zip/dme20-cares.zip"
+      }
+    ],
+    "landing_page_sha256": "cf198e9cb2b48438a4049ecd40cc72a4ea8ad94ac1541d3e42dda9cd34432613",
+    "retrieved_utc": "2026-11-29T22:05:58.917057+00:00"
+  },
+  {
+    "title": "DME20-C",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-c",
+    "downloads": [
+      {
+        "title": "DME20-C (Updated 06/29/2020)",
+        "url": "https://www.cms.gov/files/zip/dme20-c-updated-06292020.zip"
+      }
+    ],
+    "landing_page_sha256": "1086bdd28b8da01c32c83e08995d8d5487a3a6392aed08f6fc7a83e72ae0b55b",
+    "retrieved_utc": "2026-11-29T22:06:02.652043+00:00"
+  },
+  {
+    "title": "DME20-D",
+    "url": "https://www.cms.gov/medicaremedicare-fee-service-paymentdmeposfeescheddmepos-fee-schedule/dme20-d",
+    "downloads": [
+      {
+        "title": "DME20-D",
+        "url": "https://www.cms.gov/files/zip/dme20-d.zip"
+      }
+    ],
+    "landing_page_sha256": "0475c0cd57ffc8c032433ce888e7910d38df1b5295cb00c37cda156943fb4667",
+    "retrieved_utc": "2026-11-29T22:06:06.390993+00:00"
+  }
+]
