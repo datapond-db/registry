@@ -88,3 +88,8 @@ Complete recognized CSV products in all four official 2026 quarterly archives: D
 ## CMS DMEPOS Jurisdiction Lists
 
 Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
+
+
+## CMS DMEPOS Competitive-Bidding Monitoring and Codebooks
+
+Complete recognized CSV monitoring products and ICD9/ICD10 access-group codebooks from all 36 inventoried official CMS downloads, including distinct nested archived editions. Byte-identical archived CSVs are recorded as aliases, not duplicate tables. This is monitoring data, not a complete competitive-bidding award/payment history. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.

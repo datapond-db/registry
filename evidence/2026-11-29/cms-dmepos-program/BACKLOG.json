@@ -1,0 +1,10 @@
+{
+  "this_artifact": "Complete recognized CSV monitoring products and ICD9/ICD10 access-group codebooks from all 36 inventoried official CMS downloads, including distinct nested archived editions. Byte-identical archived CSVs are recorded as aliases, not duplicate tables. This is monitoring data, not a complete competitive-bidding award/payment history.",
+  "remaining": [
+    "Fee schedule vintages before 2026 are separately checkpointed and not included here.",
+    "Utilization 2013 usable URLs and 2025 detailed releases remain unresolved.",
+    "Historical supplier directories and complete competitive-bidding award/payment history remain inventory gaps.",
+    "General coverage/HCPCS and broad CMS summaries are context unless a distinct DME-only extract is established."
+  ],
+  "exclusions": "Restricted claims, patient-level and employer/internal data excluded; documents linked/retained as documents; duplicate format representations not double-counted."
+}

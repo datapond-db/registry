@@ -678,6 +678,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-program",
+      "name": "CMS DMEPOS Competitive-Bidding Monitoring and Codebooks",
+      "description": "Complete recognized CSV monitoring products and ICD9/ICD10 access-group codebooks from all 36 inventoried official CMS downloads, including distinct nested archived editions. Byte-identical archived CSVs are recorded as aliases, not duplicate tables. This is monitoring data, not a complete competitive-bidding award/payment history.",
+      "rows": 28798,
+      "tables": 493,
+      "size_gb": 0.14332199096679688,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos-competitive-bidding/health-status-monitoring",
+      "github": "https://github.com/ian-nason/cms-dmepos-program-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database",
+      "data_date_range": "Source editions through June 2023 and June 2024; ICD9/10 codebooks",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "CMS source updates",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party code-description notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/cms-dmepos-program.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/cms-dmepos-program.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/DICTIONARY.md"
     }
   ]
 }
