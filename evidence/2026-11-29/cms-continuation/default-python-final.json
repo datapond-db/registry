@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "version": "0.1.7",
+  "checked_utc": "2026-11-29T21:58:11.384619+00:00",
+  "checks": [
+    {
+      "id": "cms-dmepos-geography",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/cms-dmepos-geography.duckdb",
+      "metadata_tables": 11,
+      "metadata_rows": 453689,
+      "sample_table": "geography_and_service_2014",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-suppliers",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/cms-dmepos-suppliers.duckdb",
+      "metadata_tables": 11,
+      "metadata_rows": 784738,
+      "sample_table": "supplier_2014",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-referrers",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database/resolve/329e201017f6b043b1a011261f163e85d6f9da83/cms-dmepos-referrers.duckdb",
+      "metadata_tables": 11,
+      "metadata_rows": 4192271,
+      "sample_table": "referring_provider_2014",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-supplier-services",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database/resolve/070d57782883f184a318aeae13ecff650d2a993e/cms-dmepos-supplier-services.duckdb",
+      "metadata_tables": 11,
+      "metadata_rows": 5982724,
+      "sample_table": "supplier_and_service_2014",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-directory",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/aac8a4dcd967188ac34c2496e8199a8716854307/cms-dmepos-directory.duckdb",
+      "metadata_tables": 1,
+      "metadata_rows": 56755,
+      "sample_table": "supplier_directory",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-market",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/cms-dmepos-market.duckdb",
+      "metadata_tables": 2,
+      "metadata_rows": 58202,
+      "sample_table": "market_cbsa",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-fees-2026",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/b30ee2b2fa58ba890d464e9f85e4c0113cc87c01/cms-dmepos-fees-2026.duckdb",
+      "metadata_tables": 21,
+      "metadata_rows": 144797,
+      "sample_table": "fees_dme26_a_a646dff868c0_1",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-jurisdiction",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/6c73253f5a8a7207ce81b063e9c0a5f7efaa8d31/cms-dmepos-jurisdiction.duckdb",
+      "metadata_tables": 16,
+      "metadata_rows": 5732,
+      "sample_table": "jurisdiction_0cb424af7323_1",
+      "sample_rows": 5
+    },
+    {
+      "id": "cms-dmepos-program",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/cms-dmepos-program.duckdb",
+      "metadata_tables": 493,
+      "metadata_rows": 28798,
+      "sample_table": "archived_00a0d2aaf51bc27c",
+      "sample_rows": 5
+    }
+  ]
+}

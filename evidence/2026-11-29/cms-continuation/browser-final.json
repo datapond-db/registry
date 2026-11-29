@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-29T22:08:21.869761+00:00",
+  "url": "https://datapond-db.github.io/website/",
+  "website_commit": "f6d973231a91cb659d6637ffa963a68fe886d5cc",
+  "catalog_cards": 34,
+  "dmepos_cards": 9,
+  "visible_per_artifact_scopes": true,
+  "r_toggle": "con <- datapond::dp_connect('cms-dmepos-program')",
+  "python_toggle": "con = datapond.connect('cms-dmepos-fees-2026')",
+  "console_errors": [],
+  "note": "DOM inspected after reload; all nine scoped DMEPOS cards visible. Initial R final-pin probe saw pre-propagation extras pins; fresh retry passed all nine exact final pins."
+}
