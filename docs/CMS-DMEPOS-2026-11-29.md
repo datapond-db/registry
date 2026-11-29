@@ -53,3 +53,8 @@ The staged importer covers only the five utilization families. It retains 55 phy
 Full build preflight was actually invoked and refused: 3,904,737,280 bytes free; 31,619,783,570 required (~29.45 GiB), including a 5 GiB untouched reserve. That initial all-family attempt ingested no source; it was followed by the completed scoped cloud build described above. Use a staging volume with at least that free capacity, rerun preflight, then independently validate all counts, grains, duplicate/suppression handling and source receipts. Fee/market/directory/competitive-bidding adapters and their full historical validation remain to be implemented. Add their disk budgets separately. Publish coherent completed families only after immutable artifact verification and fresh default-entry Python/R tests; retain prior good releases. No destructive cleanup or new spend is authorized by this report.
 
 The [source evidence folder](../evidence/2026-11-29/) and frozen utilization plan preserve this work for resumption. The existing Monday job must inspect this status before starting another run.
+
+
+## Additional complete utilization family: cms-dmepos-suppliers
+
+Published CMS DMEPOS Supplier Summary: all CY2014–2024 official files, 784,738 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.

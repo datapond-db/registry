@@ -51,3 +51,8 @@ No source refresh hold was changed, no FJC release duplicated, no files deleted,
 The Monday weekly automation was checked and left unchanged; no duplicate run was started. Dirty prior R work was preserved. New work used isolated checkouts. Effective GitHub push and Hugging Face publication were verified through ordinary authorized sessions, not inferred from a login notice.
 
 [Machine-readable evidence](evidence/2026-11-29/) includes public source observations, asset identities and bounded client results. Early full-scan attempts timed out or exceeded memory on large datasets; catalog statistics estimates are not actual counts and are not evidence of corruption. The final bounded tests supersede those diagnostics. [November 16 evidence](docs/FRESHNESS-2026-11-16.md) remains a dated historical record, not a claim of present freshness. The present audit does not guarantee that every mutable historical source has been checked for revisions.
+
+
+## Additional complete utilization family: cms-dmepos-suppliers
+
+Published CMS DMEPOS Supplier Summary: all CY2014–2024 official files, 784,738 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.

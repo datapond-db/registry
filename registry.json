@@ -531,6 +531,27 @@
       "license": "U.S. government works; source code-description notices retained",
       "updated": "2026-11-29",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/cms-dmepos-geography.duckdb"
+    },
+    {
+      "id": "cms-dmepos-suppliers",
+      "name": "CMS DMEPOS Supplier Summary",
+      "description": "Complete Original Medicare FFS supplier summary files CY2014\u20132024; 784,738 source rows in 11 annual tables. Preserves suppression and per-edition schemas; excludes Medicare Advantage.",
+      "rows": 784738,
+      "tables": 11,
+      "size_gb": 0.14576339721679688,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-supplier",
+      "github": "https://github.com/ian-nason/cms-dmepos-suppliers-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database",
+      "data_date_range": "2014\u20132024",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "Annual",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party code-description notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/cms-dmepos-suppliers.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/cms-dmepos-suppliers.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/DICTIONARY.md"
     }
   ]
 }
