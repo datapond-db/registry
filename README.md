@@ -75,6 +75,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [ice-detention-management](https://github.com/ian-nason/ice-detention-management-database) | 58,810 | 22 | 0.010 GiB | Source file dates through 2026-07-20; pulls through July 2026 | 2026-11-03 | Deportation Data Project (public records and FOIA) |
 | [uscis](https://github.com/ian-nason/uscis-database) | 11,206,545 | 2 | 0.364 GiB | Receipt dates through 2026-02-11; earlier source date anomalies retained | 2026-11-03 | Deportation Data Project (public records and FOIA) |
 | [medicaid-enrollment](https://github.com/ian-nason/medicaid-enrollment-database) | 11,264 | 2 | 0.004 GiB | 2017-06 through 2026-07 monthly; Jul-Sep 2013 baseline average | 2026-11-03 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-geography](https://github.com/ian-nason/cms-dmepos-geography-database) | 453,689 | 11 | 0.026 GiB | CY2014–CY2024 only; frozen 2026-11-29 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 

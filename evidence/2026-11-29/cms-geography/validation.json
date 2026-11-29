@@ -1,0 +1,1369 @@
+{
+  "status": "passed",
+  "checked_utc": "2026-11-29T20:24:47.641922+00:00",
+  "validation": "Independent Python csv parser and complete per-vintage SHA256 row-multiset equality against DuckDB, fresh CMS API counts and three middle-file records per year, key uniqueness and no NULL coercion",
+  "years": [
+    {
+      "year": 2024,
+      "table": "geography_and_service_2024",
+      "rows": 40440,
+      "bytes": 9797957,
+      "sha256": "242394572e81dc3652bf4b61a3059f437fdd8a26afe87b3be2ea934a4a2977f8",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1727,
+        "Tot_Suplr_Benes": 4996
+      },
+      "geography_counts": [
+        [
+          "National",
+          1727
+        ],
+        [
+          "State",
+          38713
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "01",
+          "Rfrg_Prvdr_Geo_Desc": "Alabama",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE000N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "Q0514",
+          "HCPCS_Desc": "Pharmacy dispensing fee for inhalation drug(s); per 90 days",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "593",
+          "Tot_Suplrs": "303",
+          "Tot_Suplr_Benes": "1116",
+          "Tot_Suplr_Clms": "1867",
+          "Tot_Suplr_Srvcs": "1867",
+          "Avg_Suplr_Sbmtd_Chrg": "148.49812533",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "65.980717729",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "50.257948581",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "50.257948581"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "02",
+          "Rfrg_Prvdr_Geo_Desc": "Alaska",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE000N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "Q0514",
+          "HCPCS_Desc": "Pharmacy dispensing fee for inhalation drug(s); per 90 days",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "58",
+          "Tot_Suplrs": "36",
+          "Tot_Suplr_Benes": "81",
+          "Tot_Suplr_Clms": "122",
+          "Tot_Suplr_Srvcs": "122",
+          "Avg_Suplr_Sbmtd_Chrg": "69.245901639",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "66",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "47.728442623",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "47.728442623"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "04",
+          "Rfrg_Prvdr_Geo_Desc": "Arizona",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE000N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "Q0514",
+          "HCPCS_Desc": "Pharmacy dispensing fee for inhalation drug(s); per 90 days",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "662",
+          "Tot_Suplrs": "461",
+          "Tot_Suplr_Benes": "1450",
+          "Tot_Suplr_Clms": "2222",
+          "Tot_Suplr_Srvcs": "2222",
+          "Avg_Suplr_Sbmtd_Chrg": "118.63366337",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "66",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "50.31319532",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "50.31319532"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 40440,
+        "total_rows": 40440
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2023,
+      "table": "geography_and_service_2023",
+      "rows": 38675,
+      "bytes": 9387462,
+      "sha256": "f954706e0e17e60b85f4267f9412291a8cd692e3cd0b4440f65de0ab3f3cd3ec",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1647,
+        "Tot_Suplr_Benes": 4662
+      },
+      "geography_counts": [
+        [
+          "National",
+          1647
+        ],
+        [
+          "State",
+          37028
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "51",
+          "Rfrg_Prvdr_Geo_Desc": "Virginia",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "1101",
+          "Tot_Suplrs": "247",
+          "Tot_Suplr_Benes": "9782",
+          "Tot_Suplr_Clms": "9806",
+          "Tot_Suplr_Srvcs": "9806",
+          "Avg_Suplr_Sbmtd_Chrg": "505.19650928",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "182.06930451",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "137.91445034",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "155.21288395"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "53",
+          "Rfrg_Prvdr_Geo_Desc": "Washington",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "832",
+          "Tot_Suplrs": "304",
+          "Tot_Suplr_Benes": "9873",
+          "Tot_Suplr_Clms": "9902",
+          "Tot_Suplr_Srvcs": "9902",
+          "Avg_Suplr_Sbmtd_Chrg": "412.8704494",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "197.33578267",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "148.05996162",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "153.53481216"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "54",
+          "Rfrg_Prvdr_Geo_Desc": "West Virginia",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "345",
+          "Tot_Suplrs": "130",
+          "Tot_Suplr_Benes": "1273",
+          "Tot_Suplr_Clms": "1275",
+          "Tot_Suplr_Srvcs": "1275",
+          "Avg_Suplr_Sbmtd_Chrg": "409.61294118",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "219.01452549",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "163.44490196",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "152.65012549"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 38675,
+        "total_rows": 38675
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2022,
+      "table": "geography_and_service_2022",
+      "rows": 39129,
+      "bytes": 9500421,
+      "sha256": "905fe92588f635285f0f2d39f775977673fd02b9d570da43a940b10cc1566f30",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1649,
+        "Tot_Suplr_Benes": 4750
+      },
+      "geography_counts": [
+        [
+          "National",
+          1649
+        ],
+        [
+          "State",
+          37480
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "37",
+          "Rfrg_Prvdr_Geo_Desc": "North Carolina",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "1342",
+          "Tot_Suplrs": "227",
+          "Tot_Suplr_Benes": "6083",
+          "Tot_Suplr_Clms": "29177",
+          "Tot_Suplr_Srvcs": "30587",
+          "Avg_Suplr_Sbmtd_Chrg": "65.514721941",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "18.548281623",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "13.445953183",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "13.488679177"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "38",
+          "Rfrg_Prvdr_Geo_Desc": "North Dakota",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "362",
+          "Tot_Suplrs": "50",
+          "Tot_Suplr_Benes": "1448",
+          "Tot_Suplr_Clms": "6606",
+          "Tot_Suplr_Srvcs": "6667",
+          "Avg_Suplr_Sbmtd_Chrg": "40.90160792",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "21.34740663",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "16.145152242",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "14.110554972"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "39",
+          "Rfrg_Prvdr_Geo_Desc": "Ohio",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE001N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0562",
+          "HCPCS_Desc": "Humidifier, heated, used with positive airway pressure device",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "1854",
+          "Tot_Suplrs": "325",
+          "Tot_Suplr_Benes": "8436",
+          "Tot_Suplr_Clms": "39555",
+          "Tot_Suplr_Srvcs": "41066",
+          "Avg_Suplr_Sbmtd_Chrg": "60.365189938",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "17.504591876",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "12.565404958",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "13.53593508"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 39129,
+        "total_rows": 39129
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2021,
+      "table": "geography_and_service_2021",
+      "rows": 40267,
+      "bytes": 9735987,
+      "sha256": "05e4ab452469e9c398634e5c4849d8f0609012395c78e8454e9d625c398e5aff",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1700,
+        "Tot_Suplr_Benes": 4649
+      },
+      "geography_counts": [
+        [
+          "National",
+          1700
+        ],
+        [
+          "State",
+          38567
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "56",
+          "Rfrg_Prvdr_Geo_Desc": "Wyoming",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0465",
+          "HCPCS_Desc": "Home ventilator, any type, used with invasive interface, (e.g., tracheostomy tube)",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "5",
+          "Tot_Suplrs": "4",
+          "Tot_Suplr_Benes": "",
+          "Tot_Suplr_Clms": "42",
+          "Tot_Suplr_Srvcs": "43",
+          "Avg_Suplr_Sbmtd_Chrg": "3540.0613953",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1111.13",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "878.53860465",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "860.96604651"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "72",
+          "Rfrg_Prvdr_Geo_Desc": "Puerto Rico",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0465",
+          "HCPCS_Desc": "Home ventilator, any type, used with invasive interface, (e.g., tracheostomy tube)",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "7",
+          "Tot_Suplrs": "5",
+          "Tot_Suplr_Benes": "",
+          "Tot_Suplr_Clms": "44",
+          "Tot_Suplr_Srvcs": "44",
+          "Avg_Suplr_Sbmtd_Chrg": "1882.8136364",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1560.6545455",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "1234.7063636",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "857.58318182"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "National",
+          "Rfrg_Prvdr_Geo_Cd": "",
+          "Rfrg_Prvdr_Geo_Desc": "National",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0466",
+          "HCPCS_Desc": "Home ventilator, any type, used with non-invasive interface, (e.g., mask, chest shell)",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "29994",
+          "Tot_Suplrs": "2715",
+          "Tot_Suplr_Benes": "69027",
+          "Tot_Suplr_Clms": "538060",
+          "Tot_Suplr_Srvcs": "544141",
+          "Avg_Suplr_Sbmtd_Chrg": "2943.6090624",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1054.645737",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "830.33499923",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "857.7184309"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 40267,
+        "total_rows": 40267
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2020,
+      "table": "geography_and_service_2020",
+      "rows": 41098,
+      "bytes": 9941834,
+      "sha256": "c58d3708823dda714d26a965eef65b9f396f0402df5feba12bd30b20dfbcda64",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1723,
+        "Tot_Suplr_Benes": 4782,
+        "Rfrg_Prvdr_Geo_Desc": 2
+      },
+      "geography_counts": [
+        [
+          "National",
+          1721
+        ],
+        [
+          "State",
+          39377
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "22",
+          "Rfrg_Prvdr_Geo_Desc": "Louisiana",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0467",
+          "HCPCS_Desc": "Home ventilator, multi-function respiratory device, also performs any or all of the additional functions of oxygen concentration, drug nebulization, aspiration, and cough stimulation, includes all accessories, components and supplies for all functions",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "3",
+          "Tot_Suplrs": "1",
+          "Tot_Suplr_Benes": "",
+          "Tot_Suplr_Clms": "11",
+          "Tot_Suplr_Srvcs": "20",
+          "Avg_Suplr_Sbmtd_Chrg": "2081.09",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1145.14",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "897.625",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "994.104"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "25",
+          "Rfrg_Prvdr_Geo_Desc": "Massachusetts",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0467",
+          "HCPCS_Desc": "Home ventilator, multi-function respiratory device, also performs any or all of the additional functions of oxygen concentration, drug nebulization, aspiration, and cough stimulation, includes all accessories, components and supplies for all functions",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "8",
+          "Tot_Suplrs": "3",
+          "Tot_Suplr_Benes": "11",
+          "Tot_Suplr_Clms": "74",
+          "Tot_Suplr_Srvcs": "74",
+          "Avg_Suplr_Sbmtd_Chrg": "2729.7297297",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1283.2160811",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "1011.762973",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "994.10918919"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "26",
+          "Rfrg_Prvdr_Geo_Desc": "Michigan",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE005N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0467",
+          "HCPCS_Desc": "Home ventilator, multi-function respiratory device, also performs any or all of the additional functions of oxygen concentration, drug nebulization, aspiration, and cough stimulation, includes all accessories, components and supplies for all functions",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "1",
+          "Tot_Suplrs": "1",
+          "Tot_Suplr_Benes": "",
+          "Tot_Suplr_Clms": "11",
+          "Tot_Suplr_Srvcs": "11",
+          "Avg_Suplr_Sbmtd_Chrg": "2400",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "1295.02",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "1030.3690909",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "1002.5"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 41098,
+        "total_rows": 41098
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2019,
+      "table": "geography_and_service_2019",
+      "rows": 42198,
+      "bytes": 10202083,
+      "sha256": "69786bb3011e25a91621285c9174845b76d3edb4385994a036c0ccc850a83b39",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1787,
+        "Tot_Suplr_Benes": 4662,
+        "Rfrg_Prvdr_Geo_Desc": 33
+      },
+      "geography_counts": [
+        [
+          "National",
+          1754
+        ],
+        [
+          "State",
+          40444
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "15",
+          "Rfrg_Prvdr_Geo_Desc": "Hawaii",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "11",
+          "Tot_Suplrs": "5",
+          "Tot_Suplr_Benes": "11",
+          "Tot_Suplr_Clms": "56",
+          "Tot_Suplr_Srvcs": "56",
+          "Avg_Suplr_Sbmtd_Chrg": "730.8325",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "381.02428571",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "297.25142857",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "283.04553571"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "16",
+          "Rfrg_Prvdr_Geo_Desc": "Idaho",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "57",
+          "Tot_Suplrs": "14",
+          "Tot_Suplr_Benes": "157",
+          "Tot_Suplr_Clms": "1047",
+          "Tot_Suplr_Srvcs": "1047",
+          "Avg_Suplr_Sbmtd_Chrg": "705.80411652",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "357.4113467",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "274.49280802",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "269.02638013"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "17",
+          "Rfrg_Prvdr_Geo_Desc": "Illinois",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "300",
+          "Tot_Suplrs": "15",
+          "Tot_Suplr_Benes": "872",
+          "Tot_Suplr_Clms": "5340",
+          "Tot_Suplr_Srvcs": "5340",
+          "Avg_Suplr_Sbmtd_Chrg": "630.67610112",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "359.83083333",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "278.30819288",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "275.90798315"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42198,
+        "total_rows": 42198
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2018,
+      "table": "geography_and_service_2018",
+      "rows": 42397,
+      "bytes": 10251089,
+      "sha256": "6dfe6d9037828c1bc04a53da09232a8215a5153a5e2f51180ea04f25523f3ab5",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1793,
+        "Tot_Suplr_Benes": 4667,
+        "Rfrg_Prvdr_Geo_Desc": 29
+      },
+      "geography_counts": [
+        [
+          "National",
+          1764
+        ],
+        [
+          "State",
+          40633
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "49",
+          "Rfrg_Prvdr_Geo_Desc": "Utah",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "K0553",
+          "HCPCS_Desc": "Supply allowance for therapeutic continuous glucose monitor (cgm), includes all supplies and accessories, 1 month supply = 1 unit of service",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "199",
+          "Tot_Suplrs": "17",
+          "Tot_Suplr_Benes": "806",
+          "Tot_Suplr_Clms": "4223",
+          "Tot_Suplr_Srvcs": "4242",
+          "Avg_Suplr_Sbmtd_Chrg": "417.31437765",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "250.96470061",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "195.91597124",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "196.02954503"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "50",
+          "Rfrg_Prvdr_Geo_Desc": "Vermont",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "K0553",
+          "HCPCS_Desc": "Supply allowance for therapeutic continuous glucose monitor (cgm), includes all supplies and accessories, 1 month supply = 1 unit of service",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "44",
+          "Tot_Suplrs": "16",
+          "Tot_Suplr_Benes": "181",
+          "Tot_Suplr_Clms": "906",
+          "Tot_Suplr_Srvcs": "909",
+          "Avg_Suplr_Sbmtd_Chrg": "348.55333333",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "250.85939494",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "195.8749725",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "196.07113311"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "51",
+          "Rfrg_Prvdr_Geo_Desc": "Virginia",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "K0553",
+          "HCPCS_Desc": "Supply allowance for therapeutic continuous glucose monitor (cgm), includes all supplies and accessories, 1 month supply = 1 unit of service",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "446",
+          "Tot_Suplrs": "22",
+          "Tot_Suplr_Benes": "2167",
+          "Tot_Suplr_Clms": "9863",
+          "Tot_Suplr_Srvcs": "9948",
+          "Avg_Suplr_Sbmtd_Chrg": "403.68706976",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "250.95497085",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "195.94772819",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "196.05220446"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42397,
+        "total_rows": 42397
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2017,
+      "table": "geography_and_service_2017",
+      "rows": 42127,
+      "bytes": 10185468,
+      "sha256": "0e7edfc1da2ab7a2541b1c0a2472b91af5fadb78c9e38c64389ff400d83c7677",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1807,
+        "Tot_Suplr_Benes": 4842,
+        "Rfrg_Prvdr_Geo_Desc": 38
+      },
+      "geography_counts": [
+        [
+          "National",
+          1769
+        ],
+        [
+          "State",
+          40358
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "01",
+          "Rfrg_Prvdr_Geo_Desc": "Alabama",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "139",
+          "Tot_Suplrs": "20",
+          "Tot_Suplr_Benes": "563",
+          "Tot_Suplr_Clms": "3501",
+          "Tot_Suplr_Srvcs": "3508",
+          "Avg_Suplr_Sbmtd_Chrg": "676.22391961",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "339.39608324",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "262.76096066",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "262.76582383"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "02",
+          "Rfrg_Prvdr_Geo_Desc": "Alaska",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "18",
+          "Tot_Suplrs": "8",
+          "Tot_Suplr_Benes": "26",
+          "Tot_Suplr_Clms": "198",
+          "Tot_Suplr_Srvcs": "198",
+          "Avg_Suplr_Sbmtd_Chrg": "619.81893939",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "334.26515152",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "255.84191919",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "255.84191919"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "04",
+          "Rfrg_Prvdr_Geo_Desc": "Arizona",
+          "RBCS_Lvl": "Durable Medical Equipment",
+          "RBCS_Id": "DE017N",
+          "RBCS_Desc": "DME-Other DME",
+          "HCPCS_Cd": "E0784",
+          "HCPCS_Desc": "External ambulatory infusion pump, insulin",
+          "Suplr_Rentl_Ind": "Y",
+          "Tot_Rfrg_Prvdrs": "162",
+          "Tot_Suplrs": "18",
+          "Tot_Suplr_Benes": "390",
+          "Tot_Suplr_Clms": "2459",
+          "Tot_Suplr_Srvcs": "2460",
+          "Avg_Suplr_Sbmtd_Chrg": "688.20181707",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "336.58119106",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "259.07955285",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "259.07965447"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42127,
+        "total_rows": 42127
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2016,
+      "table": "geography_and_service_2016",
+      "rows": 42259,
+      "bytes": 10202689,
+      "sha256": "ae25829e01eb33c6b71bacc359faa590e6d49b1422b6d78af48ca297cfd32905",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1791,
+        "Tot_Suplr_Benes": 4840,
+        "Rfrg_Prvdr_Geo_Desc": 6
+      },
+      "geography_counts": [
+        [
+          "National",
+          1785
+        ],
+        [
+          "State",
+          40474
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "39",
+          "Rfrg_Prvdr_Geo_Desc": "Ohio",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "222",
+          "Tot_Suplrs": "29",
+          "Tot_Suplr_Benes": "298",
+          "Tot_Suplr_Clms": "599",
+          "Tot_Suplr_Srvcs": "727",
+          "Avg_Suplr_Sbmtd_Chrg": "27.024401651",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "16.196176066",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "11.935213205",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "12.089889959"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "40",
+          "Rfrg_Prvdr_Geo_Desc": "Oklahoma",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "20",
+          "Tot_Suplrs": "12",
+          "Tot_Suplr_Benes": "23",
+          "Tot_Suplr_Clms": "58",
+          "Tot_Suplr_Srvcs": "88",
+          "Avg_Suplr_Sbmtd_Chrg": "33.2775",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "16.186136364",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "10.903068182",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "11.085909091"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "41",
+          "Rfrg_Prvdr_Geo_Desc": "Oregon",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "47",
+          "Tot_Suplrs": "10",
+          "Tot_Suplr_Benes": "51",
+          "Tot_Suplr_Clms": "121",
+          "Tot_Suplr_Srvcs": "180",
+          "Avg_Suplr_Sbmtd_Chrg": "42.623444444",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "13.623",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "9.6822222222",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "11.6965"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42259,
+        "total_rows": 42259
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2015,
+      "table": "geography_and_service_2015",
+      "rows": 42372,
+      "bytes": 10220591,
+      "sha256": "7fa6ee85475ca7fbfa6074ffdc5be290ee01d60bbea6743600235fa904f63433",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1808,
+        "Tot_Suplr_Benes": 4920,
+        "Rfrg_Prvdr_Geo_Desc": 8
+      },
+      "geography_counts": [
+        [
+          "National",
+          1800
+        ],
+        [
+          "State",
+          40572
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "17",
+          "Rfrg_Prvdr_Geo_Desc": "Illinois",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4314",
+          "HCPCS_Desc": "Insertion tray with drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "598",
+          "Tot_Suplrs": "49",
+          "Tot_Suplr_Benes": "1039",
+          "Tot_Suplr_Clms": "5196",
+          "Tot_Suplr_Srvcs": "5610",
+          "Avg_Suplr_Sbmtd_Chrg": "41.478534759",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "27.972142602",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "20.706614973",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "20.77497861"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "18",
+          "Rfrg_Prvdr_Geo_Desc": "Indiana",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4314",
+          "HCPCS_Desc": "Insertion tray with drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "390",
+          "Tot_Suplrs": "39",
+          "Tot_Suplr_Benes": "769",
+          "Tot_Suplr_Clms": "4106",
+          "Tot_Suplr_Srvcs": "4415",
+          "Avg_Suplr_Sbmtd_Chrg": "39.723673839",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "27.856736127",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "20.69202718",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "20.854885617"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "19",
+          "Rfrg_Prvdr_Geo_Desc": "Iowa",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4314",
+          "HCPCS_Desc": "Insertion tray with drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "446",
+          "Tot_Suplrs": "71",
+          "Tot_Suplr_Benes": "744",
+          "Tot_Suplr_Clms": "3716",
+          "Tot_Suplr_Srvcs": "3814",
+          "Avg_Suplr_Sbmtd_Chrg": "37.252446251",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "27.910563713",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "20.057273204",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "20.1725957"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42372,
+        "total_rows": 42372
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    },
+    {
+      "year": 2014,
+      "table": "geography_and_service_2014",
+      "rows": 42727,
+      "bytes": 10290606,
+      "sha256": "75dd5a916605f7e16208827bcfdbe3e87d7a4a6b8623f89af77646916de5e8ae",
+      "full_row_multiset_equal": true,
+      "unique_grain": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "HCPCS_Cd",
+        "Suplr_Rentl_Ind"
+      ],
+      "duplicate_grains": 0,
+      "empty_source_cells": {
+        "Rfrg_Prvdr_Geo_Cd": 1841,
+        "Tot_Suplr_Benes": 4810,
+        "Rfrg_Prvdr_Geo_Desc": 10
+      },
+      "geography_counts": [
+        [
+          "National",
+          1831
+        ],
+        [
+          "State",
+          40896
+        ]
+      ],
+      "rental_values": [
+        [
+          "N"
+        ],
+        [
+          "Y"
+        ]
+      ],
+      "api_middle_sample": [
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "20",
+          "Rfrg_Prvdr_Geo_Desc": "Kansas",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "44",
+          "Tot_Suplrs": "20",
+          "Tot_Suplr_Benes": "53",
+          "Tot_Suplr_Clms": "199",
+          "Tot_Suplr_Srvcs": "273",
+          "Avg_Suplr_Sbmtd_Chrg": "26.905567766",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "13.732857143",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "9.8024908425",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "11.791172161"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "21",
+          "Rfrg_Prvdr_Geo_Desc": "Kentucky",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "20",
+          "Tot_Suplrs": "14",
+          "Tot_Suplr_Benes": "23",
+          "Tot_Suplr_Clms": "63",
+          "Tot_Suplr_Srvcs": "91",
+          "Avg_Suplr_Sbmtd_Chrg": "21.54978022",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "16.071868132",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "12.235054945",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "12.364505495"
+        },
+        {
+          "Rfrg_Prvdr_Geo_Lvl": "State",
+          "Rfrg_Prvdr_Geo_Cd": "22",
+          "Rfrg_Prvdr_Geo_Desc": "Louisiana",
+          "RBCS_Lvl": "Orthotic Devices",
+          "RBCS_Id": "DF000N",
+          "RBCS_Desc": "DME-Orthotic Devices",
+          "HCPCS_Cd": "A4311",
+          "HCPCS_Desc": "Insertion tray without drainage bag with indwelling catheter, foley type, two-way latex with coating (teflon, silicone, silicone elastomer or hydrophilic, etc.)",
+          "Suplr_Rentl_Ind": "N",
+          "Tot_Rfrg_Prvdrs": "25",
+          "Tot_Suplrs": "8",
+          "Tot_Suplr_Benes": "36",
+          "Tot_Suplr_Clms": "110",
+          "Tot_Suplr_Srvcs": "139",
+          "Avg_Suplr_Sbmtd_Chrg": "20.53618705",
+          "Avg_Suplr_Mdcr_Alowd_Amt": "16.103021583",
+          "Avg_Suplr_Mdcr_Pymt_Amt": "11.796834532",
+          "Avg_Suplr_Mdcr_Stdzd_Amt": "11.90057554"
+        }
+      ],
+      "api_stats": {
+        "found_rows": 42727,
+        "total_rows": 42727
+      },
+      "columns": [
+        "Rfrg_Prvdr_Geo_Lvl",
+        "Rfrg_Prvdr_Geo_Cd",
+        "Rfrg_Prvdr_Geo_Desc",
+        "RBCS_Lvl",
+        "RBCS_Id",
+        "RBCS_Desc",
+        "HCPCS_Cd",
+        "HCPCS_Desc",
+        "Suplr_Rentl_Ind",
+        "Tot_Rfrg_Prvdrs",
+        "Tot_Suplrs",
+        "Tot_Suplr_Benes",
+        "Tot_Suplr_Clms",
+        "Tot_Suplr_Srvcs",
+        "Avg_Suplr_Sbmtd_Chrg",
+        "Avg_Suplr_Mdcr_Alowd_Amt",
+        "Avg_Suplr_Mdcr_Pymt_Amt",
+        "Avg_Suplr_Mdcr_Stdzd_Amt"
+      ]
+    }
+  ],
+  "total_rows": 453689,
+  "free_bytes": 17140686848
+}

@@ -1,0 +1,89 @@
+{
+  "repo": "Nason/cms-dmepos-geography-database",
+  "created_head": "0b589b8c894b7ec2dd4e72dbb82e62feb43f10ab",
+  "status": "published_identity_verified",
+  "commit": "a38890f3304e0e864b1148dcbe00960de0067356",
+  "database_sha256": "7403e975ddc0272fe5427e64a33eb84ec2a0f2e9d4b3186981ba150e5b4c3b6b",
+  "files": [
+    {
+      "name": "BACKLOG.json",
+      "bytes": 261195,
+      "sha256": "dd39b2a6c999d69b0f4a9ff913e72bcbc550868bc6c31a752cab58868a2ba617"
+    },
+    {
+      "name": "DICTIONARY.md",
+      "bytes": 5467,
+      "sha256": "342d4687c35bda49ec0523270c74342d0b5fd5648b9744336ab901475dd8c2f2"
+    },
+    {
+      "name": "README.md",
+      "bytes": 6805,
+      "sha256": "f3d641d301baedf5ff88839c652af1012b1fb6c099f888579e911017e2891c27"
+    },
+    {
+      "name": "build_database.py",
+      "bytes": 6338,
+      "sha256": "85b599a40da63f03fde55dce33427c52f04c7eeddcf6a83d1ad8f3dc5da5c05b"
+    },
+    {
+      "name": "cms-dictionary.pdf",
+      "bytes": 118889,
+      "sha256": "f003116f805ee701e18f34424f4d33df41579bd41117106a684cfbdcb159c34c"
+    },
+    {
+      "name": "cms-dmepos-geography.duckdb",
+      "bytes": 27799552,
+      "sha256": "7403e975ddc0272fe5427e64a33eb84ec2a0f2e9d4b3186981ba150e5b4c3b6b"
+    },
+    {
+      "name": "cms-methodology.pdf",
+      "bytes": 319986,
+      "sha256": "d39751c80dd5eb3d3225211fc922b2930ea96375895fe64e50271cf69b08ebf2"
+    },
+    {
+      "name": "disk-observations.json",
+      "bytes": 2465,
+      "sha256": "f63a791e7d5278dc4c9cc429d014b5b15d2a5efbe0bb4169a5b966fd1bfccd7c"
+    },
+    {
+      "name": "documentation-sources.json",
+      "bytes": 586,
+      "sha256": "ba894571d8441a7e6059e9f14f04d4e636eaa503424119ba53805f235c224236"
+    },
+    {
+      "name": "geo-resources.json",
+      "bytes": 1007,
+      "sha256": "6831940fb5a1feba16f993ebe875a937859fdc0c4e56c18fda60cf0a4da05925"
+    },
+    {
+      "name": "plan.json",
+      "bytes": 25143,
+      "sha256": "c758b7c7e1c15388e92193a3883f027ad6267a027ac8c85f79354bef573352ad"
+    },
+    {
+      "name": "preflight.json",
+      "bytes": 105,
+      "sha256": "8ae6666c9673b1aadfccc90861845bedacd1ed33ee60bdf60b09ba02507d906e"
+    },
+    {
+      "name": "source-lock.json",
+      "bytes": 27133,
+      "sha256": "fb94c117dd1d4601a6a13ffa00fef2c89db46f1f546ee2549f3716fd6a2599bc"
+    },
+    {
+      "name": "sources.zip",
+      "bytes": 18506752,
+      "sha256": "4f4631eb0ae340222bc00175cc3d7fee727622b1a98b0ec460752f96fcb76060"
+    },
+    {
+      "name": "validate_full_rows.py",
+      "bytes": 4172,
+      "sha256": "c894fe759116bf3c70e50578b1ac5aa6f544cd9df3d79897f0443dd5e1648da4"
+    },
+    {
+      "name": "validation.json",
+      "bytes": 44122,
+      "sha256": "69d5168625cc669c84b46120d80a36ef9f387d7ab5502cb8616f5fcdfe9115a4"
+    }
+  ]
+}

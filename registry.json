@@ -510,6 +510,27 @@
       "license": "Public domain",
       "updated": "2026-11-03",
       "download_url": "https://huggingface.co/datasets/Nason/medicaid-enrollment-database/resolve/71b2a45751bf18f763a89732f81c42f04587dd97/medicaid-enrollment.duckdb"
+    },
+    {
+      "id": "cms-dmepos-geography",
+      "name": "CMS DMEPOS Geography and Service, CY2014\u20132024",
+      "description": "Complete public Original Medicare FFS DMEPOS geography/HCPCS/rental summaries for CY2014\u20132024; 11 annual source tables. National and referring-provider-state rows overlap. Preserves suppressed blanks; excludes supplier/referrer NPI detail and other DMEPOS families.",
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-geography-and-service",
+      "github": "https://github.com/ian-nason/cms-dmepos-geography-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/cms-dmepos-geography.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/DICTIONARY.md",
+      "rows": 453689,
+      "tables": 11,
+      "size_gb": 0.02589035,
+      "data_date_range": "CY2014\u2013CY2024 only; frozen 2026-11-29",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "Annual source editions and revisions; manual audited releases",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; source code-description notices retained",
+      "updated": "2026-11-29",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-geography-database/resolve/a38890f3304e0e864b1148dcbe00960de0067356/cms-dmepos-geography.duckdb"
     }
   ]
 }

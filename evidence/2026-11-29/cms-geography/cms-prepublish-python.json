@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "counts": {
+    "geography_and_service_2024": 40440,
+    "geography_and_service_2023": 38675,
+    "geography_and_service_2022": 39129,
+    "geography_and_service_2021": 40267,
+    "geography_and_service_2020": 41098,
+    "geography_and_service_2019": 42198,
+    "geography_and_service_2018": 42397,
+    "geography_and_service_2017": 42127,
+    "geography_and_service_2016": 42259,
+    "geography_and_service_2015": 42372,
+    "geography_and_service_2014": 42727
+  },
+  "sha256": "7403e975ddc0272fe5427e64a33eb84ec2a0f2e9d4b3186981ba150e5b4c3b6b",
+  "file_bytes": 27799552
+}

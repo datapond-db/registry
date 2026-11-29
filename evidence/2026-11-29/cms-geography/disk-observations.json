@@ -1,0 +1,110 @@
+{
+  "scope": "Observed during latter half of sequential build; not an exact filesystem high-water mark",
+  "samples": [
+    {
+      "time": 1795983731.686109,
+      "free": 17180794880,
+      "working_bytes": 97891386,
+      "receipts": 8,
+      "db_bytes": 18886656
+    },
+    {
+      "time": 1795983733.687589,
+      "free": 17178435584,
+      "working_bytes": 100250682,
+      "receipts": 8,
+      "db_bytes": 21245952
+    },
+    {
+      "time": 1795983735.6904886,
+      "free": 17178435584,
+      "working_bytes": 100250682,
+      "receipts": 8,
+      "db_bytes": 21245952
+    },
+    {
+      "time": 1795983737.6916893,
+      "free": 17168228352,
+      "working_bytes": 110453662,
+      "receipts": 9,
+      "db_bytes": 21245952
+    },
+    {
+      "time": 1795983739.6936054,
+      "free": 17168228352,
+      "working_bytes": 110453662,
+      "receipts": 9,
+      "db_bytes": 21245952
+    },
+    {
+      "time": 1795983741.6946838,
+      "free": 17166131200,
+      "working_bytes": 112550814,
+      "receipts": 9,
+      "db_bytes": 23343104
+    },
+    {
+      "time": 1795983743.7007387,
+      "free": 17166131200,
+      "working_bytes": 112550814,
+      "receipts": 9,
+      "db_bytes": 23343104
+    },
+    {
+      "time": 1795983745.7027538,
+      "free": 17155903488,
+      "working_bytes": 122771696,
+      "receipts": 10,
+      "db_bytes": 23343104
+    },
+    {
+      "time": 1795983747.70525,
+      "free": 17155903488,
+      "working_bytes": 122771696,
+      "receipts": 10,
+      "db_bytes": 23343104
+    },
+    {
+      "time": 1795983749.7074623,
+      "free": 17153806336,
+      "working_bytes": 124868848,
+      "receipts": 10,
+      "db_bytes": 25440256
+    },
+    {
+      "time": 1795983751.7158277,
+      "free": 17153806336,
+      "working_bytes": 124868848,
+      "receipts": 10,
+      "db_bytes": 25440256
+    },
+    {
+      "time": 1795983753.7175086,
+      "free": 17143508992,
+      "working_bytes": 135159745,
+      "receipts": 11,
+      "db_bytes": 25440256
+    },
+    {
+      "time": 1795983755.723583,
+      "free": 17143508992,
+      "working_bytes": 135159745,
+      "receipts": 11,
+      "db_bytes": 25440256
+    },
+    {
+      "time": 1795983757.725218,
+      "free": 17131528192,
+      "working_bytes": 147137630,
+      "receipts": 11,
+      "db_bytes": 25440256
+    },
+    {
+      "time": 1795983759.7303329,
+      "free": 17141149696,
+      "working_bytes": 137519231,
+      "receipts": 11,
+      "db_bytes": 27799552
+    }
+  ]
+}

@@ -34,9 +34,19 @@ All 25 registered databases passed public HTTP range and dictionary checks, and 
 | cook-sao | Closed series through December 30, 2024; no ongoing refresh expected. |
 | qcew | Source refresh remains on hold at the owner's instruction. Existing published artifact only was smoke-tested. |
 
-## CMS and operational limits
+## Completed scoped CMS installment — November 29 continuation
 
-[CMS DMEPOS inventory and build status](docs/CMS-DMEPOS-2026-11-29.md) records distinct datasets, historical coverage, sizes, overlap, source terms and gaps. No new CMS dataset has been published. The resumable importer and frozen manifest are staged, with eight focused tests passing. At preflight, 3,904,737,280 bytes were free versus 31,619,783,570 required for the five utilization families, retained source inputs, outputs/temp and the established 5 GiB reserve. Even a smaller new build cannot meet that reserve on the current volume. No files were destructively cleaned up and no paid capacity was added.
+Published `cms-dmepos-geography`: complete official Geography and Service CSV editions **CY2014–2024**, 453,689 stored rows in 11 annual tables plus one union view. CY2024 contains all 40,440 public source rows. This is not the full DMEPOS collection: supplier/referrer families, market data, fees and program/directory files remain in the backlog.
+
+Every row and source cell was compared against independently parsed CSVs; all 11 source hashes, fresh CMS API counts and middle-file API samples passed. Unique geography/HCPCS/rental grain and blank preservation were verified. Released Python 0.1.7 and R 0.1.1 passed remote per-year counts, the union view and README queries against the immutable artifact before catalog publication. The 2024 source contains 4,996 suppressed/blank beneficiary cells; no blanks were changed to zero. Geography is the referring provider's state; National and State records overlap, and Original Medicare FFS does not cover Medicare Advantage.
+
+The independent build ran on the existing cloud workspace with about 17 GiB initially available, preserving the 5 GiB reserve. Sources total 109,716,187 bytes, the database 27,799,552 bytes; the measured retained working set at completion was 137,519,231 bytes. Sources are also retained in an 18,506,752-byte immutable ZIP. These measurements are for Geography and Service, not a forecast of other families' compression or exact transient peak. The earlier 31.62 GB figure was a conservative all-five-family staging estimate, not an intrinsic per-edition requirement. Sequential complete-file/family releases can proceed subject to each measured budget and validation. The 44 other known utilization files and additional CMS families remain documented in [BACKLOG.json](evidence/2026-11-29/cms-geography/BACKLOG.json).
+
+No source refresh hold was changed, no FJC release duplicated, no files deleted, no credentials extracted, and no capacity purchased. Publication used the established authorized HojosDojo sessions after the cloud build and a hash-verified Library transfer.
+
+## Initial CMS preflight and operational limits
+
+[CMS DMEPOS inventory and build status](docs/CMS-DMEPOS-2026-11-29.md) records distinct datasets, historical coverage, sizes, overlap, source terms and gaps. At the initial preflight no CMS dataset had been published; the scoped continuation above supersedes that status. The resumable importer and frozen manifest are staged, with eight focused tests passing. At preflight, 3,904,737,280 bytes were free versus 31,619,783,570 required for the five utilization families, retained source inputs, outputs/temp and the established 5 GiB reserve. Even a smaller new build could not meet that reserve on the original local volume; the scoped continuation used the existing cloud volume. No files were destructively cleaned up and no paid capacity was added.
 
 The Monday weekly automation was checked and left unchanged; no duplicate run was started. Dirty prior R work was preserved. New work used isolated checkouts. Effective GitHub push and Hugging Face publication were verified through ordinary authorized sessions, not inferred from a login notice.
 

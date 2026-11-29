@@ -1,0 +1,135 @@
+{
+  "status": "passed",
+  "mode": "remote",
+  "version": "0.1.1",
+  "duckdb": "1.5.5",
+  "counts": [
+    {
+      "table_name": "geography_and_service_2024",
+      "row_count": 40440
+    },
+    {
+      "table_name": "geography_and_service_2023",
+      "row_count": 38675
+    },
+    {
+      "table_name": "geography_and_service_2022",
+      "row_count": 39129
+    },
+    {
+      "table_name": "geography_and_service_2021",
+      "row_count": 40267
+    },
+    {
+      "table_name": "geography_and_service_2020",
+      "row_count": 41098
+    },
+    {
+      "table_name": "geography_and_service_2019",
+      "row_count": 42198
+    },
+    {
+      "table_name": "geography_and_service_2018",
+      "row_count": 42397
+    },
+    {
+      "table_name": "geography_and_service_2017",
+      "row_count": 42127
+    },
+    {
+      "table_name": "geography_and_service_2016",
+      "row_count": 42259
+    },
+    {
+      "table_name": "geography_and_service_2015",
+      "row_count": 42372
+    },
+    {
+      "table_name": "geography_and_service_2014",
+      "row_count": 42727
+    }
+  ],
+  "years": [
+    {
+      "source_year": 2014,
+      "n": 42727
+    },
+    {
+      "source_year": 2015,
+      "n": 42372
+    },
+    {
+      "source_year": 2016,
+      "n": 42259
+    },
+    {
+      "source_year": 2017,
+      "n": 42127
+    },
+    {
+      "source_year": 2018,
+      "n": 42397
+    },
+    {
+      "source_year": 2019,
+      "n": 42198
+    },
+    {
+      "source_year": 2020,
+      "n": 41098
+    },
+    {
+      "source_year": 2021,
+      "n": 40267
+    },
+    {
+      "source_year": 2022,
+      "n": 39129
+    },
+    {
+      "source_year": 2023,
+      "n": 38675
+    },
+    {
+      "source_year": 2024,
+      "n": 40440
+    }
+  ],
+  "sample": [
+    {
+      "Rfrg_Prvdr_Geo_Desc": "Alabama",
+      "HCPCS_Cd": "A4216",
+      "Suplr_Rentl_Ind": "N",
+      "Tot_Suplr_Benes": "12",
+      "Tot_Suplr_Srvcs": "1220"
+    },
+    {
+      "Rfrg_Prvdr_Geo_Desc": "Alabama",
+      "HCPCS_Cd": "A4217",
+      "Suplr_Rentl_Ind": "N",
+      "Tot_Suplr_Benes": "",
+      "Tot_Suplr_Srvcs": "1119"
+    },
+    {
+      "Rfrg_Prvdr_Geo_Desc": "Alabama",
+      "HCPCS_Cd": "A4221",
+      "Suplr_Rentl_Ind": "N",
+      "Tot_Suplr_Benes": "221",
+      "Tot_Suplr_Srvcs": "5814"
+    },
+    {
+      "Rfrg_Prvdr_Geo_Desc": "Alabama",
+      "HCPCS_Cd": "A4222",
+      "Suplr_Rentl_Ind": "N",
+      "Tot_Suplr_Benes": "113",
+      "Tot_Suplr_Srvcs": "7606"
+    },
+    {
+      "Rfrg_Prvdr_Geo_Desc": "Alabama",
+      "HCPCS_Cd": "A4224",
+      "Suplr_Rentl_Ind": "N",
+      "Tot_Suplr_Benes": "1321",
+      "Tot_Suplr_Srvcs": "61625"
+    }
+  ]
+}
