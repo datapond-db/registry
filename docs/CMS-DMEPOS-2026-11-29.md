@@ -68,3 +68,8 @@ Published CMS DMEPOS Referring Provider Summary: all CY2014–2024 official file
 ## Additional complete utilization family: cms-dmepos-supplier-services
 
 Published CMS DMEPOS Supplier and Service Detail: all CY2014–2024 official files, 5,982,724 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.
+
+
+## CMS DMEPOS Supplier Directory
+
+Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.

@@ -594,6 +594,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database/resolve/070d57782883f184a318aeae13ecff650d2a993e/cms-dmepos-supplier-services.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database/resolve/070d57782883f184a318aeae13ecff650d2a993e/cms-dmepos-supplier-services.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database/resolve/070d57782883f184a318aeae13ecff650d2a993e/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-directory",
+      "name": "CMS DMEPOS Supplier Directory",
+      "description": "Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim.",
+      "rows": 56755,
+      "tables": 1,
+      "size_gb": 0.013927459716796875,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-data/dataset/ct36-nrcq",
+      "github": "https://github.com/ian-nason/cms-dmepos-directory-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database",
+      "data_date_range": "Snapshot 2026-11-29",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "CMS source updates",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/DICTIONARY.md"
     }
   ]
 }

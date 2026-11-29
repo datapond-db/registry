@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "version": "0.1.1",
+  "counts": [
+    {
+      "table_name": "supplier_directory",
+      "row_count": 56755
+    }
+  ],
+  "sample": [
+    {
+      "provider_id": "34363424",
+      "businessname": "BLOOMFIELD DRUGS LLC",
+      "practicestate": "NJ"
+    },
+    {
+      "provider_id": "34363508",
+      "businessname": "YY PHARMACY INC",
+      "practicestate": "NY"
+    },
+    {
+      "provider_id": "34363388",
+      "businessname": "UNIVERSE PHARMACIES CORP",
+      "practicestate": "NJ"
+    },
+    {
+      "provider_id": "34363358",
+      "businessname": "AMANA PHARMACY INC",
+      "practicestate": "NY"
+    },
+    {
+      "provider_id": "34363304",
+      "businessname": "Y AND G SERVICES 1 CORP",
+      "practicestate": "FL"
+    }
+  ]
+}

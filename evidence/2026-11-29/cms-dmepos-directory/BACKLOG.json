@@ -1,0 +1,13 @@
+{
+  "this_artifact": {
+    "id": "cms-dmepos-directory",
+    "title": "Supplier Directory",
+    "scope": "Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim.",
+    "date": "Snapshot 2026-11-29",
+    "source": "https://data.cms.gov/provider-data/dataset/ct36-nrcq",
+    "notes": "provider_id is the CMS source identifier, not an assumed NPI. One record can list multiple specialties, provider types, and supplies. Source spelling acceptsassignement and all pipe-separated values are preserved. Directory inclusion does not establish coverage of a particular item or an individual payment. Addresses and telephone numbers are public business data.",
+    "query": "SELECT provider_id, businessname, practicestate FROM supplier_directory LIMIT 5"
+  },
+  "remaining": "All other public CMS DMEPOS families/editions remain independently tracked in the registry; utilization 2013 unresolved, no 2025 detail claimed; fee legacy formats and competitive-bidding document-only material require separate review.",
+  "rebuild": "Use build_extra.py in original workspace layout with cms-source-lock.json; no publisher is invoked by the importer."
+}

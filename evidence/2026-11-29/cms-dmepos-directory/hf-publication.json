@@ -1,0 +1,68 @@
+{
+  "status": "published_identity_verified",
+  "created_head": "9cbd21d9e8bc8cc6c2efcd82bdd89959cde7b2e1",
+  "repo": "Nason/cms-dmepos-directory-database",
+  "commit": "9d92808fbf3e3f0757d1d5e7a45b73c09a243604",
+  "files": [
+    {
+      "name": "cms-dmepos-directory.duckdb",
+      "bytes": 14954496,
+      "sha256": "bcd20acfa8fd2986222dccc210c9304baedcec53b51448ac11cef363971948b7"
+    },
+    {
+      "name": "BACKLOG.json",
+      "bytes": 1229,
+      "sha256": "4eb05cc173933bc96cf49f30380d516a2cdd1b53923ecedbe60d3b8d18c795df"
+    },
+    {
+      "name": "DICTIONARY.md",
+      "bytes": 1502,
+      "sha256": "84903f8178aab6d6fe4d7f44564b0077c064828a5e5b455c901465315668ba01"
+    },
+    {
+      "name": "README.md",
+      "bytes": 2297,
+      "sha256": "0861f8005dd88745a4421a2ad67ffeb9c83846ebef16c3a7bfb0f257fbc76711"
+    },
+    {
+      "name": "build.py",
+      "bytes": 8948,
+      "sha256": "b5ca9c5eab04530def9592b08c703e839a67db4264df804f14ee9ac8ccd22c12"
+    },
+    {
+      "name": "build_extra.py",
+      "bytes": 8653,
+      "sha256": "25ccc62085231e661a8fa864af58c75ecb8bfb93c343b8d1102627e3a8281ae7"
+    },
+    {
+      "name": "catalog-entry.json",
+      "bytes": 850,
+      "sha256": "040698ff228cd4a32e8b5b09a66f0b8327e3ef1f0de3729332cbd1776b2a00da"
+    },
+    {
+      "name": "cms-source-lock.json",
+      "bytes": 1600635,
+      "sha256": "ad8aa66bf1827b8893ad45bd5aa39e100a4ce72141e9c83f1d8566ace16e3133"
+    },
+    {
+      "name": "cms-source-metadata.json",
+      "bytes": 1292,
+      "sha256": "ef08fdf1a05c9e8a2b1c7ddf0d14cb450ab67d192d02f2a50a45c7e5800eb083"
+    },
+    {
+      "name": "source-lock.json",
+      "bytes": 8234,
+      "sha256": "51b2b1f3e1fac4da5e60caf1373dc35d2dc5b152a373a2947704db1c8cf804ac"
+    },
+    {
+      "name": "validation.json",
+      "bytes": 7611,
+      "sha256": "0e18e335f58d6706ab390b408c144588204eb6ea1575c3485a74b74ce506f833"
+    },
+    {
+      "name": "sources/directory.complete.csv.gz",
+      "bytes": 4252126,
+      "sha256": "2e583f0a610dbfc049a458644cb6273a0a14f0923827d619b7d56d05271974bd"
+    }
+  ]
+}

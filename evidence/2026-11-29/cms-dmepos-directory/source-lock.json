@@ -1,0 +1,168 @@
+{
+  "schema_version": 2,
+  "dataset": "cms-dmepos-directory",
+  "scope": "Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim.",
+  "database": {
+    "database_sha256": "bcd20acfa8fd2986222dccc210c9304baedcec53b51448ac11cef363971948b7",
+    "bytes": 14954496,
+    "rows": 56755,
+    "tables": [
+      {
+        "table": "supplier_directory",
+        "rows": 56755,
+        "description": "Complete CMS directory snapshot; provider_id is not assumed to be NPI",
+        "url": "https://data.cms.gov/provider-data/sites/default/files/resources/3b76abb9b6f610373563b5ef08bb0d81_1795911317/Medical-Equipment-Suppliers.csv"
+      }
+    ],
+    "smoke_query": "SELECT provider_id, businessname, practicestate FROM supplier_directory LIMIT 5"
+  },
+  "files": [
+    {
+      "path": "sources/directory.complete.csv.gz",
+      "sha256": "2e583f0a610dbfc049a458644cb6273a0a14f0923827d619b7d56d05271974bd",
+      "bytes": 4252126
+    }
+  ],
+  "source_validation": {
+    "status": "passed; public-client and publication gates pending",
+    "metadata": {
+      "accessLevel": "public",
+      "landingPage": "https://data.cms.gov/provider-data/dataset/ct36-nrcq",
+      "bureauCode": [
+        "009:38"
+      ],
+      "issued": "2020-12-17",
+      "@type": "dcat:Dataset",
+      "modified": "2026-11-29",
+      "released": "2026-11-29",
+      "keyword": [
+        "Medical equipment",
+        "Supplies",
+        "Supplier"
+      ],
+      "contactPoint": {
+        "@type": "vcard:Contact",
+        "fn": "Supplier",
+        "hasEmail": "mailto:PPL_datacatalog@cms.hhs.gov"
+      },
+      "publisher": {
+        "@type": "org:Organization",
+        "name": "data.medicare.gov"
+      },
+      "identifier": "ct36-nrcq",
+      "description": "A list of Suppliers that indicates the supplies carried at that location and the supplier's Medicare participation status.",
+      "title": "Medical Equipment Suppliers",
+      "programCode": [
+        "009:000"
+      ],
+      "distribution": [
+        {
+          "@type": "dcat:Distribution",
+          "downloadURL": "https://data.cms.gov/provider-data/sites/default/files/resources/3b76abb9b6f610373563b5ef08bb0d81_1795911317/Medical-Equipment-Suppliers.csv",
+          "mediaType": "text/csv",
+          "describedBy": "https://data.cms.gov/provider-data/sites/default/files/data_dictionaries/supplier/Supplier_Directory_Data_Dictionary.pdf",
+          "describedByType": "application/pdf"
+        }
+      ],
+      "theme": [
+        "Supplier directory"
+      ]
+    },
+    "receipt": {
+      "url": "https://data.cms.gov/provider-data/sites/default/files/resources/3b76abb9b6f610373563b5ef08bb0d81_1795911317/Medical-Equipment-Suppliers.csv",
+      "bytes": 36059047,
+      "sha256": "f9ee5367017a5719f867536ad0b174d12f125afc1506c90d1e97565362d9fbf8",
+      "gzip_sha256": "2e583f0a610dbfc049a458644cb6273a0a14f0923827d619b7d56d05271974bd",
+      "gzip_bytes": 4252126,
+      "retrieved_utc": "2026-11-29T21:04:14.275345+00:00"
+    },
+    "validation": {
+      "table": "supplier_directory",
+      "source_rows": 56755,
+      "rows": 56755,
+      "columns": [
+        "provider_id",
+        "acceptsassignement",
+        "participationbegindate",
+        "businessname",
+        "practicename",
+        "practiceaddress1",
+        "practiceaddress2",
+        "practicecity",
+        "practicestate",
+        "practicezip9code",
+        "telephonenumber",
+        "specialitieslist",
+        "providertypelist",
+        "supplieslist",
+        "latitude",
+        "longitude",
+        "is_contracted_for_cba"
+      ],
+      "full_cell_equality": true,
+      "distinct_provider_ids": 56755
+    },
+    "database_sha256": "bcd20acfa8fd2986222dccc210c9304baedcec53b51448ac11cef363971948b7",
+    "scope": "Complete official current CSV snapshot, no historical completeness claim",
+    "independent_api_count": 56755,
+    "independent_api_middle_sample": [
+      {
+        "provider_id": "20570411",
+        "acceptsassignement": "False",
+        "participationbegindate": "2007-01-01",
+        "businessname": "HOME MEDICAL EQUIPMENT SPECIALISTS, LLC",
+        "practicename": "HME SPECIALISTS LLC",
+        "practiceaddress1": "205 E NIZHONI BLVD",
+        "practiceaddress2": "STE 1",
+        "practicecity": "GALLUP",
+        "practicestate": "NM",
+        "practicezip9code": "873015792",
+        "telephonenumber": "5058886500",
+        "specialitieslist": "Medical Supply Company Other",
+        "providertypelist": "OXYGEN & EQUIPMENT",
+        "supplieslist": "Commodes, Urinals, Bedpans|Continuous Passive Motion (CPM) Devices|Contracture Treatment Devices: Dynamic Splint|Gastric Suction Pumps|Heat & Cold Applications|Hospital Beds (Electric)|Hospital Beds (Manual)|Infrared Heating Pads Systems and/or Supplies|Pneumatic Compression Devices and/or Supplies|Speech Generating Devices|Support Surfaces: Pressure Reducing Beds/Mats/Pads|Traction Equipment|(TENS) Transcutaneous Electrical Nerve Stimulators and/or Supplies|Ultraviolet Light Devices and/or Supplies|Canes and/or Crutches|Patient Lifts|Power Operated Vehicles (Scooters)|Seat Lift Mechanisms|Walkers|Wheelchairs (Standard Manual)|Wheelchairs (Standard Manual Related Accessories)|Wheelchairs (Standard Power)|Wheelchairs (Standard Power Related Accessories)|Wheelchairs (Complex Rehabilitative Manual)|Wheelchairs (Complex Rehab Manual Rel Accessories)|Wheelchairs (Complex Rehabilitative Power)|Wheelchairs (Complex Rehab Power Rel Accessories)|Wheelchair Seating/Cushions|Orthoses: Prefabricated (Non-Custom Fabricated)|Orthoses: Off-The-Shelf|Penile Pumps|Ostomy Supplies|Tracheotomy Supplies|Urological Supplies|Enteral Nutrients|Enteral Equipment and/or Supplies|Continuous Positive Airway Pressure (CPAP) Devices|High Freq Chest Wall Oscillation Devices/Supplies|Invasive Mechanical Ventilation|Mechanical In-Exsufflation Devices|Nebulizer Equipment and/or Supplies|Oxygen Equipment and/or Supplies|Respiratory Assist Devices|Respiratory Suction Pumps|Ventilators Accessories and/or Supplies|Surgical Dressings",
+        "latitude": "35.50969",
+        "longitude": "-108.73391",
+        "is_contracted_for_cba": "False"
+      },
+      {
+        "provider_id": "20464223",
+        "acceptsassignement": "False",
+        "participationbegindate": "2017-01-01",
+        "businessname": "RANDALLS FOOD & DRUGS LP",
+        "practicename": "RANDALLS PHARMACY #1784",
+        "practiceaddress1": "1501 PIONEER RD",
+        "practiceaddress2": "",
+        "practicecity": "MESQUITE",
+        "practicestate": "TX",
+        "practicezip9code": "751496032",
+        "telephonenumber": "9722903358",
+        "specialitieslist": "Pharmacy|Grocery Store",
+        "providertypelist": "",
+        "supplieslist": "Epoetin|Immunosuppressive Drugs|Infusion Drugs|Nebulizer Drugs|Oral Anticancer Drugs|Oral Antiemetic Drugs|Blood Glucose Monitors/Supplies (Non-Mail Order)|Blood Glucose Monitors/Supplies (Mail Order)|Orthoses: Off-The-Shelf|Ostomy Supplies|Urological Supplies|Surgical Dressings|Diabetic Shoes and Inserts",
+        "latitude": "32.74636",
+        "longitude": "-96.58362",
+        "is_contracted_for_cba": "False"
+      },
+      {
+        "provider_id": "20464235",
+        "acceptsassignement": "False",
+        "participationbegindate": "2017-01-01",
+        "businessname": "RANDALLS FOOD & DRUGS LP",
+        "practicename": "TOM THUMB PHARMACY #1785",
+        "practiceaddress1": "1075 W FM 3040",
+        "practiceaddress2": "",
+        "practicecity": "LEWISVILLE",
+        "practicestate": "TX",
+        "practicezip9code": "750677904",
+        "telephonenumber": "2144883068",
+        "specialitieslist": "Pharmacy|Grocery Store",
+        "providertypelist": "",
+        "supplieslist": "Epoetin|Immunosuppressive Drugs|Infusion Drugs|Nebulizer Drugs|Oral Anticancer Drugs|Oral Antiemetic Drugs|Blood Glucose Monitors/Supplies (Non-Mail Order)|Blood Glucose Monitors/Supplies (Mail Order)|Orthoses: Off-The-Shelf|Ostomy Supplies|Urological Supplies|Surgical Dressings|Diabetic Shoes and Inserts",
+        "latitude": "33.00591",
+        "longitude": "-97.01622",
+        "is_contracted_for_cba": "False"
+      }
+    ]
+  }
+}
