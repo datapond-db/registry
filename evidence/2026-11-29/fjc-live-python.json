@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "default_registry": true,
+  "attach_url": "https://huggingface.co/datasets/Nason/fjc-judges-database/resolve/64fb39660fbf1795521c5fbcf86371bbe19be907/fjc-judges.duckdb",
+  "counts": {
+    "judges": 4080,
+    "federal_judicial_service": 4782,
+    "education": 8165,
+    "professional_career": 19349,
+    "other_federal_judicial_service": 619,
+    "other_nominations_recess": 837
+  }
+}

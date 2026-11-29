@@ -2,6 +2,8 @@
 
 Published the already validated November 26 FJC judges bundle after all seven current official CSVs matched its source lock. The new immutable Hugging Face revision is `64fb39660fbf1795521c5fbcf86371bbe19be907`: 4,080 judges and 37,832 stored rows across six tables, 25 more stored rows than the previous release. Prior releases remain available. Both released clients independently verified every table count, the latest commission date, and the documented example query against this revision.
 
+The published website was verified in native Chrome: 25 catalog cards and the November 26 FJC snapshot rendered correctly. Fresh default-registry Python and R connections passed after the catalog switch.
+
 All 25 registered databases passed public HTTP range and dictionary checks, and bounded Python 0.1.7 / R 0.1.1 remote smoke tests with fresh catalog caches. Python checked declared schemas and metadata, sampled a real table, and counted tables below 100,000 rows; R checked metadata and a real row. This is public-access and interface validation, not a full scan or revalidation of every large dataset. LFS metadata identities were checked; the large database payloads were not all downloaded and rehashed.
 
 | Dataset | Current evidence and disposition |

@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "registry_commit": "d4e6ebf1bb77f907062820abf26f1fbf26fb043a",
+  "registry_sha256": "8eb33a3f3d5d3c5cedccffa5396a04b9f9a436c0deba14504a2e5d8fd996990c",
+  "rows": 37832,
+  "python": "0.1.7",
+  "r": "0.1.1"
+}

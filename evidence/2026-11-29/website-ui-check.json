@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "url": "https://datapond-db.github.io/website/",
+  "method": "Native Chrome UI through cua_repl; rendered document text inspected",
+  "databases": 25,
+  "fjc_card": "November 26, 2026 FJC snapshot; 37.8K rows; 6 tables; 3.5 MiB",
+  "checked_utc": "2026-11-29T20:16:21.604296+00:00",
+  "limits": "Checked catalog rendering and FJC card. No screenshots retained. No browser SQL execution interface exists."
+}

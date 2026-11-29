@@ -1,0 +1,71 @@
+{
+  "status": "passed",
+  "version": "0.1.1",
+  "counts": [
+    {
+      "table_name": "judges",
+      "row_count": 4080
+    },
+    {
+      "table_name": "federal_judicial_service",
+      "row_count": 4782
+    },
+    {
+      "table_name": "education",
+      "row_count": 8165
+    },
+    {
+      "table_name": "professional_career",
+      "row_count": 19349
+    },
+    {
+      "table_name": "other_federal_judicial_service",
+      "row_count": 619
+    },
+    {
+      "table_name": "other_nominations_recess",
+      "row_count": 837
+    }
+  ],
+  "example": [
+    {
+      "appointing_president": "Jimmy Carter",
+      "appointments": 1
+    },
+    {
+      "appointing_president": "Ronald Reagan",
+      "appointments": 387,
+      "avg_days_to_confirm": 57
+    },
+    {
+      "appointing_president": "George H.W. Bush",
+      "appointments": 194,
+      "avg_days_to_confirm": 99
+    },
+    {
+      "appointing_president": "William J. Clinton",
+      "appointments": 383,
+      "avg_days_to_confirm": 124
+    },
+    {
+      "appointing_president": "George W. Bush",
+      "appointments": 328,
+      "avg_days_to_confirm": 141
+    },
+    {
+      "appointing_president": "Barack Obama",
+      "appointments": 330,
+      "avg_days_to_confirm": 176
+    },
+    {
+      "appointing_president": "Donald J. Trump",
+      "appointments": 299,
+      "avg_days_to_confirm": 142
+    },
+    {
+      "appointing_president": "Joseph R. Biden",
+      "appointments": 235,
+      "avg_days_to_confirm": 117
+    }
+  ]
+}
