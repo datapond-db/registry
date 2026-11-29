@@ -1,0 +1,88 @@
+{
+  "status": "published_identity_verified",
+  "created_head": "37c0ed06e0a25b9e52d8fe94f52e7fbd2d114de5",
+  "repo": "Nason/cms-dmepos-fees-2026-database",
+  "commit": "720da3609e28262d493933e81726fe63de058e81",
+  "files": [
+    {
+      "name": "cms-dmepos-fees-2026.duckdb",
+      "bytes": 34091008,
+      "sha256": "7c1b90b8ec1f2e20b58172384b81b19a9d2f5b8a9ae0eb550cecda43fd7d4824"
+    },
+    {
+      "name": "BACKLOG.json",
+      "bytes": 907,
+      "sha256": "8821a354e28cf00af2dabf5803b11cd314dc35e69091da7ff301e5c7a9f11dc2"
+    },
+    {
+      "name": "validation.json",
+      "bytes": 60193,
+      "sha256": "9ecb1e10224da9ae7dac1514ed273b145e5ce4d856ffd0c90bb986fe8c1bd2a0"
+    },
+    {
+      "name": "build_fees2026.py",
+      "bytes": 6135,
+      "sha256": "6022afa843b1649eb358260dca5bec756fb8480331b1deda679ea532c60379c5"
+    },
+    {
+      "name": "DICTIONARY.md",
+      "bytes": 35790,
+      "sha256": "a23cf7d0b3c9ca51455bec4a3b4d1b23dec97cf5e6add2e07e89592164e23bb1"
+    },
+    {
+      "name": "cms-source-metadata.json",
+      "bytes": 78936,
+      "sha256": "e43a8efe8782d58c5b21ee0e5c9dcc78abe0248dffcf3cccd8727fd16cb3526a"
+    },
+    {
+      "name": "build_fees.py",
+      "bytes": 5931,
+      "sha256": "f22d9638600479a7431e1fabd5078df0e16b06063f2a35d41603f9f08e8aa406"
+    },
+    {
+      "name": "cms-all-fee-links.json",
+      "bytes": 41650,
+      "sha256": "9c9c429bede1183b71053d05f74ad5613affef437789409060e7e0c81695ff64"
+    },
+    {
+      "name": "README.md",
+      "bytes": 4633,
+      "sha256": "63e189571312094fa663012d16e4d4bc3d56dd07f097bc7a0b34e3d5fbd5b90c"
+    },
+    {
+      "name": "build.py",
+      "bytes": 8948,
+      "sha256": "b5ca9c5eab04530def9592b08c703e839a67db4264df804f14ee9ac8ccd22c12"
+    },
+    {
+      "name": "source-lock.json",
+      "bytes": 89123,
+      "sha256": "eb7793db312d39c03d4372adae252ce267f6ec5e88e79c8874b2fc279cfdee84"
+    },
+    {
+      "name": "catalog-entry.json",
+      "bytes": 1037,
+      "sha256": "7ce25756c57dcfb7ce91ea2cdce635d7b3e4b7b19df0b97152c162c3e13f31f8"
+    },
+    {
+      "name": "sources/a646dff868c0.zip",
+      "bytes": 5136538,
+      "sha256": "0c833db83f78e39a81aa0e2072b6e5f76e898045897033f2249c3d8f854e2349"
+    },
+    {
+      "name": "sources/b866d4cd6cb8.zip",
+      "bytes": 5105146,
+      "sha256": "24fcdd90166e75b6dc1301407ffd9485dcda040d609ea1f262e60384ffd4cfa7"
+    },
+    {
+      "name": "sources/057b00beb8bd.zip",
+      "bytes": 5085402,
+      "sha256": "78bcc2956f2e00f70fb4016bd44be470fb34ac1cc65b7321aa25e8dadb8be478"
+    },
+    {
+      "name": "sources/257a6a8b5aa5.zip",
+      "bytes": 4586361,
+      "sha256": "6b39ba518cb8c1e7f9623a71352e577354fa4f6d04f09775e827233e6a350e47"
+    }
+  ]
+}

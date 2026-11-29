@@ -1,0 +1,10 @@
+{
+  "this_artifact": "Complete recognized CSV products in all four official 2026 quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP lists, and January PEN rates. 2026 only; no earlier-year completeness claim.",
+  "remaining": [
+    "Fee schedule vintages before 2026 are separately checkpointed and not included here.",
+    "Utilization 2013 usable URLs and 2025 detailed releases remain unresolved.",
+    "Historical supplier directories and complete competitive-bidding award/payment history remain inventory gaps.",
+    "General coverage/HCPCS and broad CMS summaries are context unless a distinct DME-only extract is established."
+  ],
+  "exclusions": "Restricted claims, patient-level and employer/internal data excluded; documents linked/retained as documents; duplicate format representations not double-counted."
+}

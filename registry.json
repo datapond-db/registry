@@ -636,6 +636,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-fees-2026",
+      "name": "CMS DMEPOS Fee Schedules 2026",
+      "description": "Complete recognized CSV products in all four official 2026 quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP lists, and January PEN rates. 2026 only; no earlier-year completeness claim.",
+      "rows": 144797,
+      "tables": 21,
+      "size_gb": 0.031749725341796875,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+      "github": "https://github.com/ian-nason/cms-dmepos-fees-2026-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database",
+      "data_date_range": "January, April, July and October 2026",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "CMS source updates",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party code-description notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/DICTIONARY.md"
     }
   ]
 }
