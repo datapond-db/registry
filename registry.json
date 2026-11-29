@@ -552,6 +552,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/cms-dmepos-suppliers.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/cms-dmepos-suppliers.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database/resolve/55c8190b8e82e2b25d8e734ac6ec596ab35db7fc/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-referrers",
+      "name": "CMS DMEPOS Referring Provider Summary",
+      "description": "Complete Original Medicare FFS referring provider summary files CY2014\u20132024; 4,192,271 source rows in 11 annual tables. Preserves suppression and per-edition schemas; excludes Medicare Advantage.",
+      "rows": 4192271,
+      "tables": 11,
+      "size_gb": 0.5822868347167969,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-referring-provider",
+      "github": "https://github.com/ian-nason/cms-dmepos-referrers-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database",
+      "data_date_range": "2014\u20132024",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "Annual",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party code-description notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database/resolve/329e201017f6b043b1a011261f163e85d6f9da83/cms-dmepos-referrers.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database/resolve/329e201017f6b043b1a011261f163e85d6f9da83/cms-dmepos-referrers.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database/resolve/329e201017f6b043b1a011261f163e85d6f9da83/DICTIONARY.md"
     }
   ]
 }
