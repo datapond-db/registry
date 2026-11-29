@@ -612,9 +612,9 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party notices apply",
       "updated": "2026-11-29",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/cms-dmepos-directory.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/9d92808fbf3e3f0757d1d5e7a45b73c09a243604/DICTIONARY.md"
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/aac8a4dcd967188ac34c2496e8199a8716854307/cms-dmepos-directory.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/aac8a4dcd967188ac34c2496e8199a8716854307/cms-dmepos-directory.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-directory-database/resolve/aac8a4dcd967188ac34c2496e8199a8716854307/DICTIONARY.md"
     },
     {
       "id": "cms-dmepos-market",
@@ -633,9 +633,9 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party notices apply",
       "updated": "2026-11-29",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/cms-dmepos-market.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/cabac4370d0638632c8061d0bf6b48274c3e2b79/DICTIONARY.md"
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/cms-dmepos-market.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/cms-dmepos-market.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/DICTIONARY.md"
     },
     {
       "id": "cms-dmepos-fees-2026",
@@ -654,9 +654,9 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party code-description notices apply",
       "updated": "2026-11-29",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/DICTIONARY.md"
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/b30ee2b2fa58ba890d464e9f85e4c0113cc87c01/cms-dmepos-fees-2026.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/b30ee2b2fa58ba890d464e9f85e4c0113cc87c01/cms-dmepos-fees-2026.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/b30ee2b2fa58ba890d464e9f85e4c0113cc87c01/DICTIONARY.md"
     },
     {
       "id": "cms-dmepos-jurisdiction",
@@ -675,9 +675,9 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party code-description notices apply",
       "updated": "2026-11-29",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/DICTIONARY.md"
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/6c73253f5a8a7207ce81b063e9c0a5f7efaa8d31/cms-dmepos-jurisdiction.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/6c73253f5a8a7207ce81b063e9c0a5f7efaa8d31/cms-dmepos-jurisdiction.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/6c73253f5a8a7207ce81b063e9c0a5f7efaa8d31/DICTIONARY.md"
     },
     {
       "id": "cms-dmepos-program",
@@ -696,9 +696,9 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party code-description notices apply",
       "updated": "2026-11-29",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/cms-dmepos-program.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/cms-dmepos-program.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/64c7a149b0f6228e29e09375367f9dfd6e54c13f/DICTIONARY.md"
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/cms-dmepos-program.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/cms-dmepos-program.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/DICTIONARY.md"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "status": "source_and_hf_verified",
+  "source_commit": "032e1ee577f141e1341378f6e079402e5d9ebac7",
+  "changes": {
+    "build.py": {
+      "before_sha256": "b5ca9c5eab04530def9592b08c703e839a67db4264df804f14ee9ac8ccd22c12",
+      "after_sha256": "d6a92332cac9dda962acad4664ce7e21091c5e6e8d50960e35a7473dfe75df3c"
+    },
+    "build_fees.py": {
+      "before_sha256": "f22d9638600479a7431e1fabd5078df0e16b06063f2a35d41603f9f08e8aa406",
+      "after_sha256": "05822544e242d6d8c9f6b2dc31bed15c35198a51a3124eef0fb9e2cb384b7272"
+    },
+    "build_fees2026.py": {
+      "before_sha256": "6022afa843b1649eb358260dca5bec756fb8480331b1deda679ea532c60379c5",
+      "after_sha256": "9760649950751732c780a1c99d4b96e69af0da5ba8c4f89c2def3d824d28a437"
+    }
+  },
+  "validation": "All changed scripts compile; shared helper imports without unrelated utilization plan; database and sources unchanged",
+  "hf_parent": "720da3609e28262d493933e81726fe63de058e81",
+  "hf_commit": "b30ee2b2fa58ba890d464e9f85e4c0113cc87c01",
+  "files": {
+    "build.py": "d6a92332cac9dda962acad4664ce7e21091c5e6e8d50960e35a7473dfe75df3c",
+    "build_fees.py": "05822544e242d6d8c9f6b2dc31bed15c35198a51a3124eef0fb9e2cb384b7272",
+    "build_fees2026.py": "9760649950751732c780a1c99d4b96e69af0da5ba8c4f89c2def3d824d28a437",
+    "requirements.txt": "8ebd1cb9e93229545d1e9513b9ae2466a085aee58cdde53bf0b21c1a8f0ddc31",
+    "README.md": "b018aa522096b66d58bf6b93558404bd491261ba76943b1a655a5ac0008b48de"
+  },
+  "repaired_revision_python_r": "passed"
+}

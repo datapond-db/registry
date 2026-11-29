@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "version": "0.1.7",
+  "counts": {
+    "supplier_directory": 56755
+  },
+  "sample": [
+    [
+      "34363424",
+      "BLOOMFIELD DRUGS LLC",
+      "NJ"
+    ],
+    [
+      "34363508",
+      "YY PHARMACY INC",
+      "NY"
+    ],
+    [
+      "34363388",
+      "UNIVERSE PHARMACIES CORP",
+      "NJ"
+    ],
+    [
+      "34363358",
+      "AMANA PHARMACY INC",
+      "NY"
+    ],
+    [
+      "34363304",
+      "Y AND G SERVICES 1 CORP",
+      "FL"
+    ]
+  ]
+}

@@ -1,0 +1,2778 @@
+{
+  "status": "passed",
+  "monthly_tables": 462,
+  "checks": [
+    {
+      "table": "monitoring_6e6ed13e5f01_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6e6ed13e5f01_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_c4c0a5393cca_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_3d95eb4c2e4a_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a5738cf26bed_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_1a313f665621_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_048f8625e890_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_cab357add0e2_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e06e7aea5998_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ff7c8aa4d071_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_b5e2ff5073eb_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_98dcaa6a0873_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_aebcf1359abd_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_4b1e25d96a2d_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9674e6fc3452_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_18cbdcc008db_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_895308e91c05_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_79329347ea0f_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_16c76daf1738_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f71c8fe82b21_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_257f7f5d1bbf_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_e092b83737d5_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_8707cbf70f4c_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_75ae965317f0_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_abf7a4d8b357_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_6266bd22fda7_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_318b918f5b77_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_ea4f7c8c1831_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_a642dc82e1dc_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_5c64c3dbf762_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_7d6738cfe323_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_f20d2a23e95f_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_57b0cd0f245d_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_3",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_4",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_5",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_6",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_7",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_8",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "monitoring_9c00e3d5592c_9",
+      "unique_months": 48,
+      "min": "2020-07-01",
+      "max": "2024-06-01"
+    },
+    {
+      "table": "archived_b0369fc27f8b8195",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_99aec88b1780f384",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_624a9c11caea924b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_9303528c7efd8fec",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2db038ec17300f19",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_00d26b883f9573df",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_fc653e4e64ebdd60",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_829cb5b97c223611",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2d0822eeda762890",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b9f4e1eb6baa16a4",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b34e836601aa3560",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_35a7a1162a58c15a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_ec112d9c122e9167",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c8ce45391469c847",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a4cd4b910ab64015",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_32b7976a782b39bb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_fc11da4ebf53e843",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_bc696fe9a573811b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_fc24b15727bcc20d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_88eedbed2c4bcc45",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7ef84c4b4e3ff1f1",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_161ca207be42fa6f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1d6e6d0532a5e97d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_110745d8be9f923b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_052574382a7a1a34",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1f7e1fe71f4e3ec4",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_522a882ea2e84598",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5b48cb16f8b15012",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_12b02a4c0ca462fa",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8921790d552bbc1c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_90be697524116f7e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_9a2a4bfb334194d8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a964691ce8aa3525",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b835b8f1165e8780",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_cb0015702420a0f7",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_993085bb68952b3e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_32ccde6a916137ef",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e5c14981b65e0a09",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_84cb6edcffea920a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3ce13f9378c6cebd",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_f6c70f8b894d2c35",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d74270b465cbb68f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_66271cb5515c5c19",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6b8fdc43964ab180",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_249246753b17eb7e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_983c0f5e691f6520",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2d56349588e4d2ef",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_9f0c1a0711e3aa56",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2405ca1292342164",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_bd92fa5853ced824",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b7565355adb258f6",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5fe710a829d7deb1",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3ba5dd28c1f7cd1a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_921ebe3d702a6b69",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_89ed8276d4d84c16",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_308db62150803cd7",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7acf5ad2b89e2035",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_db9e96836b0e39c0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_280f4cb79c35d212",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4236532284dfd076",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5f60ad72df6d232a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_afae7991880ef2c4",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_9c8abb81b13e9f5d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8acd91dfbff12d17",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_44e877f4fac6ca97",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_779a779b19eb1fd4",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b22e777a954a821f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_39f7ac086271cd84",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a73f09b55640fb69",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_f2dd8d67abc35faa",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_58e8742ea44a029f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a71a463a6c784b48",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1c64d800d6ccc219",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_094e2db3b844dd54",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_246dc410711b751b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0a26dd326aae7735",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_73a5a7abc41380e4",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8fa4597999edd885",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0285ea1112b8e1df",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c8a4630c6ea5b3ee",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8fc3badd81f5caac",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8493c19bc4e69daf",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8a0df8979af50795",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_35b12c42aa8e21f9",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0fe18472db875653",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_578f99ea9916f3c3",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_97876e2263dcc917",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_94fe098f130b0f91",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a29630a0f4336117",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_843189ae86b1f761",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6381ca54c901d424",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7f8d7292d235cef8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_bbb8ac3022a4eb55",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a9e3db352e224625",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7c65a58c9e938296",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_15fd465a8cb389c3",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2e1ea2bddf2b365b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6b7930a4b017a35d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_04721e5387f497ad",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_54c5ba5893ea3a45",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_176d01b981da77b0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_670c7753a6c5c472",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_db0a62aab125d7e5",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_80dec9dfbecc2b91",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d3523f7e337bac8d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2502bd6ffd8c9fb3",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_49fb821a972a2ddb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2eca3e3eb7c86cad",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7278a3c580accdad",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e2f8c9cec2308be8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0b562b4408369cdf",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5fe4a422745ae1bb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_237b74cc7e49458d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_da846a59ffae1759",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5eb878adc6dc8367",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_685b3472f18bb9be",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b1e3e9f563e78861",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_462058cdf280fdbb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_acf2ec32a84a045c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7ed5dbdfd836e883",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_28e6347511475f39",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8510b3ad475d4f47",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8539c82d2c1ebec2",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_57b9a4ba362b23b2",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_87eca2ee5bcfa4fd",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2e62098fbcb85ab1",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_214e221258c0ee44",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c637fab4a192248c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c47874ae1f0b3513",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_da7e2485ae13e866",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5ee0eb3bd6d6bb76",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7c0feb916e367cf1",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a46e4e2f129b12ca",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4abf4d07f8b70a3a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7d57cbb044fa1ead",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_23559ce9b939c94e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_ced3561a35b02e59",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e1f2de3f9c027909",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e6dd1a7691e8907c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_cc4ed444122bf82b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_76917288effa283b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_08cc155ee7490141",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a7521653fea3900b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b22ab0bfc38d550e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5152461f099a60b8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2269507b114ae133",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4da2a381603d4438",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_81550bc3006bb193",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_eb661e62b0d97498",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b9fd777746cec59a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0eda886f5e4ab1f9",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_04abfe171638d67c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a59eddc11672f6e8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_ade022c5ef63e841",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3e6405020b5c21ab",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_723d2c8abc2aac2f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1ed15e0e02bbdbc5",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_14ea25e31e65cfb7",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_59c6e98f1db69cc6",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_22395f754107baf7",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_00a0d2aaf51bc27c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a1f026924a558a12",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c9e3b65d3cecbfad",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7a9d81d7241706bb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_471304f120b50758",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_30cb336496d92540",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_862a32226fca91a0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_a3c7ccb7b172570a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_486495afb55dfa83",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4ff877e1afe65f7c",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3fc4de6042a5c8e0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_21c603ca9630500a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_249c07b33e7c6893",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_076b54c9577bb239",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2d6d624898d6ef4f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_af8f4598619e3d6a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_f9da980ccfa795ea",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_85ae010eaf058d17",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1fb7634468be2da2",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4e6546fec0aab888",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_8c73b8999a03d3df",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_2e840f6510455265",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_dbdd71ff5da29d56",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5ed2e04c13615ec6",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6ccfb2a2ad793537",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0a9e7d41ee8de971",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0156ce0200e8c0dc",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d945b169fdff9eff",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3be31fb5b2874c9b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_df3677906c40968e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3bbe8c791aa537db",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b36546f235615d66",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c259390d639cd6c5",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0e86118c5da8bee5",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_9bd66e7c6f164142",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6a9ce94bbeedf468",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0e338744a882b40d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e7929065337e7e13",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_804e1a96a99b951d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_05f677a0b00a8233",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_92d5279bc716495e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_115e5d346fb06ea7",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c7b6c666b9cddfa8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d949a82eab9f0739",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d957249a249697f6",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_993349b7b04c8069",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5cf777454c16c39d",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_1b7295c79d5f2d83",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d8e0ed0209217a1e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_6a0a20c20ea49ad2",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_dce621002b1793a0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_e982f3910785a325",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_349ac0ac6ed2fef0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_47852696e68b2c37",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_4f723eed41ece2f9",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3f20ff4e449d1d04",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_aa9919a908fdf712",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_5cda1007a6df3aeb",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_f12f4a417b5f8195",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_b1c757505381372b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_56fb269042c5503a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_25d9cde0dee16d81",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_d01b876c61d4dd3a",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_bd57aeaaa888fd0f",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_04bb3b5f2fdd735b",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_3b5a703bcf12492e",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_be2c8e85eb9322ff",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_f9d215b096336aa0",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_0aa6587754bbebe8",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_7ff514522cb42034",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    },
+    {
+      "table": "archived_c066ec9baeb939a3",
+      "unique_months": 48,
+      "min": "2019-07-01",
+      "max": "2023-06-01"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "status": "source_and_hf_verified",
+  "source_commit": "774bb409cebec715b458fb49ecb38ee8b17512ff",
+  "changes": {
+    "build.py": {
+      "before_sha256": "b5ca9c5eab04530def9592b08c703e839a67db4264df804f14ee9ac8ccd22c12",
+      "after_sha256": "d6a92332cac9dda962acad4664ce7e21091c5e6e8d50960e35a7473dfe75df3c"
+    },
+    "build_jurisdiction.py": {
+      "before_sha256": "f1eeb04dbfdfe4d90bf564b3ff52567e88ac438d75986255980fdba293a8ad7e",
+      "after_sha256": "8cdf5ea3d969211b6d3b828da24a17f5c2ce6584d6db52e149c9582b1f0d21b7"
+    }
+  },
+  "validation": "All changed scripts compile; shared helper imports without unrelated utilization plan; database and sources unchanged",
+  "hf_parent": "08614eda0cf9b4a3393bd14162fe343973f7c3bf",
+  "hf_commit": "6c73253f5a8a7207ce81b063e9c0a5f7efaa8d31",
+  "files": {
+    "build.py": "d6a92332cac9dda962acad4664ce7e21091c5e6e8d50960e35a7473dfe75df3c",
+    "build_jurisdiction.py": "8cdf5ea3d969211b6d3b828da24a17f5c2ce6584d6db52e149c9582b1f0d21b7",
+    "requirements.txt": "8ebd1cb9e93229545d1e9513b9ae2466a085aee58cdde53bf0b21c1a8f0ddc31",
+    "README.md": "272306d9b51107266cb693b1eb440a4566020891949836dda502bc210d565603"
+  },
+  "repaired_revision_python_r": "passed"
+}

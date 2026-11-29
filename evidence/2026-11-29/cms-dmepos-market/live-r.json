@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "version": "0.1.1",
+  "counts": [
+    {
+      "table_name": "market_cbsa",
+      "row_count": 10339
+    },
+    {
+      "table_name": "market_state_county",
+      "row_count": 47863
+    }
+  ],
+  "sample": [
+    {
+      "reference_period": "2020-01-01 to 2020-12-31",
+      "aggregation_level": "NATION + TERRITORIES",
+      "number_of_providers": "59,037"
+    },
+    {
+      "reference_period": "2020-01-01 to 2020-12-31",
+      "aggregation_level": "STATE",
+      "number_of_providers": "1,166"
+    },
+    {
+      "reference_period": "2020-01-01 to 2020-12-31",
+      "aggregation_level": "STATE",
+      "number_of_providers": "128"
+    },
+    {
+      "reference_period": "2020-01-01 to 2020-12-31",
+      "aggregation_level": "STATE",
+      "number_of_providers": "1,371"
+    },
+    {
+      "reference_period": "2020-01-01 to 2020-12-31",
+      "aggregation_level": "STATE",
+      "number_of_providers": "742"
+    }
+  ]
+}

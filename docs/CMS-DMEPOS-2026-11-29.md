@@ -1,95 +1,55 @@
-# CMS DMEPOS inventory and staged ingestion — November 29, 2026
+# CMS DMEPOS coverage and resumable backlog — November 29, 2026
 
-Scope: public CMS data directly about durable medical equipment, prosthetics, orthotics and supplies, including usable older vintages. Existing `cms-medicare` is the physician/practitioner family; it does not supply the five DMEPOS-specific series below. The complete Geography and Service CY2014–2024 installment is now released as `cms-dmepos-geography`; the other families remain staged.
+These are public CMS datasets directly about DMEPOS. Nine scoped artifacts are live. The complete referring-provider/service history is validated and staged separately. This is not a claim that every public CMS DMEPOS family or historical vintage is now published.
 
-## Completed scoped CMS installment — November 29 continuation
+## Live coverage
 
-Published `cms-dmepos-geography`: complete official Geography and Service CSV editions **CY2014–2024**, 453,689 stored rows in 11 annual tables plus one union view. CY2024 contains all 40,440 public source rows. This is not the full DMEPOS collection: supplier/referrer families, market data, fees and program/directory files remain in the backlog.
+| Artifact | Coverage | Stored rows | Source tables |
+|---|---|---:|---:|
+| [`cms-dmepos-geography`](https://huggingface.co/datasets/Nason/cms-dmepos-geography-database) | CY2014–CY2024 only; frozen 2026-11-29 | 453,689 | 11 |
+| [`cms-dmepos-suppliers`](https://huggingface.co/datasets/Nason/cms-dmepos-suppliers-database) | 2014–2024 | 784,738 | 11 |
+| [`cms-dmepos-referrers`](https://huggingface.co/datasets/Nason/cms-dmepos-referrers-database) | 2014–2024 | 4,192,271 | 11 |
+| [`cms-dmepos-supplier-services`](https://huggingface.co/datasets/Nason/cms-dmepos-supplier-services-database) | 2014–2024 | 5,982,724 | 11 |
+| [`cms-dmepos-directory`](https://huggingface.co/datasets/Nason/cms-dmepos-directory-database) | Snapshot 2026-11-29 | 56,755 | 1 |
+| [`cms-dmepos-market`](https://huggingface.co/datasets/Nason/cms-dmepos-market-database) | CBSA 2015–2025; State/County 2020–2025 | 58,202 | 2 |
+| [`cms-dmepos-fees-2026`](https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database) | January, April, July and October 2026 | 144,797 | 21 |
+| [`cms-dmepos-jurisdiction`](https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database) | Listed editions 2022–July 2026 | 5,732 | 16 |
+| [`cms-dmepos-program`](https://huggingface.co/datasets/Nason/cms-dmepos-program-database) | Source editions through June 2023 and June 2024; ICD9/10 codebooks | 28,798 | 493 |
 
-Every row and source cell was compared against independently parsed CSVs; all 11 source hashes, fresh CMS API counts and middle-file API samples passed. Unique geography/HCPCS/rental grain and blank preservation were verified. Released Python 0.1.7 and R 0.1.1 passed remote per-year counts, the union view and README queries against the immutable artifact before catalog publication. The 2024 source contains 4,996 suppressed/blank beneficiary cells; no blanks were changed to zero. Geography is the referring provider's state; National and State records overlap, and Original Medicare FFS does not cover Medicare Advantage.
+The existing Geography & Service release was preserved. Three additional complete utilization families are live for all CY2014–2024 editions: supplier summary, referring-provider summary, and supplier/service detail. The independent full catalog audit of the original 25 databases was completed earlier; this continuation tested the added artifacts without repeating that audit.
 
-The independent build ran on the existing cloud workspace with about 17 GiB initially available, preserving the 5 GiB reserve. Sources total 109,716,187 bytes, the database 27,799,552 bytes; the measured retained working set at completion was 137,519,231 bytes. Sources are also retained in an 18,506,752-byte immutable ZIP. These measurements are for Geography and Service, not a forecast of other families' compression or exact transient peak. The earlier 31.62 GB figure was a conservative all-five-family staging estimate, not an intrinsic per-edition requirement. Sequential complete-file/family releases can proceed subject to each measured budget and validation. The 44 other known utilization files and additional CMS families remain documented in [BACKLOG.json](../evidence/2026-11-29/cms-geography/BACKLOG.json).
+Utilization and market data describe Original Medicare fee-for-service aggregates, not Medicare Advantage. Summaries precede detail suppression and need not reconcile with detail. Supplier/referrer roles, HCPCS codes, years and geography levels overlap; do not add them as unique beneficiary populations. All source precision, identifiers, blanks and suppression are preserved.
 
-No source refresh hold was changed, no FJC release duplicated, no files deleted, no credentials extracted, and no capacity purchased. Publication used the established authorized HojosDojo sessions after the cloud build and a hash-verified Library transfer.
+The market artifact contains only the exact Durable Medical Equipment category: 10,339 CBSA records across annual 2015–2025 periods and 47,863 State/County records across source-specific annual and overlapping rolling periods 2020–2025. CY2025 market aggregates do not establish CY2025 supplier/referrer/HCPCS detail. The geography universes and national totals differ. Suppression colors/descriptions remain in the tables.
 
-## Verified utilization inventory
+The supplier directory is the complete November 29 snapshot, 56,755 public business records. provider_id is not assumed to be NPI. No historical directory completeness is claimed.
 
-The [official CMS data catalog](https://data.cms.gov/data.json) supplied 55 CSVs: 2014–2024 inclusive for each of five series, 29,028,623 source rows and 12,123,981,645 source bytes. API counts were independently queried for each vintage. CMS resource metadata supplies file sizes where HTTP range or Content-Length is unreliable. The immutable captured plan records URL, API ID, year, exact expected bytes/count, samples and distribution terms; download-time hashes are required before ingestion.
+The 2026 fee artifact includes all 21 recognized CSV products in all four quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIPs, rural ZIPs, and January PEN rates. Alternative workbook/TXT formats are retained in the original ZIPs without double-counting them. Rates, modifiers, quarters and geographic variants are not additive and do not establish individual coverage.
 
-| Series | Grain | CY2024 rows | Latest detailed API ID |
-|---|---|---:|---|
-| By Supplier summary | Supplier/year | 60,060 | See source lock |
-| By Supplier and Service | Supplier/HCPCS/service attributes/year | 440,670 | 1dc6718a-e44b-403a-a735-ce01a6233822 |
-| By Referring Provider summary | Referrer/year | 381,228 | See source lock |
-| By Referring Provider and Service | Referrer/HCPCS/service attributes/year | 1,347,255 | dac96878-a0ee-4cca-8082-a8e11f6ac7ed |
-| By Geography and Service | Published geography/HCPCS/service attributes/year | 40,440 | eb336619-c076-4d78-8aee-1a752e206bfa |
+The monitoring/codebook artifact has 493 tables and 28,798 rows from all 36 inventoried downloads, including nested archived products. The 462 monthly tables each have 48 unique source months: July 2019–June 2023 or July 2020–June 2024. Twenty-nine byte-identical archived CSVs are aliases, not duplicate tables. ICD9/ICD10 codebook repetitions within a source remain intact. Rates keep their original values and source units; no rescaling or causal interpretation is imposed. This is not a complete competitive-bidding award/payment history.
 
-These are Original Medicare fee-for-service public aggregates, not Medicare Advantage or patient-level claims. Summary and detail are distinct products, not additive tables. Suppression and repeated beneficiaries/providers prevent treating summed rows or counts as unique people. Supplier/referrer NPIs identify different roles. Geography and source service attributes are part of the grain; preserve them. Supplemental HCC distribution workbook and methodology/data dictionaries are linked in CMS resource metadata. The 2014–2016 supplier/referrer summary dictionary endpoint returned 404, but the resource API exposes dictionary PDFs; that does not mean the data vintages are absent.
+Jurisdiction lists cover all 16 ZIP editions currently linked by the CMS Information Center, 2022 through July 2026. CSV and legacy tab-delimited records retain code ranges and continuation rows. A blank HCPCS on a continuation row must be read with its predecessor. No range expansion or implicit coverage/payment conclusion is made. Companion workbook styling remains available in source ZIPs.
 
-CMS previously released 2013 DME data, corroborated by its 2015 announcement and historical methodology. A currently usable 2013 download was not resolved here. Do not label 2013 nonexistent or pretend it has been ingested. No CY2025 supplier/referrer detailed release was found in the current official catalog.
+## Validation and publishing
 
-## Other distinct direct datasets
+Every ingested source cell was compared against independently parsed official CSV/tab-delimited records. Product archives pass ZIP CRC and SHA256 checks; source records including preambles/notes are reconstructible from technical audit tables. Utilization, market and directory counts and middle-file samples were independently checked against current CMS APIs. Only explicitly recorded API-format comparisons normalize fixed-width identifiers or trailing decimal zeros; original database values remain unchanged. The CBSA source uses CP1252 and State/County uses UTF-8, checked separately.
 
-| Source | Verified coverage / grain | Size and ingestion disposition |
-|---|---|---|
-| [Market Saturation & Utilization](https://data.cms.gov/summary-statistics-on-use-and-payments/program-integrity-market-saturation-by-type-of-service/market-saturation-utilization-state-county) | Exact category `Durable Medical Equipment`; separate state/county and CBSA products. Current release contains historical 2015–2025 periods. CY2025 filter returns 3,192 state/county records and 933 CBSA records. | Broad files have 1,030,290 and 228,484 rows respectively; bounded category/period API probes verified actual DME records. Preserve period, aggregation level, suppression descriptions and flags. Not ingested. |
-| [DMEPOS fee schedules](https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule) | Official index covers 1998–2026; 91 linked edition pages and 109 download links enumerated. Quarterly revisions and retroactive corrections must retain publication/effective dates. | January 2026 ZIP 5,136,538 bytes; October ZIP 4,586,361 bytes, fully downloaded and hashed. Historical archive contents not all downloaded/validated. |
-| Fee schedule variants | DMEPOS code/modifier/geographic rates; rural/nonrural and noncontinental variants; Former CBA rates, national mail-order diabetic testing supplies, CBA ZIP crosswalk and rural ZIP list. January also includes separate parenteral/enteral nutrition (PEN) rates. | CSV/TXT/XLSX are overlapping representations, not three additive datasets. TXT long state-rate layout and CSV wide layout require explicit equivalence validation. Current archive member inventories preserved. |
-| [Competitive-bidding monitoring](https://www.cms.gov/medicare/payment/fee-schedules/dmepos-competitive-bidding/health-status-monitoring) | 36 public ZIP links checked. Product-specific access-group and utilizer utilization/health outcome tables, with archived series and diagnosis crosswalks. Latest brace supporting-data links run through June 2024. | Access-group back-brace ZIP and ICD10 codebook ZIP downloaded/inspected. Codebook has 16 CSV mappings plus duplicate workbook. Product/period/denominator must remain explicit. Historical rates are not current awards; the program has a temporary gap from January 2024. |
-| [Medical Equipment Suppliers directory](https://data.cms.gov/provider-data/topics/supplier-directory) | Current CMS metadata modified/released November 29, 2026. Provider-location/contact, assignment, specialty/supplies, coordinates and contract flags; 17 source columns seen in CSV prefix. | URL and prefix verified; full size/count not independently established. `provider_id` is not assumed to be NPI. Historical directory archives not yet enumerated. |
+All newly live database/source assets were streamed back from immutable Hugging Face revisions and hashed before catalog publication. Released Python 0.1.7 and R 0.1.1 passed bounded pinned and fresh default-catalog queries, source-table counts and documented examples. Queries use one thread, 128 MiB DuckDB buffers and no temporary spill; these settings do not bound all process memory. Standalone builder path/import repairs were separately compiled, helper-import checked, published and retested against corrected immutable revisions. Database bytes and prior good releases were retained.
 
-CBSA and state/county market national totals differ because their geographic universes differ. Do not add, interchange or infer one from the other. The release title `2025-12-01` does not establish 2025 detail for supplier/referrer datasets. CMS market methodology and suppression descriptions require preservation and review before presenting totals.
+The four new utilization builds retain 1,976,644,215 compressed source bytes and 2,196,815,872 database bytes combined. Per-edition sampled disk observations are preserved in [sequential-build-evidence.json](../evidence/2026-11-29/cms-continuation/sequential-build-evidence.json). These are sampled filesystem observations, not exact attributable high-water marks, especially while other independent builds run. All cloud builds enforce a 5 GiB reserve. The earlier 31.62 GB all-at-once preflight estimate is historical, not an intrinsic requirement for sequential history.
 
-## Terms, overlaps and exclusions
+## Staged, pending and excluded
 
-CMS catalog distribution metadata links to [U.S. government works](https://www.usa.gov/government-works). Preserve that source attribution; null dataset-level license fields do not imply that the distribution has no terms. Fee code descriptions and third-party code sets can carry separate notices; retain source readmes/codebook notices rather than relabeling all files CC0. No redistribution terms beyond source evidence are asserted.
+| Family or vintage | Current disposition / next step |
+|---|---|
+| Referring provider/service CY2014–2024 | All 11 complete editions validated: 17,615,201 rows; 1,074,278,400-byte database. Portable 1,563,828,487-byte bundle and source manifests saved. Not in the live catalog. Publishing and public R/Python checks wait for a volume able to retain bundle plus 5 GiB reserve, or an authorized publishing session in the cloud. Reuse the validated bundle. |
+| Historical fee schedules before 2026 | Sequential archive import is resumable and may still be active. The attached checkpoint records 28 processed archives; this is not a complete or published history. Continue unprocessed URLs, review legacy formats and distinct variants, then release coherent complete editions. |
+| Utilization CY2013 | Historical CMS publication is documented, but a currently usable download was not resolved. Do not label it nonexistent. |
+| Utilization CY2025 detail | No supplier/referrer detailed edition established in the official catalog. Do not infer it from broad market aggregates. |
+| Historical directories | Not yet established as a complete usable public archive. Current snapshot only is live. |
+| Competitive-bidding awards/payment history | Monitoring, codebooks, former CBA schedules and ZIP crosswalks are covered as above. A complete distinct historical award/payment download has not been established. |
+| Coverage/payment-condition documents | [CMS master and required lists](https://www.cms.gov/data-research/monitoring-programs/medicare-fee-service-compliance-programs/medical-review-and-education/master-list-dmepos-items-potentially-subject-conditions-payment), manuals and program PDFs are relevant linked documents, not invented data tables. General HCPCS, broad spending/program summaries and general Coverage Database content are context unless a distinct DME-only extract is established. |
 
-Public methodology, payment-condition master lists, prior-authorization/face-to-face requirement PDFs and program instructions are useful linked documents; they are not automatically converted into invented structured tables. General HCPCS/Stark code lists, broad CMS Program Statistics physician/nonphysician/supplier tables, national spending summaries and the general Medicare Coverage Database are context or potential scoped extracts, not blanket additions to a DME catalog. A complete machine-readable competitive-bidding award/payment history and DME-only coverage extract have not been established; those remain inventory gaps. Supplier directory archives and 2013 utilization are unresolved historical gaps. Restricted RIF/LDS/patient-level claims, employer/internal data and unrelated CMS datasets are excluded.
+Official source inventories: [utilization catalog](https://data.cms.gov/data.json), [fee schedules](https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule), [monitoring](https://www.cms.gov/medicare/payment/fee-schedules/dmepos-competitive-bidding/health-status-monitoring), [jurisdiction lists](https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos), and [directory](https://data.cms.gov/provider-data/dataset/ct36-nrcq). CMS government-work attribution and third-party code-description notices are retained; no blanket CC0 claim is made. Restricted/patient-level claims, employer/internal data and unrelated general CMS datasets are excluded.
 
-## Build and release status
-
-The staged importer covers only the five utilization families. It retains 55 physical vintage tables and five union views, strict source columns as text (IDs, zeroes, suppression, precision, empty strings), source year/API identity, download SHA256 receipts, metadata and column records. Each source loads transactionally and can resume from verified receipts. It checks fresh API counts and exact API sample rows, keeps raw sources, refuses insufficient disk, and never publishes automatically. Eight focused tests pass, including real CMS sample ingestion, count mismatch rejection and value preservation.
-
-Full build preflight was actually invoked and refused: 3,904,737,280 bytes free; 31,619,783,570 required (~29.45 GiB), including a 5 GiB untouched reserve. That initial all-family attempt ingested no source; it was followed by the completed scoped cloud build described above. Use a staging volume with at least that free capacity, rerun preflight, then independently validate all counts, grains, duplicate/suppression handling and source receipts. Fee/market/directory/competitive-bidding adapters and their full historical validation remain to be implemented. Add their disk budgets separately. Publish coherent completed families only after immutable artifact verification and fresh default-entry Python/R tests; retain prior good releases. No destructive cleanup or new spend is authorized by this report.
-
-The [source evidence folder](../evidence/2026-11-29/) and frozen utilization plan preserve this work for resumption. The existing Monday job must inspect this status before starting another run.
-
-
-## Additional complete utilization family: cms-dmepos-suppliers
-
-Published CMS DMEPOS Supplier Summary: all CY2014–2024 official files, 784,738 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.
-
-
-## Additional complete utilization family: cms-dmepos-referrers
-
-Published CMS DMEPOS Referring Provider Summary: all CY2014–2024 official files, 4,192,271 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.
-
-
-## Additional complete utilization family: cms-dmepos-supplier-services
-
-Published CMS DMEPOS Supplier and Service Detail: all CY2014–2024 official files, 5,982,724 rows in 11 annual tables. Full source-cell equality, fresh CMS API counts/samples, source grain and lossless gzip receipts passed. Released Python 0.1.7 and R 0.1.1 passed bounded pinned remote queries. Original Medicare FFS only. Other families remain separately scoped; consult the live catalog and each artifact backlog. Sequential compressed-source builds retain a 5 GiB reserve; per-edition measured disk observations are in the validation evidence. Geography & Service and the weekly schedule are unchanged.
-
-
-## CMS DMEPOS Supplier Directory
-
-Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
-
-
-## CMS DMEPOS Market Saturation and Utilization
-
-Complete exact Durable Medical Equipment category from the current official State/County and CBSA distributions, released 2025-12-01 and revised 2026-06. 58,202 DME records in two tables. CBSA has annual periods 2015–2025; State/County has source-specific annual and overlapping rolling periods 2020–2025. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
-
-
-## CMS DMEPOS Fee Schedules 2026
-
-Complete recognized CSV products in all four official 2026 quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP lists, and January PEN rates. 2026 only; no earlier-year completeness claim. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
-
-
-## CMS DMEPOS Jurisdiction Lists
-
-Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
-
-
-## CMS DMEPOS Competitive-Bidding Monitoring and Codebooks
-
-Complete recognized CSV monitoring products and ICD9/ICD10 access-group codebooks from all 36 inventoried official CMS downloads, including distinct nested archived editions. Byte-identical archived CSVs are recorded as aliases, not duplicate tables. This is monitoring data, not a complete competitive-bidding award/payment history. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
+The local publishing checkout has 1,832,464,384 bytes free; the large staged bundle needs 6,966,092,039 bytes including reserve and a small metadata allowance. WSL's virtual-disk logical capacity is not physical backing-drive capacity; the existing tmpfs is also smaller than the reserve. No deletion, new spend, credential extraction or permission bypass was used. The BLS/QCEW source-refresh hold remains. FJC was not rebuilt or republished in this continuation. The Monday schedule is unchanged; check active runs and these checkpoints before starting overlapping maintenance.

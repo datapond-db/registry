@@ -1,0 +1,29 @@
+{
+  "status": "validated; publication and public R/Python gates pending",
+  "family": "referring_provider_and_service",
+  "years": [
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016,
+    2015,
+    2014
+  ],
+  "rows": 17615201,
+  "database_sha256": "3c6f23ea1450448776e6b71cd153a539777e2162c58b9dd8450756205cbc77df",
+  "database_bytes": 1074278400,
+  "plan_sha256": "36c329f6b9726151c597234c317007e4b42171ce7d0e6067a60b21242c8d7731",
+  "artifact": "cms-dmepos-referrer-services",
+  "publication": "not published; public R/Python checks pending",
+  "portable_bundle_bytes": 1563828487,
+  "portable_bundle_sha256": "4b99f289cc492fe5cfea670a05131a03706f1cc66bd1462afc22c7dc446c6681",
+  "local_free_bytes": 1832464384,
+  "publication_reserve_bytes": 5368709120,
+  "required_transfer_free_bytes": 6966092039,
+  "blocker": "Publishing checkout lacks space for the complete transport bundle plus reserve; cloud build has no authenticated publishing session. No credentials transferred or files deleted."
+}
