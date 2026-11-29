@@ -1,0 +1,10 @@
+{
+  "this_artifact": "Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.",
+  "remaining": [
+    "Fee schedule vintages before 2026 are separately checkpointed and not included here.",
+    "Utilization 2013 usable URLs and 2025 detailed releases remain unresolved.",
+    "Historical supplier directories and complete competitive-bidding award/payment history remain inventory gaps.",
+    "General coverage/HCPCS and broad CMS summaries are context unless a distinct DME-only extract is established."
+  ],
+  "exclusions": "Restricted claims, patient-level and employer/internal data excluded; documents linked/retained as documents; duplicate format representations not double-counted."
+}

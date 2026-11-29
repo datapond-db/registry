@@ -1,0 +1,833 @@
+{
+  "schema_version": 2,
+  "dataset": "cms-dmepos-jurisdiction",
+  "scope": "Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.",
+  "database": {
+    "database_sha256": "b04eb3b7cedbef79226de6457db0ebc931ed8d47fb469bf3adf46d4b72cf7cf5",
+    "bytes": 7614464,
+    "rows": 5732,
+    "tables": [
+      {
+        "table": "jurisdiction_17155694971d_1",
+        "rows": 372,
+        "member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv"
+      },
+      {
+        "table": "jurisdiction_afda4c3c41b3_1",
+        "rows": 352,
+        "member": "508_Version_April_2026_DMEPOS_Jurisdiction_031826.csv"
+      },
+      {
+        "table": "jurisdiction_7f24b42e5e78_1",
+        "rows": 435,
+        "member": "508 Version January 2026 DMEPOS Jurisdiction 121925.csv"
+      },
+      {
+        "table": "jurisdiction_2656ccf0ed82_1",
+        "rows": 364,
+        "member": "Section 508 version of January 2025 DMEPOS Jurisdiction List Revised.csv"
+      },
+      {
+        "table": "jurisdiction_cf79e6565e1a_2",
+        "rows": 388,
+        "member": "508-compliant-version-of-Updated_October_2025_DMEPOS_Jurisdiction_10_21_25_.csv"
+      },
+      {
+        "table": "jurisdiction_12fd64c84f21_1",
+        "rows": 382,
+        "member": "508_Version_July_2025_DMEPOS_Jurisdiction_List_Rev_062425__1.csv"
+      },
+      {
+        "table": "jurisdiction_75c825c2a5c3_1",
+        "rows": 376,
+        "member": "508_Version_April_2025_DMEPOS_Jurisdiction_List_1_.csv"
+      },
+      {
+        "table": "jurisdiction_9bc40a7cb04e_1",
+        "rows": 334,
+        "member": "January_2024_DMEPOS_Jurisdiction_List_010924.txt"
+      },
+      {
+        "table": "jurisdiction_888a5c47f1d0_1",
+        "rows": 348,
+        "member": "Section 508 version of October 2024 DMEPOS Jurisdiction List 093024.csv"
+      },
+      {
+        "table": "jurisdiction_0ff1de8457c3_2",
+        "rows": 345,
+        "member": "July 2024-DMEPOS-Jurisdiction-List/508_Version_July_2024_DMEPOS_Jurisdiction_List_061124.csv"
+      },
+      {
+        "table": "jurisdiction_f1a8dd0065fe_1",
+        "rows": 339,
+        "member": "508_Compliant_Version_of_JURIS94B.csv"
+      },
+      {
+        "table": "jurisdiction_0cb424af7323_1",
+        "rows": 338,
+        "member": "508-compliant-version-of-DMEPOS_Jurisdiction_List_for_January_2023_Revised.txt"
+      },
+      {
+        "table": "jurisdiction_cb4c2c29cd90_1",
+        "rows": 351,
+        "member": "508-compliant-version-April_2023_DMEPOS_Jurisdiction_List_revisions_032123.csv"
+      },
+      {
+        "table": "jurisdiction_d13693a7d256_2",
+        "rows": 334,
+        "member": "Section-508-Version-DMEPOS_Jurisdiction_List_Revised_Jan_2022__4___1_.csv"
+      },
+      {
+        "table": "jurisdiction_9fb8a0f756ce_1",
+        "rows": 339,
+        "member": "508-Version-JURIS94B.csv"
+      },
+      {
+        "table": "jurisdiction_5195119631ac_1",
+        "rows": 335,
+        "member": "508_Compliant_Version_of_JURIS94B.csv"
+      }
+    ],
+    "smoke_query": "SELECT * FROM \"jurisdiction_17155694971d_1\" LIMIT 5"
+  },
+  "files": [
+    {
+      "path": "sources/17155694971d.zip",
+      "sha256": "f5fe3dfae651882d7a724b2de025b8b29e3967049939d9c099dd50d468bb5a89",
+      "bytes": 49699
+    },
+    {
+      "path": "sources/afda4c3c41b3.zip",
+      "sha256": "3cecba14377d4f7b7abe83ff3ee6930735d63006ce2b09f3fd79129d2adad019",
+      "bytes": 45427
+    },
+    {
+      "path": "sources/7f24b42e5e78.zip",
+      "sha256": "44d6a1409f4239e96e446552e8741843f7da6a2b35541149fa4c00256cb82190",
+      "bytes": 48735
+    },
+    {
+      "path": "sources/2656ccf0ed82.zip",
+      "sha256": "4d3fb55fc4ab99026a74bc1a9396e4ed7993b4f0e35b93b80072edf1b1d2d493",
+      "bytes": 43755
+    },
+    {
+      "path": "sources/cf79e6565e1a.zip",
+      "sha256": "e1a5bd246a4c9d6cdf61b089f3d991f4502fb9438c96bc0bd1e73ca564702812",
+      "bytes": 45096
+    },
+    {
+      "path": "sources/12fd64c84f21.zip",
+      "sha256": "c8b8e5c5a1b4ac007fc496908c8943e7169281bad54fbf4ffe1100c59357aaee",
+      "bytes": 43518
+    },
+    {
+      "path": "sources/75c825c2a5c3.zip",
+      "sha256": "f2893b5164fb05f771f27105e26fa68b6dabf92d167665151fe071682dc2cc9a",
+      "bytes": 45121
+    },
+    {
+      "path": "sources/9bc40a7cb04e.zip",
+      "sha256": "b08610aadba197a1e121a90a768f7b85831d2d91976b5680b877b5e360319920",
+      "bytes": 48316
+    },
+    {
+      "path": "sources/888a5c47f1d0.zip",
+      "sha256": "1f2be8518ad3560da2d67901a30df6236d65ac895541acf8fb34e74b8d8e92f5",
+      "bytes": 42493
+    },
+    {
+      "path": "sources/0ff1de8457c3.zip",
+      "sha256": "9f964b5fec602f565dc501f59a2f9be1cedf8511093b1d52496569533c9b7515",
+      "bytes": 39305
+    },
+    {
+      "path": "sources/f1a8dd0065fe.zip",
+      "sha256": "b24a77761b88f508e386237d319d561e809377f28a982bb528d3f4bafda313f6",
+      "bytes": 35559
+    },
+    {
+      "path": "sources/0cb424af7323.zip",
+      "sha256": "160b44adcf3e2cfb36b063988a9acd2e41ff3bdb938bdc4b566cc9969f4fad52",
+      "bytes": 34301
+    },
+    {
+      "path": "sources/cb4c2c29cd90.zip",
+      "sha256": "ff0d1d7bd30de4c39ff0b8122531079c3c6ed4871194aec4dff72b7497a399a0",
+      "bytes": 35278
+    },
+    {
+      "path": "sources/d13693a7d256.zip",
+      "sha256": "47efe163a1f7b7839cb2e9e5e9841d3ac15d591cdd37b6ac0edecd551c5f2e95",
+      "bytes": 35192
+    },
+    {
+      "path": "sources/9fb8a0f756ce.zip",
+      "sha256": "d83d186c85395cd4b79c9cb4d3e79794464ee5f0c98721cd3b08c2095f91feb6",
+      "bytes": 34958
+    },
+    {
+      "path": "sources/5195119631ac.zip",
+      "sha256": "3dc606ec0bbd979778ed6a437ebf6378797277642523c74929fdb9b52c9bd043",
+      "bytes": 34013
+    }
+  ],
+  "source_validation": [
+    {
+      "title": "2026 July DMEPOS Jurisdiction List",
+      "url": "https://www.cms.gov/files/zip/2026-dmepos-jurisdiction-list-july.zip",
+      "sha256": "f5fe3dfae651882d7a724b2de025b8b29e3967049939d9c099dd50d468bb5a89",
+      "archive_bytes": 49699,
+      "tables": [
+        {
+          "table": "jurisdiction_17155694971d_1",
+          "member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+          "rows": 372,
+          "source_rows": 452,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "d81b3d628b5b1b15f9e1b14b7c68d52ce8b974b7115dcd7e96a75ec724e9c3ab",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "July_2026_DMEPOS_Jurisdiction 080526 (1).xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:29.025839+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2026 April DMEPOS Jurisdiction List",
+      "url": "https://www.cms.gov/files/zip/2026-april-dmepos-jurisdiction-list.zip",
+      "sha256": "3cecba14377d4f7b7abe83ff3ee6930735d63006ce2b09f3fd79129d2adad019",
+      "archive_bytes": 45427,
+      "tables": [
+        {
+          "table": "jurisdiction_afda4c3c41b3_1",
+          "member": "508_Version_April_2026_DMEPOS_Jurisdiction_031826.csv",
+          "rows": 352,
+          "source_rows": 432,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "7a5f9b162596f73236ce13616e683425872c08cf2ecde3877a65ebddc45624b0",
+          "encoding": "utf-8-sig",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "April_2026_DMEPOS_Jurisdiction_031826.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:29.485803+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2026 January DMEPOS Jurisdiction List",
+      "url": "https://www.cms.gov/files/zip/2026-dmepos-jurisdiction-list.zip",
+      "sha256": "44d6a1409f4239e96e446552e8741843f7da6a2b35541149fa4c00256cb82190",
+      "archive_bytes": 48735,
+      "tables": [
+        {
+          "table": "jurisdiction_7f24b42e5e78_1",
+          "member": "508 Version January 2026 DMEPOS Jurisdiction 121925.csv",
+          "rows": 435,
+          "source_rows": 527,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "5345f17483f4fa60bd964a2ce8e4a429b27924794a2d01c95eda96a70fdb17c7",
+          "encoding": "utf-8-sig",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "January 2026 DMEPOS Jurisdiction 121925.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:29.908993+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2025 DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2025-dmepos-jurisdiction-list.zip",
+      "sha256": "4d3fb55fc4ab99026a74bc1a9396e4ed7993b4f0e35b93b80072edf1b1d2d493",
+      "archive_bytes": 43755,
+      "tables": [
+        {
+          "table": "jurisdiction_2656ccf0ed82_1",
+          "member": "Section 508 version of January 2025 DMEPOS Jurisdiction List Revised.csv",
+          "rows": 364,
+          "source_rows": 423,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "42639069cc8266198516844c23a1abaa1a621b5e104fa867c7224532f41e57bf",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "January 2025 DMEPOS Jurisdiction List Revised.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:30.522943+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2025 October DMEPOS Jurisdiction List",
+      "url": "https://www.cms.gov/files/zip/2025-october-dmepos-jurisdiction-list.zip",
+      "sha256": "e1a5bd246a4c9d6cdf61b089f3d991f4502fb9438c96bc0bd1e73ca564702812",
+      "archive_bytes": 45096,
+      "tables": [
+        {
+          "table": "jurisdiction_cf79e6565e1a_2",
+          "member": "508-compliant-version-of-Updated_October_2025_DMEPOS_Jurisdiction_10_21_25_.csv",
+          "rows": 388,
+          "source_rows": 447,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "a3dca84d53154d7764db04d30105b24f5329595bd51258f179ab41b99e0c0485",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "Updated_October_2025_DMEPOS_Jurisdiction_10_21_25_.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:30.936677+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2025 July DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2025-july-dmepos-jurisdiction-list.zip",
+      "sha256": "c8b8e5c5a1b4ac007fc496908c8943e7169281bad54fbf4ffe1100c59357aaee",
+      "archive_bytes": 43518,
+      "tables": [
+        {
+          "table": "jurisdiction_12fd64c84f21_1",
+          "member": "508_Version_July_2025_DMEPOS_Jurisdiction_List_Rev_062425__1.csv",
+          "rows": 382,
+          "source_rows": 441,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "175507fc1dc69c50da91fad8588678ae4a697ff04873b96df0a1c65cf5cd19e5",
+          "encoding": "utf-8-sig",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "July_2025_DMEPOS_Jurisdiction_List_Rev_062425__1_.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:31.360998+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2025 April DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2025-april-dmepos-jurisdiction-list.zip",
+      "sha256": "f2893b5164fb05f771f27105e26fa68b6dabf92d167665151fe071682dc2cc9a",
+      "archive_bytes": 45121,
+      "tables": [
+        {
+          "table": "jurisdiction_75c825c2a5c3_1",
+          "member": "508_Version_April_2025_DMEPOS_Jurisdiction_List_1_.csv",
+          "rows": 376,
+          "source_rows": 435,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            "blank_column_5"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT",
+            ""
+          ],
+          "member_sha256": "4b104d420ba4f29d292812e6c25524692609c8bf2eb2830341b75007b45f2d22",
+          "encoding": "utf-8-sig",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "April_2025_DMEPOS_Jurisdiction_List_1_.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:31.768288+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2024 DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2024-dmepos-jurisdiction-list.zip",
+      "sha256": "b08610aadba197a1e121a90a768f7b85831d2d91976b5680b877b5e360319920",
+      "archive_bytes": 48316,
+      "tables": [
+        {
+          "table": "jurisdiction_9bc40a7cb04e_1",
+          "member": "January_2024_DMEPOS_Jurisdiction_List_010924.txt",
+          "rows": 334,
+          "source_rows": 394,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "2af9bb0dd6c0ed53a80dd17fb053763d54e58ae13aaeae1d223d403140619561",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "January_2024_DMEPOS_Jurisdiction_List_010924.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:32.182671+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2024 October DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2024-october-dmepos-jurisdiction-list.zip",
+      "sha256": "1f2be8518ad3560da2d67901a30df6236d65ac895541acf8fb34e74b8d8e92f5",
+      "archive_bytes": 42493,
+      "tables": [
+        {
+          "table": "jurisdiction_888a5c47f1d0_1",
+          "member": "Section 508 version of October 2024 DMEPOS Jurisdiction List 093024.csv",
+          "rows": 348,
+          "source_rows": 407,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "bb49b2e56ba48b6a2ae550fab2ceda94163f818a4b102829972f399e2e964d71",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "October 2024 DMEPOS Jurisdiction List 093024.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:32.533059+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2024 July DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2024-july-dmepos-jurisdiction-list.zip",
+      "sha256": "9f964b5fec602f565dc501f59a2f9be1cedf8511093b1d52496569533c9b7515",
+      "archive_bytes": 39305,
+      "tables": [
+        {
+          "table": "jurisdiction_0ff1de8457c3_2",
+          "member": "July 2024-DMEPOS-Jurisdiction-List/508_Version_July_2024_DMEPOS_Jurisdiction_List_061124.csv",
+          "rows": 345,
+          "source_rows": 404,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "bfbf6c3cbb64c7714c390ecb078b94d2fd0dedd27e4558ce7b95ca7a7802adcc",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "July 2024-DMEPOS-Jurisdiction-List/",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        },
+        {
+          "member": "July 2024-DMEPOS-Jurisdiction-List/July_2024_DMEPOS_Jurisdiction_List_061124.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:33.177658+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2024 April DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2024-april-dmepos-jurisdiction-list.zip",
+      "sha256": "b24a77761b88f508e386237d319d561e809377f28a982bb528d3f4bafda313f6",
+      "archive_bytes": 35559,
+      "tables": [
+        {
+          "table": "jurisdiction_f1a8dd0065fe_1",
+          "member": "508_Compliant_Version_of_JURIS94B.csv",
+          "rows": 339,
+          "source_rows": 398,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "c612d3d866e11810e0e3c8d3a15b67422c1eb5712cda4dee9fc948d92ee26c51",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "April_2024_DMEPOS_Jurisdiction_List_032824.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:33.898668+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2023 DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2023-dmepos-jurisdiction-list.zip",
+      "sha256": "160b44adcf3e2cfb36b063988a9acd2e41ff3bdb938bdc4b566cc9969f4fad52",
+      "archive_bytes": 34301,
+      "tables": [
+        {
+          "table": "jurisdiction_0cb424af7323_1",
+          "member": "508-compliant-version-of-DMEPOS_Jurisdiction_List_for_January_2023_Revised.txt",
+          "rows": 338,
+          "source_rows": 373,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "b4dd3aec612bb8a44f26aeb33eaa0604a26ff7ab6e8bf8a9b55dbd0cd09ba50f",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "DMEPOS_Jurisdiction_List_for_January_2023_Revised.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:34.333304+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2023 April DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2023-april-dmepos-jurisdiction-list.zip",
+      "sha256": "ff0d1d7bd30de4c39ff0b8122531079c3c6ed4871194aec4dff72b7497a399a0",
+      "archive_bytes": 35278,
+      "tables": [
+        {
+          "table": "jurisdiction_cb4c2c29cd90_1",
+          "member": "508-compliant-version-April_2023_DMEPOS_Jurisdiction_List_revisions_032123.csv",
+          "rows": 351,
+          "source_rows": 386,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "0d839c720d273363af96dd6e26651a3c7dd1be72a178e2db82ac573df7944044",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "April_2023_DMEPOS_Jurisdiction_List_revisions_032123.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:35.407446+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2022 DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2022-dmepos-jurisdiction-list.zip",
+      "sha256": "47efe163a1f7b7839cb2e9e5e9841d3ac15d591cdd37b6ac0edecd551c5f2e95",
+      "archive_bytes": 35192,
+      "tables": [
+        {
+          "table": "jurisdiction_d13693a7d256_2",
+          "member": "Section-508-Version-DMEPOS_Jurisdiction_List_Revised_Jan_2022__4___1_.csv",
+          "rows": 334,
+          "source_rows": 367,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "dc44e48ce9270afa6355351e271d38b0e1df4f1fa0f8c169a65e0670848b785b",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "DMEPOS_Jurisdiction_List_Revised_Jan_2022__4___1_.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:36.276806+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2022 October DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2022-october-dmepos-jurisdiction-list.zip",
+      "sha256": "d83d186c85395cd4b79c9cb4d3e79794464ee5f0c98721cd3b08c2095f91feb6",
+      "archive_bytes": 34958,
+      "tables": [
+        {
+          "table": "jurisdiction_9fb8a0f756ce_1",
+          "member": "508-Version-JURIS94B.csv",
+          "rows": 339,
+          "source_rows": 372,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "735b4df71d42e5a91bcf0f746e3ee8e823b082232dc0293f9167733399c7fa9c",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "DMEPOS_Jurisdiction_List_for_October_2022.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:36.665454+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    },
+    {
+      "title": "2022 April DMEPOS Jurisdiction List (ZIP)",
+      "url": "https://www.cms.gov/files/zip/2022-apr-dmepos-jurisdiction.zip",
+      "sha256": "3dc606ec0bbd979778ed6a437ebf6378797277642523c74929fdb9b52c9bd043",
+      "archive_bytes": 34013,
+      "tables": [
+        {
+          "table": "jurisdiction_5195119631ac_1",
+          "member": "508_Compliant_Version_of_JURIS94B.csv",
+          "rows": 335,
+          "source_rows": 368,
+          "header_row": 7,
+          "columns": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "original_header": [
+            "HCPCS",
+            "DESCRIPTION",
+            "JURISDICTION",
+            "COMMENT"
+          ],
+          "member_sha256": "56560a41d74492d261c61aae612203c84a78974e5e791402b7dbce6cd3dc9f78",
+          "encoding": "cp1252",
+          "all_cells_equal": true,
+          "all_source_rows_preserved": true
+        }
+      ],
+      "excluded_members": [
+        {
+          "member": "DMEPOS Jurisdiction List for April 2022 Rev.xlsx",
+          "reason": "Alternate workbook/document; retained, not counted as duplicate data"
+        }
+      ],
+      "retrieved_utc": "2026-11-29T21:40:37.044039+00:00",
+      "row_policy": "all_nonblank_records_after_header",
+      "status": "recognized_csv_products_validated"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "status": "passed",
+  "rows": 5732,
+  "tables": [
+    {
+      "table": "jurisdiction_17155694971d_1",
+      "member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "rows": 372,
+      "source_rows": 452,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "d81b3d628b5b1b15f9e1b14b7c68d52ce8b974b7115dcd7e96a75ec724e9c3ab",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_afda4c3c41b3_1",
+      "member": "508_Version_April_2026_DMEPOS_Jurisdiction_031826.csv",
+      "rows": 352,
+      "source_rows": 432,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "7a5f9b162596f73236ce13616e683425872c08cf2ecde3877a65ebddc45624b0",
+      "encoding": "utf-8-sig",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_7f24b42e5e78_1",
+      "member": "508 Version January 2026 DMEPOS Jurisdiction 121925.csv",
+      "rows": 435,
+      "source_rows": 527,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "5345f17483f4fa60bd964a2ce8e4a429b27924794a2d01c95eda96a70fdb17c7",
+      "encoding": "utf-8-sig",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_2656ccf0ed82_1",
+      "member": "Section 508 version of January 2025 DMEPOS Jurisdiction List Revised.csv",
+      "rows": 364,
+      "source_rows": 423,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "42639069cc8266198516844c23a1abaa1a621b5e104fa867c7224532f41e57bf",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_cf79e6565e1a_2",
+      "member": "508-compliant-version-of-Updated_October_2025_DMEPOS_Jurisdiction_10_21_25_.csv",
+      "rows": 388,
+      "source_rows": 447,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "a3dca84d53154d7764db04d30105b24f5329595bd51258f179ab41b99e0c0485",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_12fd64c84f21_1",
+      "member": "508_Version_July_2025_DMEPOS_Jurisdiction_List_Rev_062425__1.csv",
+      "rows": 382,
+      "source_rows": 441,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "175507fc1dc69c50da91fad8588678ae4a697ff04873b96df0a1c65cf5cd19e5",
+      "encoding": "utf-8-sig",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_75c825c2a5c3_1",
+      "member": "508_Version_April_2025_DMEPOS_Jurisdiction_List_1_.csv",
+      "rows": 376,
+      "source_rows": 435,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        "blank_column_5"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT",
+        ""
+      ],
+      "member_sha256": "4b104d420ba4f29d292812e6c25524692609c8bf2eb2830341b75007b45f2d22",
+      "encoding": "utf-8-sig",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_9bc40a7cb04e_1",
+      "member": "January_2024_DMEPOS_Jurisdiction_List_010924.txt",
+      "rows": 334,
+      "source_rows": 394,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "2af9bb0dd6c0ed53a80dd17fb053763d54e58ae13aaeae1d223d403140619561",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_888a5c47f1d0_1",
+      "member": "Section 508 version of October 2024 DMEPOS Jurisdiction List 093024.csv",
+      "rows": 348,
+      "source_rows": 407,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "bb49b2e56ba48b6a2ae550fab2ceda94163f818a4b102829972f399e2e964d71",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_0ff1de8457c3_2",
+      "member": "July 2024-DMEPOS-Jurisdiction-List/508_Version_July_2024_DMEPOS_Jurisdiction_List_061124.csv",
+      "rows": 345,
+      "source_rows": 404,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "bfbf6c3cbb64c7714c390ecb078b94d2fd0dedd27e4558ce7b95ca7a7802adcc",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_f1a8dd0065fe_1",
+      "member": "508_Compliant_Version_of_JURIS94B.csv",
+      "rows": 339,
+      "source_rows": 398,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "c612d3d866e11810e0e3c8d3a15b67422c1eb5712cda4dee9fc948d92ee26c51",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_0cb424af7323_1",
+      "member": "508-compliant-version-of-DMEPOS_Jurisdiction_List_for_January_2023_Revised.txt",
+      "rows": 338,
+      "source_rows": 373,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "b4dd3aec612bb8a44f26aeb33eaa0604a26ff7ab6e8bf8a9b55dbd0cd09ba50f",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_cb4c2c29cd90_1",
+      "member": "508-compliant-version-April_2023_DMEPOS_Jurisdiction_List_revisions_032123.csv",
+      "rows": 351,
+      "source_rows": 386,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "0d839c720d273363af96dd6e26651a3c7dd1be72a178e2db82ac573df7944044",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_d13693a7d256_2",
+      "member": "Section-508-Version-DMEPOS_Jurisdiction_List_Revised_Jan_2022__4___1_.csv",
+      "rows": 334,
+      "source_rows": 367,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "dc44e48ce9270afa6355351e271d38b0e1df4f1fa0f8c169a65e0670848b785b",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_9fb8a0f756ce_1",
+      "member": "508-Version-JURIS94B.csv",
+      "rows": 339,
+      "source_rows": 372,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "735b4df71d42e5a91bcf0f746e3ee8e823b082232dc0293f9167733399c7fa9c",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    },
+    {
+      "table": "jurisdiction_5195119631ac_1",
+      "member": "508_Compliant_Version_of_JURIS94B.csv",
+      "rows": 335,
+      "source_rows": 368,
+      "header_row": 7,
+      "columns": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "original_header": [
+        "HCPCS",
+        "DESCRIPTION",
+        "JURISDICTION",
+        "COMMENT"
+      ],
+      "member_sha256": "56560a41d74492d261c61aae612203c84a78974e5e791402b7dbce6cd3dc9f78",
+      "encoding": "cp1252",
+      "all_cells_equal": true,
+      "all_source_rows_preserved": true
+    }
+  ],
+  "full_source_record_reconstruction": true,
+  "local_bounded_smoke": "passed"
+}

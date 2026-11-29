@@ -81,3 +81,8 @@ Complete exact Durable Medical Equipment category from the current official Stat
 ## CMS DMEPOS Fee Schedules 2026
 
 Complete recognized CSV products in all four official 2026 quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP lists, and January PEN rates. 2026 only; no earlier-year completeness claim. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.
+
+
+## CMS DMEPOS Jurisdiction Lists
+
+Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available. Full source-cell validation and bounded released Python 0.1.7/R 0.1.1 remote tests passed. Scope and immutable source receipts are recorded per artifact; this does not imply other CMS families or vintages are complete.

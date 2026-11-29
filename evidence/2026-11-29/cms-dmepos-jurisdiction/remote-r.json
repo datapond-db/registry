@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "version": "0.1.1",
+  "counts": [
+    {
+      "table_name": "jurisdiction_0cb424af7323_1",
+      "row_count": 338
+    },
+    {
+      "table_name": "jurisdiction_0ff1de8457c3_2",
+      "row_count": 345
+    },
+    {
+      "table_name": "jurisdiction_12fd64c84f21_1",
+      "row_count": 382
+    },
+    {
+      "table_name": "jurisdiction_17155694971d_1",
+      "row_count": 372
+    },
+    {
+      "table_name": "jurisdiction_2656ccf0ed82_1",
+      "row_count": 364
+    },
+    {
+      "table_name": "jurisdiction_5195119631ac_1",
+      "row_count": 335
+    },
+    {
+      "table_name": "jurisdiction_75c825c2a5c3_1",
+      "row_count": 376
+    },
+    {
+      "table_name": "jurisdiction_7f24b42e5e78_1",
+      "row_count": 435
+    },
+    {
+      "table_name": "jurisdiction_888a5c47f1d0_1",
+      "row_count": 348
+    },
+    {
+      "table_name": "jurisdiction_9bc40a7cb04e_1",
+      "row_count": 334
+    },
+    {
+      "table_name": "jurisdiction_9fb8a0f756ce_1",
+      "row_count": 339
+    },
+    {
+      "table_name": "jurisdiction_afda4c3c41b3_1",
+      "row_count": 352
+    },
+    {
+      "table_name": "jurisdiction_cb4c2c29cd90_1",
+      "row_count": 351
+    },
+    {
+      "table_name": "jurisdiction_cf79e6565e1a_2",
+      "row_count": 388
+    },
+    {
+      "table_name": "jurisdiction_d13693a7d256_2",
+      "row_count": 334
+    },
+    {
+      "table_name": "jurisdiction_f1a8dd0065fe_1",
+      "row_count": 339
+    }
+  ],
+  "sample": [
+    {
+      "HCPCS": "A4206 - A4209",
+      "DESCRIPTION": "Medical, Surgical, and Self-Administered Injection Supplies",
+      "JURISDICTION": "Part B MAC if incident to a physician's service (not separately payable).  If other, DME MAC",
+      "COMMENT": "",
+      "source_edition": "2026 July DMEPOS Jurisdiction List",
+      "source_member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "source_row": "9"
+    },
+    {
+      "HCPCS": "A4210",
+      "DESCRIPTION": "Needle Free Injection Device",
+      "JURISDICTION": "DME MAC",
+      "COMMENT": "",
+      "source_edition": "2026 July DMEPOS Jurisdiction List",
+      "source_member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "source_row": "10"
+    },
+    {
+      "HCPCS": "A4211 ",
+      "DESCRIPTION": "Medical, Surgical, and Self-Administered Injection Supplies",
+      "JURISDICTION": "Part B MAC if incident to a physician's service (not separately payable. If other, DME MAC",
+      "COMMENT": "",
+      "source_edition": "2026 July DMEPOS Jurisdiction List",
+      "source_member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "source_row": "11"
+    },
+    {
+      "HCPCS": "A4213 , A4215",
+      "DESCRIPTION": "Medical , Surgical, and Self-Administered Injection Supplies",
+      "JURISDICTION": "Part B MAC if incident to a physician's service (not separately payable).  If  other, DME MAC",
+      "COMMENT": "",
+      "source_edition": "2026 July DMEPOS Jurisdiction List",
+      "source_member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "source_row": "12"
+    },
+    {
+      "HCPCS": "A4216 - A4218",
+      "DESCRIPTION": "Saline",
+      "JURISDICTION": "Part B MAC if incident to a physician's service (not separately payable).  If  other, DME MAC",
+      "COMMENT": "",
+      "source_edition": "2026 July DMEPOS Jurisdiction List",
+      "source_member": "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "source_row": "13"
+    }
+  ]
+}

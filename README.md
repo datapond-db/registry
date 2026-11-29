@@ -82,6 +82,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-dmepos-directory](https://github.com/ian-nason/cms-dmepos-directory-database) | 56,755 | 1 | 0.014 GiB | Snapshot 2026-11-29 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-market](https://github.com/ian-nason/cms-dmepos-market-database) | 58,202 | 2 | 0.009 GiB | CBSA 2015–2025; State/County 2020–2025 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-fees-2026](https://github.com/ian-nason/cms-dmepos-fees-2026-database) | 144,797 | 21 | 0.032 GiB | January, April, July and October 2026 | 2026-11-29 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-jurisdiction](https://github.com/ian-nason/cms-dmepos-jurisdiction-database) | 5,732 | 16 | 0.007 GiB | Listed editions 2022–July 2026 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 

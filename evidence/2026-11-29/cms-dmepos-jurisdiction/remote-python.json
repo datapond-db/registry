@@ -1,0 +1,69 @@
+{
+  "status": "passed",
+  "version": "0.1.7",
+  "counts": {
+    "jurisdiction_0cb424af7323_1": 338,
+    "jurisdiction_0ff1de8457c3_2": 345,
+    "jurisdiction_12fd64c84f21_1": 382,
+    "jurisdiction_17155694971d_1": 372,
+    "jurisdiction_2656ccf0ed82_1": 364,
+    "jurisdiction_5195119631ac_1": 335,
+    "jurisdiction_75c825c2a5c3_1": 376,
+    "jurisdiction_7f24b42e5e78_1": 435,
+    "jurisdiction_888a5c47f1d0_1": 348,
+    "jurisdiction_9bc40a7cb04e_1": 334,
+    "jurisdiction_9fb8a0f756ce_1": 339,
+    "jurisdiction_afda4c3c41b3_1": 352,
+    "jurisdiction_cb4c2c29cd90_1": 351,
+    "jurisdiction_cf79e6565e1a_2": 388,
+    "jurisdiction_d13693a7d256_2": 334,
+    "jurisdiction_f1a8dd0065fe_1": 339
+  },
+  "sample": [
+    [
+      "A4206 - A4209",
+      "Medical, Surgical, and Self-Administered Injection Supplies",
+      "Part B MAC if incident to a physician's service (not separately payable).  If other, DME MAC",
+      "",
+      "2026 July DMEPOS Jurisdiction List",
+      "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "9"
+    ],
+    [
+      "A4210",
+      "Needle Free Injection Device",
+      "DME MAC",
+      "",
+      "2026 July DMEPOS Jurisdiction List",
+      "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "10"
+    ],
+    [
+      "A4211 ",
+      "Medical, Surgical, and Self-Administered Injection Supplies",
+      "Part B MAC if incident to a physician's service (not separately payable. If other, DME MAC",
+      "",
+      "2026 July DMEPOS Jurisdiction List",
+      "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "11"
+    ],
+    [
+      "A4213 , A4215",
+      "Medical , Surgical, and Self-Administered Injection Supplies",
+      "Part B MAC if incident to a physician's service (not separately payable).  If  other, DME MAC",
+      "",
+      "2026 July DMEPOS Jurisdiction List",
+      "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "12"
+    ],
+    [
+      "A4216 - A4218",
+      "Saline",
+      "Part B MAC if incident to a physician's service (not separately payable).  If  other, DME MAC",
+      "",
+      "2026 July DMEPOS Jurisdiction List",
+      "508-compliant-version-July_2026_DMEPOS_Jurisdiction 080526.csv",
+      "13"
+    ]
+  ]
+}

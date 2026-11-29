@@ -657,6 +657,27 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/cms-dmepos-fees-2026.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-fees-2026-database/resolve/720da3609e28262d493933e81726fe63de058e81/DICTIONARY.md"
+    },
+    {
+      "id": "cms-dmepos-jurisdiction",
+      "name": "CMS DMEPOS Jurisdiction Lists",
+      "description": "Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.",
+      "rows": 5732,
+      "tables": 16,
+      "size_gb": 0.007091522216796875,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://www.cms.gov/medicare/enrollment-renewal/providers-suppliers/information-centers/dmepos",
+      "github": "https://github.com/ian-nason/cms-dmepos-jurisdiction-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database",
+      "data_date_range": "Listed editions 2022\u2013July 2026",
+      "last_rebuilt": "2026-11-29",
+      "update_frequency": "CMS source updates",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS and third-party code-description notices apply",
+      "updated": "2026-11-29",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/cms-dmepos-jurisdiction.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-jurisdiction-database/resolve/08614eda0cf9b4a3393bd14162fe343973f7c3bf/DICTIONARY.md"
     }
   ]
 }
