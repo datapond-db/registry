@@ -297,3 +297,77 @@ def test_scdb_http_source_url_allowlisted():
     admits exactly that one http source_url."""
     e = make_entry(id="scdb", source_url="http://scdb.wustl.edu/data.php")
     assert validate_entry(e) == []
+
+
+# ---------------------------------------------------------------------------
+# interop: the exact shape datapond-build >=0.1.5 writes (hf_repo, files list,
+# schema.total_rows, verified block) must drive an update unmodified.
+
+
+def make_build_manifest(verified=True):
+    m = {
+        "manifest_version": 1,
+        "dataset_id": "example",
+        "hf_repo": REPO,
+        "attach_file": "example.duckdb",
+        "dictionary_file": "DICTIONARY.md",
+        "files": [
+            {"name": "example.duckdb", "role": "database", "sha256": "c" * 64, "bytes": 2_000_000},
+            {"name": "DICTIONARY.md", "role": "dictionary", "sha256": "d" * 64, "bytes": 4_321},
+        ],
+        "sources": {"edition": "2026-12"},
+        "build": {"git_commit": "e" * 40, "command": "python build.py",
+                  "environment": "py3.12", "built_at": "2026-12-20T18:00:00Z"},
+        "schema": {"tables": 3, "total_rows": 250, "table_rows": {"a": 100, "b": 100, "c": 50}},
+        "coverage": {"data_date_range": "2001-2026"},
+        "rights": {"license": "other", "license_name": "public-domain", "license_link": None},
+    }
+    if verified:
+        m["verified"] = {
+            "revision": NEW_REV,
+            "data_revision": "f" * 40,
+            "verified_at": "2026-12-20T18:05:00Z",
+            "methods": {"example.duckdb": "lfs-sha256", "DICTIONARY.md": "git-blob-sha1"},
+            "urls": {
+                "example.duckdb": f"{HF}/resolve/{NEW_REV}/example.duckdb",
+                "DICTIONARY.md": f"{HF}/resolve/{NEW_REV}/DICTIONARY.md",
+            },
+        }
+    return m
+
+
+def test_datapond_build_verified_manifest_drives_update(tmp_path, fixture_registry):
+    mpath = write_manifest(tmp_path, make_build_manifest())
+    assert run(fixture_registry, mpath, "--date", "2026-12-20") == 0
+    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
+             if d["id"] == "example")
+    assert e["rows"] == 250 and e["tables"] == 3
+    assert e["attach_url"] == f"{HF}/resolve/{NEW_REV}/example.duckdb"
+    assert e["download_url"] == e["attach_url"]
+    assert e["dictionary_url"] == f"{HF}/resolve/{NEW_REV}/DICTIONARY.md"
+    assert e["data_date_range"] == "2001-2026"
+    assert e["last_rebuilt"] == "2026-12-20"  # from build.built_at
+    assert e["updated"] == "2026-12-20"
+    assert e["size_gb"] == round(2_000_000 / 1024**3, 3)  # from attach file bytes
+    errs = validate_registry(json.loads(fixture_registry.read_text()))
+    assert errs == []
+
+
+def test_unverified_build_manifest_is_refused(tmp_path, fixture_registry):
+    before = fixture_registry.read_bytes()
+    mpath = write_manifest(tmp_path, make_build_manifest(verified=False))
+    assert run(fixture_registry, mpath) != 0
+    assert fixture_registry.read_bytes() == before
+
+
+def test_null_dictionary_file_tolerated(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    m["dictionary_file"] = None
+    m["files"] = [m["files"][0]]
+    m["verified"]["urls"].pop("DICTIONARY.md")
+    mpath = write_manifest(tmp_path, m)
+    assert run(fixture_registry, mpath) == 0
+    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
+             if d["id"] == "example")
+    # dictionary_url untouched when the manifest carries no dictionary
+    assert e["dictionary_url"].endswith("/DICTIONARY.md")
