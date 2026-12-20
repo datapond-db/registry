@@ -50,11 +50,12 @@ Row totals sum stored data tables, which may have different units and overlappin
 
 | Database | Rows | Tables | Size | Coverage | Last rebuilt | Source |
 |----------|------|--------|------|----------|--------------|--------|
-| [eoir](https://github.com/ian-nason/eoir-database) | 174,560,256 | 98 | 4.401 GiB | 1990-2026 | 2026-11-16 | DOJ Executive Office for Immigration Review |
+| [eoir](https://github.com/ian-nason/eoir-database) | 175,777,707 | 97 | 4.700 GiB | 1990-2026 | 2026-12-20 | DOJ Executive Office for Immigration Review |
 | [ice](https://github.com/ian-nason/ice-database) | 23,568,538 | 6 | 1.800 GiB | 2003-2026 | 2026-09-14 | Deportation Data Project (FOIA litigation) |
 | [fec](https://github.com/ian-nason/fec-database) | 360,160,461 | 10 | 21.157 GiB | 2004-2026 | 2026-11-09 | Federal Election Commission |
 | [clinicaltrials](https://github.com/ian-nason/clinicaltrials-database) | 59,949,300 | 48 | 5.867 GiB | 1999-2026 | 2026-11-16 | AACT / Clinical Trials Transformation Initiative |
 | [cms-medicare](https://github.com/ian-nason/cms-medicare-database) | 132,947,347 | 3 | 13.000 GiB | 2013-2024 | 2026-07-06 | Centers for Medicare & Medicaid Services |
+| [cms-stars](https://github.com/ian-nason/cms-stars-database) | 67,665 | 5 | 0.006 GiB | 2027 Star Ratings (Oct 2026 release; 2028 QBP) | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [openpayments](https://github.com/ian-nason/openpayments-database) | 172,450,995 | 6 | 17.500 GiB | 2013-2025 | 2026-07-07 | CMS Open Payments (openpaymentsdata.cms.gov) |
 | [dol-visas](https://github.com/ian-nason/dol-visas-database) | 8,987,531 | 2 | 3.659 GiB | FY2015-FY2026 | 2026-11-16 | DOL Office of Foreign Labor Certification disclosure files |
 | [ipeds-db](https://github.com/ian-nason/ipeds-database) | 27,889,094 | 25 | 2.224 GiB | 1997-2025 | 2026-11-16 | National Center for Education Statistics (NCES) |
@@ -62,7 +63,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cbp](https://github.com/ian-nason/cbp-database) | 51,345,742 | 8 | 1.600 GiB | 2000-2026 | 2026-09-15 | Deportation Data Project (CBP FOIA releases) |
 | [ussc](https://github.com/ian-nason/ussc-database) | 13,962,089 | 9 | 0.700 GiB | FY2002-FY2025 | 2026-09-16 | U.S. Sentencing Commission |
 | [cook-sao](https://github.com/ian-nason/cook-sao-database) | 3,171,690 | 5 | 0.400 GiB | 2011-2024 | 2026-09-15 | Cook County State's Attorney's Office (county open-data portal) |
-| [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 37,832 | 6 | 0.003 GiB | 1789-2026 | 2026-11-26 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
+| [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 38,055 | 6 | 0.003 GiB | 1789-2026 | 2026-12-20 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
 | [scdb](https://github.com/ian-nason/scdb-database) | 677,452 | 9 | 0.100 GiB | 1791-2026 | 2026-09-15 | The Supreme Court Database (Washington University in St. Louis) |
 | [open-policing](https://github.com/ian-nason/open-policing-database) | 230,002,705 | 2 | 8.100 GiB | 2000-2020 | 2026-09-16 | Stanford Open Policing Project |
 | [courtlistener](https://github.com/ian-nason/courtlistener-database) | 2,277,934 | 20 | 3.028 GiB | 2026-09-30 snapshot; disclosure reports 1987-2022; other tables vary | 2026-10-18 | Free Law Project (CourtListener bulk data) |
@@ -71,7 +72,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [fars](https://github.com/ian-nason/fars-database) | 190,798 | 4 | 0.025 GiB | 2024 Annual Report File; first release 2026-04-01 | 2026-10-18 | NHTSA National Center for Statistics and Analysis, Fatality Analysis Reporting System |
 | [sahie](https://github.com/ian-nason/sahie-database) | 406,007 | 3 | 0.013 GiB | 2024 | 2026-11-02 | U.S. Census Bureau SAHIE |
 | [ice-287g](https://github.com/ian-nason/ice-287g-database) | 5,792 | 2 | 0.015 GiB | 2002-07-02 through listing 2026-11-10 | 2026-11-16 | Deportation Data Project (public records and FOIA) |
-| [ice-reference](https://github.com/ian-nason/ice-reference-database) | 4,410 | 4 | 0.024 GiB | Facility scope since Jan 2025; office lists Sep 2025; county boundaries 2024 | 2026-11-03 | Deportation Data Project (public records and FOIA) |
+| [ice-reference](https://github.com/ian-nason/ice-reference-database) | 4,413 | 4 | 0.024 GiB | Facility scope since Jan 2025 (ICE website listings through 2026-12-09); office lists Sep 2025; county boundaries 2024 | 2026-12-20 | Deportation Data Project (public records and FOIA) |
 | [ice-detention-management](https://github.com/ian-nason/ice-detention-management-database) | 58,810 | 22 | 0.010 GiB | Source file dates through 2026-07-20; pulls through July 2026 | 2026-11-03 | Deportation Data Project (public records and FOIA) |
 | [uscis](https://github.com/ian-nason/uscis-database) | 11,206,545 | 2 | 0.364 GiB | Receipt dates through 2026-02-11; earlier source date anomalies retained | 2026-11-03 | Deportation Data Project (public records and FOIA) |
 | [medicaid-enrollment](https://github.com/ian-nason/medicaid-enrollment-database) | 11,264 | 2 | 0.004 GiB | 2017-06 through 2026-07 monthly; Jul-Sep 2013 baseline average | 2026-11-03 | Centers for Medicare & Medicaid Services |

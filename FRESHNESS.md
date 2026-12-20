@@ -9,7 +9,7 @@ All 25 registered databases passed public HTTP range and dictionary checks, and 
 | Dataset | Current evidence and disposition |
 |---|---|
 | fjc-judges | Seven current CSV hashes match the November 26 lock; published 4,080 judges / 37,832 stored rows. |
-| eoir | Official page now lists October 2026, updated November 27. Live catalog retains September. New build blocked by staging disk budget. |
+| eoir | Refreshed 2026-12-20 from the DOJ archive dated November 1 (ZIP Last-Modified November 2, SHA-256 e43dd93fe362bc60d0d357efdf533528a9594145e6a8012e7cce10e2bcb75ab3): 175,777,707 rows across 97 tables, verified HF revision 3bbd550e8fe7bb8441f9cba5b7c05763d58528a5; 96/97 tables reconcile exactly against raw record counts (cases -157 invalid-UTF-8 records). Registry promotion pending this PR. |
 | fjc | Official civil, criminal and appeals pages now list FY2026 / September 30. Live catalog retains June 30. New build blocked by staging disk budget. |
 | dol-visas | FY2026 Q4 remains the listed edition; input payloads were not all rehashed. |
 | medicaid-enrollment | October 30 metadata remains current. Current October CSV fetched: SHA256 ff5f49d7f01b620b6ac1f3e93fff6e453266471391948cd5a4efada800cfdb06. |
