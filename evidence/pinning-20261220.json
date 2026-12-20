@@ -1,0 +1,261 @@
+{
+  "generated": "2026-12-20T16:53:50+00:00",
+  "purpose": "Pin mutable /resolve/main/ attach URLs to immutable HF revisions (same artifact, no data refresh)",
+  "method": {
+    "revision": "HfApi().dataset_info(repo_id).sha (current main)",
+    "file_identity": "HfApi().get_paths_info(repo_id, [file], revision=sha) -> size, lfs.sha256",
+    "anonymous_check": "unauthenticated GET with Range: bytes=0-15 against pinned URL; require HTTP 206"
+  },
+  "entries": [
+    {
+      "id": "ice",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/ice-database/resolve/main/ice.duckdb",
+      "repo": "Nason/ice-database",
+      "file": "ice.duckdb",
+      "revision": "fdfa9725d1777bfc1872484cda99abdd2d0bd007",
+      "size_bytes": 1955082240,
+      "lfs_sha256": "2affeb1319a19c0a496465bf15e6c27aba135849950c34adb73db87c59c4971a",
+      "duckdb_files_at_main": [
+        "ice.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/1955082240"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/ice-database/resolve/main/ice.duckdb",
+          "https://huggingface.co/datasets/Nason/ice-database/resolve/fdfa9725d1777bfc1872484cda99abdd2d0bd007/ice.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/ice-database/resolve/fdfa9725d1777bfc1872484cda99abdd2d0bd007/ice.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "cms-medicare",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/main/cms_medicare.duckdb",
+      "repo": "Nason/cms-medicare-database",
+      "file": "cms_medicare.duckdb",
+      "revision": "3607aa64074165ba509312b2b699d7c862b778de",
+      "size_bytes": 12963557376,
+      "lfs_sha256": "14bae15650be4ce8dd0ae41f1018866ef3eb1497f37cd6198d031ebbcb35e76d",
+      "duckdb_files_at_main": [
+        "cms_medicare.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/12963557376"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/main/cms_medicare.duckdb",
+          "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/3607aa64074165ba509312b2b699d7c862b778de/cms_medicare.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-database/resolve/3607aa64074165ba509312b2b699d7c862b778de/cms_medicare.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "openpayments",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/openpayments-database/resolve/main/openpayments.duckdb",
+      "repo": "Nason/openpayments-database",
+      "file": "openpayments.duckdb",
+      "revision": "0873042a8c70fbfb229551043150619e7cbb7925",
+      "size_bytes": 17460113408,
+      "lfs_sha256": "3e0aeb03578c76f5ac119c22f675ed10cb05f90251f7c6effea9a7e7109d4134",
+      "duckdb_files_at_main": [
+        "openpayments.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/17460113408"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/openpayments-database/resolve/main/openpayments.duckdb",
+          "https://huggingface.co/datasets/Nason/openpayments-database/resolve/0873042a8c70fbfb229551043150619e7cbb7925/openpayments.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/openpayments-database/resolve/0873042a8c70fbfb229551043150619e7cbb7925/openpayments.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "fjc",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/fjc-database/resolve/main/fjc.duckdb",
+      "repo": "Nason/fjc-database",
+      "file": "fjc.duckdb",
+      "revision": "bf29bd25838144c832d73bafc3e6a671643cafec",
+      "size_bytes": 2663919616,
+      "lfs_sha256": "c2a3cb540d192b09fe1c49488f5885648d426b0ca6c6642b8a89120ee455352a",
+      "duckdb_files_at_main": [
+        "fjc.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/2663919616"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/fjc-database/resolve/main/fjc.duckdb",
+          "https://huggingface.co/datasets/Nason/fjc-database/resolve/bf29bd25838144c832d73bafc3e6a671643cafec/fjc.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/fjc-database/resolve/bf29bd25838144c832d73bafc3e6a671643cafec/fjc.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "cbp",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/cbp-database/resolve/main/cbp.duckdb",
+      "repo": "Nason/cbp-database",
+      "file": "cbp.duckdb",
+      "revision": "c91fe33e9f837db4af22dee340fe4642ee7f5b61",
+      "size_bytes": 1705259008,
+      "lfs_sha256": "80966410ce60fdb9002a45dc6a012710c7cd69757d69db74e01f7fbd2064f12e",
+      "duckdb_files_at_main": [
+        "cbp.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/1705259008"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/cbp-database/resolve/main/cbp.duckdb",
+          "https://huggingface.co/datasets/Nason/cbp-database/resolve/c91fe33e9f837db4af22dee340fe4642ee7f5b61/cbp.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/cbp-database/resolve/c91fe33e9f837db4af22dee340fe4642ee7f5b61/cbp.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "ussc",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/ussc-database/resolve/main/ussc.duckdb",
+      "repo": "Nason/ussc-database",
+      "file": "ussc.duckdb",
+      "revision": "13277089a8c8165289a15475ec4cebaaf311fb2e",
+      "size_bytes": 737423360,
+      "lfs_sha256": "c7fdcb237d5d0d790171214d3f3ce0a20bf15526a7b154f003ac03adcb1e3d31",
+      "duckdb_files_at_main": [
+        "ussc.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/737423360"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/ussc-database/resolve/main/ussc.duckdb",
+          "https://huggingface.co/datasets/Nason/ussc-database/resolve/13277089a8c8165289a15475ec4cebaaf311fb2e/ussc.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/ussc-database/resolve/13277089a8c8165289a15475ec4cebaaf311fb2e/ussc.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "cook-sao",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/main/cook-sao.duckdb",
+      "repo": "Nason/cook-sao-database",
+      "file": "cook-sao.duckdb",
+      "revision": "09a0c0c8e3358aa3a963ce9b032567be7557be25",
+      "size_bytes": 417607680,
+      "lfs_sha256": "0149709629e17c67c3a52be726ea26a183c80c0225d35e626f42d5374a5d3c3c",
+      "duckdb_files_at_main": [
+        "cook-sao.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/417607680"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/main/cook-sao.duckdb",
+          "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/09a0c0c8e3358aa3a963ce9b032567be7557be25/cook-sao.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/cook-sao-database/resolve/09a0c0c8e3358aa3a963ce9b032567be7557be25/cook-sao.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "scdb",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/scdb-database/resolve/main/scdb.duckdb",
+      "repo": "Nason/scdb-database",
+      "file": "scdb.duckdb",
+      "revision": "0d8eec1f74b03e599c37281ad1d28db3c90e5fd2",
+      "size_bytes": 82849792,
+      "lfs_sha256": "9de7cde6030c554b002c1cf824f0f57acc7e5729eb15af87b422f2e4c2080927",
+      "duckdb_files_at_main": [
+        "scdb.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/82849792"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/scdb-database/resolve/main/scdb.duckdb",
+          "https://huggingface.co/datasets/Nason/scdb-database/resolve/0d8eec1f74b03e599c37281ad1d28db3c90e5fd2/scdb.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/scdb-database/resolve/0d8eec1f74b03e599c37281ad1d28db3c90e5fd2/scdb.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "open-policing",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/open-policing-database/resolve/main/open-policing.duckdb",
+      "repo": "Nason/open-policing-database",
+      "file": "open-policing.duckdb",
+      "revision": "f8b1fe6ec43fa112f35e4cfd014b56e592edcfc6",
+      "size_bytes": 8653123584,
+      "lfs_sha256": "5c0724ad66402ec6ed84a8ea6ebcce78766b0d3545806253d166c88cbacfbaa7",
+      "duckdb_files_at_main": [
+        "open-policing.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/8653123584"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/open-policing-database/resolve/main/open-policing.duckdb",
+          "https://huggingface.co/datasets/Nason/open-policing-database/resolve/f8b1fe6ec43fa112f35e4cfd014b56e592edcfc6/open-policing.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/open-policing-database/resolve/f8b1fe6ec43fa112f35e4cfd014b56e592edcfc6/open-policing.duckdb",
+      "pinned": true
+    },
+    {
+      "id": "courtlistener",
+      "old_attach_url": "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/main/courtlistener.duckdb",
+      "repo": "Nason/courtlistener-database",
+      "file": "courtlistener.duckdb",
+      "revision": "d77b7fb8456dd0c67c050dc148c150310392598d",
+      "size_bytes": 3251122176,
+      "lfs_sha256": "71c9f6e11e4d17cdebae91206ed403baa57bb6c519e1f9ab3799a59ab1fa45fb",
+      "duckdb_files_at_main": [
+        "courtlistener.duckdb"
+      ],
+      "range_check": {
+        "status": 206,
+        "bytes_returned": 16,
+        "content_range": "bytes 0-15/3251122176"
+      },
+      "changed": {
+        "attach_url": [
+          "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/main/courtlistener.duckdb",
+          "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/d77b7fb8456dd0c67c050dc148c150310392598d/courtlistener.duckdb"
+        ]
+      },
+      "new_attach_url": "https://huggingface.co/datasets/Nason/courtlistener-database/resolve/d77b7fb8456dd0c67c050dc148c150310392598d/courtlistener.duckdb",
+      "pinned": true
+    }
+  ]
+}
