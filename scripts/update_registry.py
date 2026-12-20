@@ -75,12 +75,70 @@ def _pinned_url(repo_id: str, revision: str, name: str, declared: str | None) ->
     return url
 
 
+def normalize_manifest(manifest: dict) -> dict:
+    """Accept a datapond-build >=0.1.5 verified release manifest as-is.
+
+    datapond-build writes ``hf_repo``, a ``files`` LIST of
+    ``{name, role, sha256, bytes}``, ``schema.total_rows`` and a ``verified``
+    block (``revision``, ``urls``) added after remote verification. This maps
+    that shape onto the canonical one build_entry consumes (``repo``,
+    top-level ``revision``, ``files`` dict, ``schema.rows``/``size_bytes``,
+    ``coverage.last_rebuilt``). A manifest already in canonical shape passes
+    through unchanged; an UNVERIFIED datapond-build manifest (no revision)
+    fails with a clear error, so a release can never be promoted before its
+    remote identity check.
+    """
+    m = dict(manifest)
+    if "repo" not in m and "hf_repo" in m:
+        m["repo"] = m["hf_repo"]
+    verified = m.get("verified") or {}
+    if "revision" not in m:
+        if "revision" in verified:
+            m["revision"] = verified["revision"]
+        else:
+            raise ManifestError(
+                "manifest has no revision: run the datapond-build publication "
+                "(publish_release), which verifies the release and records "
+                "verified.revision, before updating the registry"
+            )
+    files = m.get("files")
+    if isinstance(files, list):
+        urls = verified.get("urls") or {}
+        as_dict = {}
+        for f in files:
+            name = _require(f, "name", "files[]")
+            as_dict[name] = {
+                "sha256": f.get("sha256"),
+                "bytes": f.get("bytes"),
+                **({"url": urls[name]} if name in urls else {}),
+            }
+        m["files"] = as_dict
+    schema = dict(m.get("schema") or {})
+    if "rows" not in schema and "total_rows" in schema:
+        schema["rows"] = schema["total_rows"]
+    if "size_bytes" not in schema:
+        attach = m.get("attach_file")
+        if isinstance(m.get("files"), dict) and attach in m["files"]:
+            b = m["files"][attach].get("bytes")
+            if isinstance(b, int):
+                schema["size_bytes"] = b
+    m["schema"] = schema
+    coverage = dict(m.get("coverage") or {})
+    if "last_rebuilt" not in coverage:
+        built_at = (m.get("build") or {}).get("built_at")
+        if isinstance(built_at, str) and len(built_at) >= 10:
+            coverage["last_rebuilt"] = built_at[:10]
+    m["coverage"] = coverage
+    return m
+
+
 def build_entry(entry: dict, manifest: dict, updated: str) -> dict:
     """Return a new entry dict: `entry` with all release fields moved together.
 
     Preserves existing key order; a download_url key that did not exist before
     is inserted immediately after attach_url.
     """
+    manifest = normalize_manifest(manifest)
     dataset_id = _require(manifest, "dataset_id", "")
     if dataset_id != entry["id"]:
         raise ManifestError(
@@ -197,6 +255,7 @@ def main(argv: list[str] | None = None) -> int:
 
     updated = a.date or datetime.date.today().isoformat()
     try:
+        manifest = normalize_manifest(manifest)
         dataset_id = _require(manifest, "dataset_id", "")
         if a.id and a.id != dataset_id:
             raise ManifestError(f"--id {a.id!r} does not match manifest dataset_id {dataset_id!r}")
