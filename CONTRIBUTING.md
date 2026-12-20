@@ -258,6 +258,39 @@ third-party content caveats (e.g. AMA CPT descriptions inside CMS files,
 non-commercial terms like SCDB's CC BY-NC). The registry `license` field must
 match that evidence, including caveats.
 
+### Non-US datasets
+
+Non-US public datasets are welcome. Admission turns on rights and
+reproducibility, not geography — the acceptance gates below apply unchanged.
+Because most non-US statistical agencies publish under a license rather than
+as public domain, the rights evidence matters more, not less:
+
+- **Explicit redistribution evidence.** Record the license or terms page URL,
+  what it permits (copying, redistribution, derivative databases), the date
+  checked, and the exact attribution the license requires. "Open data" badges
+  are not evidence; the terms text is.
+- **Attribution carried through.** Required attribution (e.g. Eurostat's
+  reuse policy, UN CC BY 3.0 IGO, World Bank CC BY 4.0) must appear in the
+  Hugging Face dataset card, the repo README, and the registry `license`
+  field — scoped to the dataset actually redistributed, not the agency as a
+  whole. A permission for one product is not a permission for the publisher's
+  whole catalog.
+- **Sources that do not permit mirroring stay link-only.** Where terms
+  restrict bulk redistribution (for example, OECD's terms for some products),
+  the registry can reference the source but must not mirror rows until those
+  specific restrictions are resolved in writing.
+- **Geography and units documented.** Non-US identifiers (NUTS regions, ISO3
+  codes, supranational aggregates) must be documented in `_columns` and the
+  dictionary, aggregates must be distinguishable from member geographies, and
+  units/currencies must be explicit.
+- **English documentation.** Table and column descriptions, the dictionary
+  and the README must be in English, whatever the source language; keep
+  original-language field names where they are the stable source identifiers,
+  with translations in the descriptions.
+
+Both product types (native DuckDB catalog entries and standalone CSV/SQLite
+packages) are open to non-US data under the same rules.
+
 ### Acceptance gates
 
 A registry change for a new or refreshed release is accepted when all of these
