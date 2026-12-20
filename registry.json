@@ -781,6 +781,28 @@
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/DICTIONARY.md"
     },
     {
+      "id": "cms-pecos",
+      "name": "CMS PECOS Order & Referring (names-free snapshot)",
+      "category": "Health & Medicine",
+      "description": "Names-free projection of the CMS PECOS Order and Referring dataset: 2,081,389 provider rows keyed by NPI with the PARTB, DME, HHA, PMD and HOSPICE eligibility flags preserved verbatim (NULL, N and Y kept distinct; an absent NPI means unknown). Point-in-time snapshot of 2026-12-11 (PECOS extract week 2026-11-29 to 2026-12-05) - current eligibility only, not historical. Provider name columns are excluded by design.",
+      "rows": 2081390,
+      "tables": 2,
+      "size_gb": 0.031,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-characteristics/medicare-provider-supplier-enrollment/order-and-referring",
+      "github": "https://github.com/ian-nason/cms-pecos-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-pecos-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-pecos-database/resolve/faaadda8120fce8eec4bae8bed776cbee633177f/cms-pecos.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-pecos-database/resolve/faaadda8120fce8eec4bae8bed776cbee633177f/cms-pecos.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-pecos-database/resolve/faaadda8120fce8eec4bae8bed776cbee633177f/DICTIONARY.md",
+      "data_date_range": "Snapshot 2026-12-11 (PECOS extract week 2026-11-29 to 2026-12-05)",
+      "last_rebuilt": "2026-12-20",
+      "update_frequency": "CMS publishes weekly snapshots; refreshed on demand",
+      "maintainer": "Ian Nason",
+      "license": "Public domain",
+      "updated": "2026-12-20"
+    },
+    {
       "id": "fda-orangebook",
       "name": "FDA Orange Book (2026_11 edition)",
       "category": "Health & Medicine",
