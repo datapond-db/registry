@@ -235,6 +235,37 @@ def test_rejects_missing_coverage(tmp_path, fixture_registry):
     assert refused(tmp_path, fixture_registry, m) != 0
 
 
+@pytest.mark.parametrize("name", ["example.duckdb", "DICTIONARY.md"])
+@pytest.mark.parametrize("key,value", [("sha256", None), ("sha256", "bad"),
+                                       ("bytes", True), ("bytes", 0)])
+def test_rejects_invalid_file_identity(tmp_path, fixture_registry, name, key, value):
+    m = make_manifest()
+    m["files"][name][key] = value
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_missing_dictionary_cannot_keep_previous_release(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry, make_manifest(dictionary_file=None)) != 0
+
+
+def test_rejects_inconsistent_artifact_size(tmp_path, fixture_registry):
+    m = make_manifest()
+    m["schema"]["size_bytes"] += 1
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_duplicate_file_records(tmp_path, fixture_registry):
+    m = make_manifest()
+    m["files"] = [dict(name=name, **record) for name, record in m["files"].items()]
+    m["files"].append(dict(m["files"][0]))
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_conflicting_verified_revision(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry,
+                   make_manifest(verified={"revision": REV})) != 0
+
+
 def test_db_mode_removed_with_pointer_to_manifest(tmp_path, fixture_registry, capsys):
     with pytest.raises(SystemExit) as exc:
         up.main(["--db", "x.duckdb", "--registry", str(fixture_registry)])
@@ -360,14 +391,9 @@ def test_unverified_build_manifest_is_refused(tmp_path, fixture_registry):
     assert fixture_registry.read_bytes() == before
 
 
-def test_null_dictionary_file_tolerated(tmp_path, fixture_registry):
+def test_null_build_dictionary_cannot_keep_previous_release(tmp_path, fixture_registry):
     m = make_build_manifest()
     m["dictionary_file"] = None
     m["files"] = [m["files"][0]]
     m["verified"]["urls"].pop("DICTIONARY.md")
-    mpath = write_manifest(tmp_path, m)
-    assert run(fixture_registry, mpath) == 0
-    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
-             if d["id"] == "example")
-    # dictionary_url untouched when the manifest carries no dictionary
-    assert e["dictionary_url"].endswith("/DICTIONARY.md")
+    assert refused(tmp_path, fixture_registry, m) != 0
