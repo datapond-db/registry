@@ -1,47 +1,76 @@
-# Source freshness audit — December 20, 2026
+# Independent source freshness review — December 20, 2026
 
-A full remediation-and-refresh pass over the catalog. Every mutable attach URL in the registry is now pinned to an immutable 40-hex Hugging Face revision, every release this run was published with datapond-build 0.1.5 exact-identity verification (LFS SHA-256 for data files, git blob OIDs for documents), and every promotion was verified against the live registry with signed-out released clients (Python datapond 0.1.7 with duckdb 1.5.5; R datapond 0.1.1 from CRAN, fresh registry caches). A bounded source-revision sweep covered all catalog IDs; per-ID receipts live with the run's audit packet. The catalog grew from 34 to 37 entries.
+Evidence: [remote SQL and released-client receipts](docs/audit-2026-12-20/verification.json), [independent browser source checks](docs/audit-2026-12-20/browser-source-checks.md).
 
-Refreshed this run (new verified revisions): eoir (November 1 DOJ archive; 175,777,707 rows / 97 tables; revision 3bbd550e), fjc-judges (November 26 bundle superseded by the current CSVs; 4,098 judges; 97884de7), ice-reference (881 facilities, +3 matching the upstream parquet diff exactly; ec3c83e2), fjc (FY2026-close IDB re-post under new filenames; 21,264,437 rows; fd068520), medicaid-enrollment (November PI release, coverage derived from rows through 2026-08; 9e76e6bb), onet (31.1; release notes reconciled exactly to the file-inventory diff; 59b76cfb), cms-dmepos-jurisdiction (October edition; prior tables bit-identical; a70bd21d), cms-dmepos-directory (December 20 payload; 56,628 suppliers; 9ec44595).
+Codex independently audited Claude's December 20 handoff. All 37 catalog artifacts were anonymously reachable, and remote SQL returned exactly the registry's substantive row and table counts. All dictionaries were reachable at immutable URLs. For the 11 new/refreshed releases, manifest file sizes and available content hashes matched the public objects. These are release-integrity checks, not certification that every upstream dataset is current or substantively error-free.
 
-Added this run: cms-stars (2027 Star Ratings, October 8 2026 official ZIP; 55c39fc6), cms-dmepos-fees-2027 (DME27-A January 2027 archive; 42b98e81; the 2026 artifact is untouched), fda-orangebook (2026_11 edition, fresh implementation; 62f29dfb).
+Eight native datasets were refreshed and three added by Claude. The independent audit additionally published Python 0.1.8, recovered and published the standalone ACO package, corrected FJC's manifest dataset ID without changing database bytes, tightened registry admission, and corrected stale O*NET/DME catalog descriptions. Python 0.1.8 with DuckDB 2.0.1 and official CRAN datapond 0.1.1 with DuckDB 1.5.5 passed remote queries for all 11 new/refreshed native releases.
 
-| Dataset | Current evidence and disposition |
+Source evidence is labeled by strength below. Claude's 32 bounded source receipts were reviewed; Codex separately used a real browser for Open Payments, IPEDS, ICE and CBP. A page timestamp, unchanged edition label, equal file size or sign-in redirect is not a full payload-identity check. QCEW was excluded from source checks.
+
+| ID | Disposition | Evidence and remaining work |
+|---|---|---|
+| eoir | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| ice | EDITION CONFIRMED; PAYLOAD COMPARISON OPEN | Independent browser check reached the original-data page: latest raw release still early August 2026. New processed GitHub commits do not alone prove changed raw inputs. Compare the nine observed Box archives with the build source lock. |
+| fec | REFRESH NEEDED | Claude established changed source rows in 16 files. November 9 remains the published snapshot, not the latest source. A resource-admitted rebuild remains actionable; no blanket 2 GiB cap or new push approval was imposed by the user. |
+| clinicaltrials | ACCESS BLOCKED | AACT sign-in redirects do not establish source equality. Retained archive is a historical snapshot; new source credentials/access remain necessary. |
+| cms-medicare | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): CY2024 (record ...2024-12-01, modified 2026-05-21) for all three views. Latest ye |
+| cms-stars | ADDED / PUBLISHED | New native product published by Claude; independent remote counts and object identities verified. Preserve edition-specific coverage. |
+| openpayments | EDITION CONFIRMED; PAYLOAD COMPARISON OPEN | Independent browser check: PY2025 latest; next scheduled update January 2027. Active PY2019–2025 ZIP names carry P06302026_06032026. API 403 is no longer a blanket source-access blocker. Payload equality across all years has not been re-proved. |
+| dol-visas | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. HEADs of the five pinned FY2026 files plus FY2027 Q1 probes and the performance page scanned for FY2027 announcements. |
+| ipeds-db | INVENTORY ACCESS RESTORED; RECONCILIATION OPEN | Independent browser session reached Complete Data Files via Main menu. Latest year is 2025; 13 unique visible file IDs across 15 rows. Historical 496-partition identity reconciliation remains unfinished; session access is not an external blocker here. |
+| fjc | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| cbp | REFRESH NEEDED; INVENTORY ACCESS RESTORED | Independent browser check lists September 2026 apprehensions, October 2026 inadmissibles, and FY2025 encounters. Raw links are available. Reconcile overlapping FY2025 sources; do not substitute processed parquets for the existing raw-source product. |
+| ussc | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. FY2025 file headers recorded; FY2026 file probed by URL pattern and page scanned. |
+| cook-sao | CLOSED SERIES; METADATA CHECK | Closed through December 30, 2024. Portal rowsUpdatedAt is April 2, 2026. No full payload equality claim. |
+| fjc-judges | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| scdb | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. Release ids scraped from data.php; 2026_01 citation-unit zips HEADed; 2026_02 probed. |
+| open-policing | PARTIAL REVISION CHECK | Listing and three representative archive headers were checked. This is not a complete per-jurisdiction byte comparison. |
+| courtlistener | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. S3 list-type=2 sampled by prefix. sep30_present=True, newer_dates=False, filepath_xml_scan/opinion-contents objects present=False. Help page confirms the announcement: filepath_xml_scan column and the Opinion Contents fi |
+| onet | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| qcew | HOLD | No BLS source requests or automation. Only the existing public DuckDB artifact was queried. |
+| fars | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. 2024 ARF zip ETag/length compared to source-lock; Final-naming probed; nhtsa.gov file-browser folder page scanned for file names. |
+| sahie | PAYLOAD IDENTITY REPORTED | Claude receipt reports the 2024 source byte-identical; independent audit verified published artifact SQL counts, not a second source download. |
+| ice-287g | PROCESSED INPUTS UNCHANGED | Claude compared all 12 processed data/cache Git blobs. New agreement PDFs are separate from the current processed product. |
+| ice-reference | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| ice-detention-management | PROCESSED INPUTS UNCHANGED | Claude compared upstream commits: workflow and renv.lock only. Source data ZIP unchanged. |
+| uscis | SOURCE REVISION UNCHANGED | Claude source HEAD equals the pinned source commit. |
+| medicaid-enrollment | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| cms-dmepos-geography | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): CY2024 (modified 2026-07-23). No CY2025 record; RY26 P05 dy24 file HEAD 200 (Last |
+| cms-dmepos-suppliers | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): CY2024 (modified 2026-07-23). No CY2025 record. Per-record modified dates and dis |
+| cms-dmepos-referrers | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): CY2024 (modified 2026-07-23). No CY2025 record. Per-record modified dates and dis |
+| cms-dmepos-supplier-services | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): CY2024 (modified 2026-07-23). No CY2025 record. Per-record modified dates and dis |
+| cms-dmepos-directory | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| cms-dmepos-market | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. data.cms.gov DCAT-US 3 catalog (3,582 records, catalog modified 2026-12-18) parsed from a single gzip GET of data.json. Latest edition(s): 2025-12-01 edition, modified 2026-06-10 (both CBSA and State-County). Matches the |
+| cms-dmepos-fees-2026 | EDITION/HEADER CHECK | 2026 quarterly release headers unchanged in Claude receipts; 2027 is a separate published product. |
+| cms-dmepos-fees-2027 | ADDED / PUBLISHED | New native product published by Claude; independent remote counts and object identities verified. Preserve edition-specific coverage. |
+| cms-dmepos-jurisdiction | REFRESHED / PUBLISHED | New source edition or payload published by Claude; independent remote counts and object identities verified. See the original promotion receipt for source reconciliation. |
+| cms-dmepos-program | EDITION / METADATA CHECK ONLY | Claude reports no newer listed edition or changed metadata. This does not prove every source byte unchanged. Health-status-monitoring page scanned for newer-than-June-2024 zips; two pinned zips HEADed. |
+| fda-orangebook | ADDED / PUBLISHED | New native product published by Claude; independent remote counts and object identities verified. Preserve edition-specific coverage. |
+
+## Additional releases and unfinished work
+
+| Item | Independent audit disposition |
 |---|---|
-| eoir | Refreshed from the DOJ archive dated November 1 (ZIP SHA-256 e43dd93f…; also archived on the dataset repo as source-archive-2026-11-01.zip): 96/97 tables reconcile exactly against raw record counts (cases −157 invalid-UTF-8 records). Promoted; clients pass. |
-| fjc-judges | Current official CSVs rebuilt and reconciled (4,098 vs 4,080; +18 explained); promoted; clients pass. |
-| fjc | FJC re-posted all cumulative files 2026-11-24 under new filenames (old pins 404). Rebuilt through the FY2026 close; historical-year deltas ≤0.009%/year (upstream corrections); criminal NULL-fiscal-year regression check holds. Promoted; clients pass. |
-| ice-reference | facilities-latest.parquet consumed at upstream 73471df3: +3 facilities, stored delta equals the source diff exactly; offices proven unchanged at three layers. Promoted; clients pass. |
-| medicaid-enrollment | November release CSV (SHA-256 620a0699…): 11,322 rows (+102), August preliminary totals reconcile exactly to the CMS report highlights; 114 upstream revisions quantified. Promoted; clients pass. |
-| onet | 31.1 (December re-touch of the ZIP): official release notes match the observed inventory diff exactly; 10 of 12 loaded files byte-identical. Promoted; clients pass. |
-| cms-dmepos-jurisdiction | October archive added; all 16 earlier tables bit-identical to the prior release. Promoted; clients pass. |
-| cms-dmepos-directory | New December 20 locator; payload genuinely changed (+228/−355/1,202 modified of 56,755). Independent datastore count matches. Promoted; clients pass. |
-| cms-dmepos-fees-2026 | Unchanged and untouched (head b30ee2b2 verified); 2027 is a separate product. |
-| cms-stars | New: three aggregate 2027 Star Ratings CSVs, member SHA-256s pinned, exact reconciliation to the retained baseline audit. Clients pass. |
-| cms-dmepos-fees-2027 | New: DME27-A (listed December 2026, effective January 1 2027); DME27-B/C/D not yet published by CMS. Clients pass. |
-| fda-orangebook | New: current 2026_11 edition, lossless byte-for-byte source reconstruction verified; a prior private 2026-10 build is not reproduced (its source bytes were discarded). Clients pass. |
-| fec | Full 127-URL bounded inventory: 7 re-hashed unchanged, 93 size-match probably-unchanged, 9 expected-absent 404, oppexp22 proven packaging-only by typed-row multiset, 16 files with row growth (all ten 2026 partitions plus small 2022/2024 corrections). The November 9 snapshot (d8a54956) remains current; a rebuild is warranted and costed (~45–50 GB peak; indiv ZIPs exceed this run's per-download cap) and is deferred to a dedicated window. Evidence in fec-database audit/2026-12/. |
-| cms-medicare | CY2024 remains the listed edition (verified unchanged this run). |
-| openpayments | PY2025 remains listed; source now 403s automated clients (Akamai) — needs a browser session to reverify. |
-| dol-visas | FY2026 Q4 remains the listed edition (FY2027 files 404). |
-| ussc | FY2025 remains the listed edition (opafy26 404). |
-| scdb | 2026_01 remains the listed edition. |
-| sahie | 2024 edition byte-identical. |
-| fars | 2024 ARF ETag matches the lock; no Final posted. |
-| courtlistener | S3 latest 2026-09-30; December 31 additions announced but no objects yet. |
-| ice-287g | 12 data/cache blobs identical at publisher HEAD; only MOA PDFs and tooling advanced. |
-| ice-detention-management | Publisher advanced workflow/renv only; data unchanged. |
-| uscis | Publisher HEAD equals the pin. |
-| ice | deportationdata processed GitHub data refreshed September 22 / December 14, but the release pages 403 automated clients; raw-file equality not verifiable without a browser session. Live asset and clients pass. |
-| cbp | Processed data refreshed December 10–14 upstream; same 403 gate as ice. Live asset and clients pass. |
-| clinicaltrials | Snapshot listing still redirects to sign-in; retained aact_export.zip hash-verified against the cleanup receipt. |
-| ipeds-db | Source requires an ASP.NET session; live asset and clients pass. |
-| open-policing | Published listing retrieved; unchanged. |
-| cook-sao | Closed series through December 30, 2024 (Socrata rowsUpdatedAt 2026-04-02); no refresh expected. |
-| qcew | Source refresh remains on hold at the owner's instruction; published artifact smoke-tested only. |
+| ACO PY2024 revised / PY2025 | Recovered exact source bytes and sealed code from retained Pages; reproduced the original 3,105,193-byte ZIP, SHA-256 `875810793da3384753e70db15d603a702ac51cd3bb561e7363b0b3d865442f9c`. Official CSVs still match their pins. Python/SQLite and R checks passed. Public standalone package at [Hugging Face](https://huggingface.co/datasets/Nason/cms-aco-py2024-revised-py2025), artifact revision `7a892229d003cca0ce5740add4af3100a9af6ce8`. It is not a native catalog entry. |
+| MA / Part D enrollment | Public RC2 artifact survives; original R checks pass. Exact R3 documentation corrections have not been recovered by the bounded searches performed. Complete the corrections/review before admission; renewed publication permission is already in force. |
+| WDI, PEP, H-2B, WPP | Retained Page handoffs ARE accessible to Codex and exported for the implementation agent. This disproves a blanket claim that all recovery material is unavailable. These exports are historical source/code/review evidence, not automatically validated dataset releases. Reconstruct and rerun the outstanding substantive gates. |
+| Eurostat EU27 example | Exact validated package not recovered by this audit. Recover or explicitly rebuild the narrow example; no blanket Eurostat redistribution assumption. |
+| ACS 2020–2024 | Reproducible new build remains actionable and unfinished. Recover authoritative exact source/provenance or select a new edition explicitly; do not claim reproduction of discarded inputs. |
+| DME referring-provider/service history and historical fees | Former local packages are missing. Existing catalog products remain intact. Source reconstruction and historical format/distinctness reconciliation remain work, not completed releases. |
+| PECOS names-free projection | Claude reported a lane-launch automatic permission denial. That denial was not bypassed or retried in this audit. Prepare compliant source access and retain the names-free scope before continuation. |
+| CMS geographic variation and provider families | Inventory/scoping is not materialization. Complete product-specific rights, source identities, grain/coverage, size admission and production checks before publication. |
+| Part D national drug slice | Product-specific third-party drug-name rights and release gates remain unresolved. |
+| SEC EDGAR | Existing contributor review and artifact provenance/coverage issues remain; do not silently substitute a separately controlled product. |
+| CMS/Medicaid atlas | Claude's inventory receipt reports 3,582 CMS records and 567 Medicaid items. The old “159 series” definition remains unrecovered; do not equate different metrics. |
+| ATUS / OECD / QCEW | ATUS canceled; OECD link-only; QCEW source hold. No new recurring automation activated. |
 
-Client releases: datapond-python gained `connect(config=)`, cleanup-on-failure, and a fix for duckdb 2.x (released 0.1.7 crashes in `connect()` under duckdb ≥2.0; pin `duckdb<2` until 0.1.8 is on PyPI). datapond-r 0.1.1 already has config parity; its docs were corrected and the development version is 0.1.1.9000.
+## Storage and reproducibility
 
-## CMS continuation — current coverage
+At the independent audit's measurement, C: had about 189 GiB free and WSL used about 82 GiB internally. Keep the user-approved 75 GiB host reserve, 80 GiB incremental run budget, 25% estimation margin, and one large lane at a time. WSL virtual capacity is not host headroom. Account for already allocated VHD space separately from new physical growth; do not add the same storage twice. FEC's rebuild is unfinished, not proven impossible merely by adding nominal peak working files to past VHD growth. Re-admit the lane from fresh host/VHD/filesystem measurements and stream or partition inputs where needed.
 
-Nine scoped DMEPOS artifacts are live plus the new fees-2027 and jurisdiction/directory refreshes above. Referring-provider/service history and the two validated historical fee installments were casualties of the November workspace cleanup: their packages were destroyed before upload and are not recoverable (verified against the cleanup inventory and Hugging Face); rebuilding them is future work from sources, not a pending publish. See [the coverage matrix](docs/CMS-DMEPOS-2026-11-29.md) for the pre-cleanup scope record. BLS/QCEW remains on hold; ATUS remains canceled; OECD and other non-US sources stay link-only per CONTRIBUTING.
+Publication/push approval is already granted. Genuine access, rights, source-identity and required-review gates still apply. Do not delete unique retained artifacts. Remove disposable build/cache copies only after verifying the exact public replacement and restoration path. No WSL shutdown or compaction was performed during this audit.
+
+## Limits and follow-through
+
+The audit is complete with findings; the entire original remediation backlog is not complete. FEC, CBP and ACS have actionable remaining implementation. IPEDS and several metadata-only checks need deeper reconciliation. Builder-generated manifests often record the publication command under `build.command`; distinguish actual construction provenance from publishing in the next builder change, and do not fabricate historical build times. The corrected FJC manifest uses registry ID `fjc`; its data and dictionary bytes are unchanged.
