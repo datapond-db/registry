@@ -1,0 +1,299 @@
+"""Unit tests for the manifest-driven updater and the shared validation rules.
+
+Deterministic, no network: everything runs against fixture registries and
+fixture manifests in tmp_path.
+"""
+import copy
+import json
+
+import pytest
+
+import update_registry as up
+from registry_validation import validate_entry, validate_registry
+
+REV = "a" * 40
+REPO = "Nason/example-database"
+HF = f"https://huggingface.co/datasets/{REPO}"
+
+
+def make_entry(**over):
+    e = {
+        "id": "example",
+        "name": "Example Database",
+        "category": "Testing",
+        "description": "Fixture entry.",
+        "rows": 100,
+        "tables": 2,
+        "size_gb": 0.5,
+        "source": "Example Agency",
+        "source_url": "https://example.gov/data",
+        "github": "https://github.com/ian-nason/example-database",
+        "huggingface": HF,
+        "attach_url": f"{HF}/resolve/{REV}/example.duckdb",
+        "dictionary_url": f"{HF}/resolve/{REV}/DICTIONARY.md",
+        "data_date_range": "2000-2026",
+        "last_rebuilt": "2026-01-01",
+        "update_frequency": "Annual",
+        "maintainer": "Ian Nason",
+        "license": "Public domain",
+        "updated": "2026-01-01",
+        "download_url": f"{HF}/resolve/{REV}/example.duckdb",
+    }
+    e.update(over)
+    return e
+
+
+def make_second_entry():
+    return make_entry(
+        id="other",
+        github="https://github.com/ian-nason/other-database",
+        huggingface="https://huggingface.co/datasets/Nason/other-database",
+        attach_url=f"https://huggingface.co/datasets/Nason/other-database/resolve/{REV}/other.duckdb",
+        dictionary_url=f"https://huggingface.co/datasets/Nason/other-database/resolve/{REV}/DICTIONARY.md",
+        download_url=f"https://huggingface.co/datasets/Nason/other-database/resolve/{REV}/other.duckdb",
+    )
+
+
+NEW_REV = "b" * 40
+
+
+def make_manifest(**over):
+    m = {
+        "manifest_version": 1,
+        "dataset_id": "example",
+        "repo": REPO,
+        "revision": NEW_REV,
+        "files": {
+            "example.duckdb": {
+                "sha256": "c" * 64,
+                "bytes": 2 * 1024**3,
+                "url": f"{HF}/resolve/{NEW_REV}/example.duckdb",
+            },
+            "DICTIONARY.md": {
+                "sha256": "d" * 64,
+                "bytes": 1234,
+                "url": f"{HF}/resolve/{NEW_REV}/DICTIONARY.md",
+            },
+        },
+        "attach_file": "example.duckdb",
+        "dictionary_file": "DICTIONARY.md",
+        "source": {"note": "extra keys are tolerated"},
+        "build": {"commit": "e" * 40, "command": "make", "environment": "ci",
+                  "built_at": "2026-12-01T00:00:00Z"},
+        "schema": {"tables": 3, "rows": 250, "size_bytes": 2 * 1024**3},
+        "coverage": {"data_date_range": "2000-2026", "last_rebuilt": "2026-12-01"},
+        "rights": {"license": "Public domain"},
+    }
+    m.update(over)
+    return m
+
+
+@pytest.fixture
+def fixture_registry(tmp_path):
+    reg_path = tmp_path / "registry.json"
+    reg = {"databases": [make_entry(), make_second_entry()]}
+    reg_path.write_text(json.dumps(reg, indent=2, ensure_ascii=True) + "\n")
+    return reg_path
+
+
+def write_manifest(tmp_path, manifest):
+    p = tmp_path / "release-manifest.json"
+    p.write_text(json.dumps(manifest))
+    return p
+
+
+def run(reg_path, manifest_path, *extra):
+    return up.main(["--manifest", str(manifest_path), "--registry", str(reg_path),
+                    "--date", "2026-12-20", *extra])
+
+
+# ---------------------------------------------------------------- happy path
+
+def test_manifest_update_happy_path(tmp_path, fixture_registry, capsys):
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath) == 0
+    reg = json.loads(fixture_registry.read_text())
+    e = next(d for d in reg["databases"] if d["id"] == "example")
+    assert e["rows"] == 250
+    assert e["tables"] == 3
+    assert e["size_gb"] == 2.0
+    assert e["attach_url"] == f"{HF}/resolve/{NEW_REV}/example.duckdb"
+    assert e["download_url"] == e["attach_url"]
+    assert e["dictionary_url"] == f"{HF}/resolve/{NEW_REV}/DICTIONARY.md"
+    assert e["data_date_range"] == "2000-2026"
+    assert e["last_rebuilt"] == "2026-12-01"
+    assert e["updated"] == "2026-12-20"
+    # untouched fields and the other entry are preserved
+    assert e["name"] == "Example Database"
+    other = next(d for d in reg["databases"] if d["id"] == "other")
+    assert other == make_second_entry()
+    assert validate_registry(reg) == []
+
+
+def test_urls_move_together(tmp_path, fixture_registry):
+    """No write may advance counts while any release URL stays on the old rev."""
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath) == 0
+    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
+             if d["id"] == "example")
+    for field in ("attach_url", "download_url", "dictionary_url"):
+        assert f"/resolve/{NEW_REV}/" in e[field], field
+        assert REV not in e[field], field
+
+
+def test_key_order_preserved_and_download_url_inserted(tmp_path, fixture_registry):
+    reg = json.loads(fixture_registry.read_text())
+    # drop download_url from the fixture entry to exercise insertion
+    reg["databases"][0].pop("download_url")
+    keys_before = list(reg["databases"][0].keys())
+    fixture_registry.write_text(json.dumps(reg, indent=2) + "\n")
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath) == 0
+    e = json.loads(fixture_registry.read_text())["databases"][0]
+    keys_after = list(e.keys())
+    i = keys_after.index("attach_url")
+    assert keys_after[i + 1] == "download_url"
+    assert [k for k in keys_after if k != "download_url"] == keys_before
+
+
+def test_dry_run_prints_diff_and_writes_nothing(tmp_path, fixture_registry, capsys):
+    before = fixture_registry.read_bytes()
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath, "--dry-run") == 0
+    out = capsys.readouterr().out
+    assert "--- example (current)" in out and "+++ example (proposed)" in out
+    assert '"rows": 250' in out
+    assert fixture_registry.read_bytes() == before
+
+
+# ------------------------------------------------------- newline conventions
+
+def test_lf_registry_stays_lf(tmp_path, fixture_registry):
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath) == 0
+    raw = fixture_registry.read_bytes()
+    assert b"\r\n" not in raw and raw.endswith(b"\n")
+
+
+def test_crlf_registry_stays_crlf(tmp_path, fixture_registry):
+    lf = fixture_registry.read_bytes()
+    fixture_registry.write_bytes(lf.replace(b"\n", b"\r\n"))
+    mpath = write_manifest(tmp_path, make_manifest())
+    assert run(fixture_registry, mpath) == 0
+    raw = fixture_registry.read_bytes()
+    assert b"\n" not in raw.replace(b"\r\n", b"")  # every newline is CRLF
+    assert b"\r\n" in raw
+
+
+# ------------------------------------------------------------ refusal paths
+
+def refused(tmp_path, fixture_registry, manifest):
+    before = fixture_registry.read_bytes()
+    mpath = write_manifest(tmp_path, manifest)
+    rc = run(fixture_registry, mpath)
+    assert fixture_registry.read_bytes() == before, "registry must not change on failure"
+    return rc
+
+
+def test_rejects_main_revision(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry, make_manifest(revision="main")) != 0
+
+
+def test_rejects_short_revision(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry, make_manifest(revision="abc123")) != 0
+
+
+def test_rejects_unknown_dataset_id(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry, make_manifest(dataset_id="nope")) != 0
+
+
+def test_rejects_attach_file_missing_from_files(tmp_path, fixture_registry):
+    assert refused(tmp_path, fixture_registry, make_manifest(attach_file="missing.duckdb")) != 0
+
+
+def test_rejects_url_mismatching_revision(tmp_path, fixture_registry):
+    m = make_manifest()
+    m["files"]["example.duckdb"]["url"] = f"{HF}/resolve/main/example.duckdb"
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_nonpositive_rows(tmp_path, fixture_registry):
+    m = make_manifest()
+    m["schema"]["rows"] = 0
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_future_last_rebuilt(tmp_path, fixture_registry):
+    m = make_manifest()
+    m["coverage"]["last_rebuilt"] = "2099-01-01"
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_missing_coverage(tmp_path, fixture_registry):
+    m = make_manifest()
+    del m["coverage"]
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_db_mode_removed_with_pointer_to_manifest(tmp_path, fixture_registry, capsys):
+    with pytest.raises(SystemExit) as exc:
+        up.main(["--db", "x.duckdb", "--registry", str(fixture_registry)])
+    assert exc.value.code == 2
+    assert "--manifest" in capsys.readouterr().err
+
+
+# ------------------------------------------------- validation rules directly
+
+@pytest.mark.parametrize("field,value", [
+    ("attach_url", f"http://huggingface.co/datasets/{REPO}/resolve/{REV}/x.duckdb"),
+    ("attach_url", f"https://example.com/datasets/{REPO}/resolve/{REV}/x.duckdb"),
+    ("attach_url", f"{HF}/resolve/main/example.duckdb"),
+    ("attach_url", f"{HF}/resolve/v1.2/example.duckdb"),
+    ("download_url", f"{HF}/resolve/main/example.duckdb"),
+    ("dictionary_url", f"{HF}/resolve/main/DICTIONARY.md"),
+    ("dictionary_url", "https://example.com/DICTIONARY.md"),
+    ("github", "https://gitlab.com/x/y"),
+    ("huggingface", "https://github.com/x/y"),
+    ("source_url", "http://example.gov/data"),  # http allowed only via allowlist
+    ("rows", 0),
+    ("rows", -5),
+    ("rows", 10.5),
+    ("rows", True),
+    ("tables", 0),
+    ("size_gb", 0),
+    ("size_gb", -1.0),
+    ("last_rebuilt", "not-a-date"),
+    ("last_rebuilt", "2099-01-01"),
+    ("updated", "2099-01-01"),
+    ("data_date_range", "recent-ish"),
+    ("name", ""),
+    ("id", "Bad_ID"),
+])
+def test_validate_entry_rejects(field, value):
+    assert validate_entry(make_entry(**{field: value})) != []
+
+
+def test_validate_entry_rejects_missing_required_field():
+    e = make_entry()
+    del e["attach_url"]
+    assert any("attach_url" in msg for msg in validate_entry(e))
+
+
+def test_validate_entry_accepts_fixture():
+    assert validate_entry(make_entry()) == []
+
+
+def test_validate_registry_rejects_duplicate_ids():
+    reg = {"databases": [make_entry(), copy.deepcopy(make_entry())]}
+    assert any("duplicate id" in msg for msg in validate_registry(reg))
+
+
+def test_validate_registry_rejects_non_list():
+    assert validate_registry({"databases": {}}) != []
+
+
+def test_scdb_http_source_url_allowlisted():
+    """scdb.wustl.edu serves no https endpoint; the documented allowlist
+    admits exactly that one http source_url."""
+    e = make_entry(id="scdb", source_url="http://scdb.wustl.edu/data.php")
+    assert validate_entry(e) == []
