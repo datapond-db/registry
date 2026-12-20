@@ -92,6 +92,8 @@ def normalize_manifest(manifest: dict) -> dict:
     if "repo" not in m and "hf_repo" in m:
         m["repo"] = m["hf_repo"]
     verified = m.get("verified") or {}
+    if "revision" in m and "revision" in verified and m["revision"] != verified["revision"]:
+        raise ManifestError("manifest revision conflicts with verified.revision")
     if "revision" not in m:
         if "revision" in verified:
             m["revision"] = verified["revision"]
@@ -107,6 +109,8 @@ def normalize_manifest(manifest: dict) -> dict:
         as_dict = {}
         for f in files:
             name = _require(f, "name", "files[]")
+            if name in as_dict:
+                raise ManifestError(f"duplicate manifest file {name!r}")
             as_dict[name] = {
                 "sha256": f.get("sha256"),
                 "bytes": f.get("bytes"),
@@ -155,28 +159,39 @@ def build_entry(entry: dict, manifest: dict, updated: str) -> dict:
     attach_file = _require(manifest, "attach_file", "")
     if attach_file not in files:
         raise ManifestError(f"attach_file {attach_file!r} not present in manifest files")
-    att = files[attach_file]
-    for k in ("sha256", "bytes"):
-        _require(att, k, f"files[{attach_file!r}]")
-    if not isinstance(att["bytes"], int) or att["bytes"] <= 0:
-        raise ManifestError(f"files[{attach_file!r}].bytes must be a positive int")
+    def validate_file(name):
+        record = files[name]
+        if not isinstance(record, dict):
+            raise ManifestError(f"files[{name!r}] must be an object")
+        digest = _require(record, "sha256", f"files[{name!r}]")
+        if not isinstance(digest, str) or re.fullmatch(r"[0-9a-f]{64}", digest) is None:
+            raise ManifestError(f"files[{name!r}].sha256 must be 64 lowercase hex characters")
+        size = _require(record, "bytes", f"files[{name!r}]")
+        if type(size) is not int or size <= 0:
+            raise ManifestError(f"files[{name!r}].bytes must be a positive int")
+        return record
+
+    att = validate_file(attach_file)
     attach_url = _pinned_url(repo_id, revision, attach_file, att.get("url"))
 
     dictionary_url = None
     dictionary_file = manifest.get("dictionary_file")
+    if dictionary_file is None and entry.get("dictionary_url"):
+        raise ManifestError("dictionary_file is required to advance an entry with a dictionary")
     if dictionary_file is not None:
         if dictionary_file not in files:
             raise ManifestError(f"dictionary_file {dictionary_file!r} not present in manifest files")
-        dictionary_url = _pinned_url(
-            repo_id, revision, dictionary_file, files[dictionary_file].get("url")
-        )
+        dictionary = validate_file(dictionary_file)
+        dictionary_url = _pinned_url(repo_id, revision, dictionary_file, dictionary.get("url"))
 
     schema = _require(manifest, "schema", "")
     rows = _require(schema, "rows", "schema")
     tables = _require(schema, "tables", "schema")
     size_bytes = _require(schema, "size_bytes", "schema")
-    if not isinstance(size_bytes, int) or size_bytes <= 0:
+    if type(size_bytes) is not int or size_bytes <= 0:
         raise ManifestError(f"schema.size_bytes must be a positive int, got {size_bytes!r}")
+    if size_bytes != att["bytes"]:
+        raise ManifestError("schema.size_bytes must equal the attach file's byte size")
 
     coverage = _require(manifest, "coverage", "")
     data_date_range = _require(coverage, "data_date_range", "coverage")
