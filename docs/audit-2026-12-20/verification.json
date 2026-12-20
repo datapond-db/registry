@@ -1,0 +1,495 @@
+{
+  "baseline_registry_commit": "2aa3501010c45eae52c4385f01e70a02537bd1e6",
+  "method": "Anonymous remote DuckDB attach; actual COUNT(*) per substantive base table; technical underscore tables excluded",
+  "results": [
+    {
+      "id": "cbp",
+      "actual_rows": 51345742,
+      "actual_tables": 8,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:48.582522+00:00",
+      "error": null
+    },
+    {
+      "id": "clinicaltrials",
+      "actual_rows": 59949300,
+      "actual_tables": 48,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:13.101897+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-directory",
+      "actual_rows": 56628,
+      "actual_tables": 1,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:50.595277+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-fees-2026",
+      "actual_rows": 144797,
+      "actual_tables": 21,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:54.152947+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-fees-2027",
+      "actual_rows": 36244,
+      "actual_tables": 6,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:57.968585+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-geography",
+      "actual_rows": 453689,
+      "actual_tables": 11,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:35.187626+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-jurisdiction",
+      "actual_rows": 6124,
+      "actual_tables": 17,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:42:00.236500+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-market",
+      "actual_rows": 58202,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:52.429299+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-program",
+      "actual_rows": 28798,
+      "actual_tables": 493,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:42:02.334667+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-referrers",
+      "actual_rows": 4192271,
+      "actual_tables": 11,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:41.648024+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-supplier-services",
+      "actual_rows": 5982724,
+      "actual_tables": 11,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:47.135936+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-dmepos-suppliers",
+      "actual_rows": 784738,
+      "actual_tables": 11,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:37.826985+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-medicare",
+      "actual_rows": 132947347,
+      "actual_tables": 3,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:18.491391+00:00",
+      "error": null
+    },
+    {
+      "id": "cms-stars",
+      "actual_rows": 67665,
+      "actual_tables": 5,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:22.667367+00:00",
+      "error": null
+    },
+    {
+      "id": "cook-sao",
+      "actual_rows": 3171690,
+      "actual_tables": 5,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:58.843868+00:00",
+      "error": null
+    },
+    {
+      "id": "courtlistener",
+      "actual_rows": 2277934,
+      "actual_tables": 20,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:12.685916+00:00",
+      "error": null
+    },
+    {
+      "id": "dol-visas",
+      "actual_rows": 8987531,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:29.251995+00:00",
+      "error": null
+    },
+    {
+      "id": "eoir",
+      "actual_rows": 175777707,
+      "actual_tables": 97,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:39:56.022757+00:00",
+      "error": null
+    },
+    {
+      "id": "fars",
+      "actual_rows": 190798,
+      "actual_tables": 4,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:20.080957+00:00",
+      "error": null
+    },
+    {
+      "id": "fda-orangebook",
+      "actual_rows": 74479,
+      "actual_tables": 3,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:42:12.211601+00:00",
+      "error": null
+    },
+    {
+      "id": "fec",
+      "actual_rows": 360160461,
+      "actual_tables": 10,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:06.284534+00:00",
+      "error": null
+    },
+    {
+      "id": "fjc-judges",
+      "actual_rows": 38055,
+      "actual_tables": 6,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:01.274607+00:00",
+      "error": null
+    },
+    {
+      "id": "fjc",
+      "actual_rows": 21264437,
+      "actual_tables": 3,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:44.402705+00:00",
+      "error": null
+    },
+    {
+      "id": "ice-287g",
+      "actual_rows": 5792,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:24.629010+00:00",
+      "error": null
+    },
+    {
+      "id": "ice-detention-management",
+      "actual_rows": 58810,
+      "actual_tables": 22,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:28.699664+00:00",
+      "error": null
+    },
+    {
+      "id": "ice-reference",
+      "actual_rows": 4413,
+      "actual_tables": 4,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:26.574634+00:00",
+      "error": null
+    },
+    {
+      "id": "ice",
+      "actual_rows": 23568538,
+      "actual_tables": 6,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:00.063561+00:00",
+      "error": null
+    },
+    {
+      "id": "ipeds-db",
+      "actual_rows": 27889094,
+      "actual_tables": 25,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:31.854743+00:00",
+      "error": null
+    },
+    {
+      "id": "medicaid-enrollment",
+      "actual_rows": 11366,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:33.375805+00:00",
+      "error": null
+    },
+    {
+      "id": "onet",
+      "actual_rows": 468883,
+      "actual_tables": 12,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:16.171977+00:00",
+      "error": null
+    },
+    {
+      "id": "open-policing",
+      "actual_rows": 230002705,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:06.333854+00:00",
+      "error": null
+    },
+    {
+      "id": "openpayments",
+      "actual_rows": 172450995,
+      "actual_tables": 6,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:24.714463+00:00",
+      "error": null
+    },
+    {
+      "id": "qcew",
+      "actual_rows": 3096467,
+      "actual_tables": 6,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:18.036246+00:00",
+      "error": null
+    },
+    {
+      "id": "sahie",
+      "actual_rows": 406007,
+      "actual_tables": 3,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:22.857398+00:00",
+      "error": null
+    },
+    {
+      "id": "scdb",
+      "actual_rows": 677452,
+      "actual_tables": 9,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:03.216186+00:00",
+      "error": null
+    },
+    {
+      "id": "uscis",
+      "actual_rows": 11206545,
+      "actual_tables": 2,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:41:31.138323+00:00",
+      "error": null
+    },
+    {
+      "id": "ussc",
+      "actual_rows": 13962089,
+      "actual_tables": 9,
+      "counts_match_registry": true,
+      "duckdb": "1.5.5",
+      "checked_utc": "2026-12-20T20:40:53.037563+00:00",
+      "error": null
+    }
+  ],
+  "fjc_manifest_correction": {
+    "old_revision": "fd0685209cdaa68bfa811591a58ed516f4936ace",
+    "new_revision": "f0053d8a7f54d1f9d60f377de717390a20e2bd5a",
+    "verification": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "fjc.duckdb": "lfs-sha256"
+    },
+    "database_rebuilt": false
+  },
+  "python": {
+    "checked_utc": "2026-12-20T20:48:45.346616+00:00",
+    "datapond": "0.1.8",
+    "duckdb": "2.0.1",
+    "origin": "fresh uv environment resolved from PyPI, no local package source",
+    "results": [
+      {
+        "id": "eoir",
+        "table": "appeal2",
+        "rows": 1294454,
+        "passed": true
+      },
+      {
+        "id": "fjc",
+        "table": "appellate",
+        "rows": 2427156,
+        "passed": true
+      },
+      {
+        "id": "fjc-judges",
+        "table": "education",
+        "rows": 8204,
+        "passed": true
+      },
+      {
+        "id": "ice-reference",
+        "table": "aor",
+        "rows": 26,
+        "passed": true
+      },
+      {
+        "id": "cms-stars",
+        "table": "contracts",
+        "rows": 735,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-directory",
+        "table": "supplier_directory",
+        "rows": 56628,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-fees-2027",
+        "table": "fees_dme27_a_cb7261731f1e_1",
+        "rows": 617,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-jurisdiction",
+        "table": "jurisdiction_0cb424af7323_1",
+        "rows": 338,
+        "passed": true
+      },
+      {
+        "id": "medicaid-enrollment",
+        "table": "enrollment",
+        "rows": 11322,
+        "passed": true
+      },
+      {
+        "id": "onet",
+        "table": "content_model_reference",
+        "rows": 3006,
+        "passed": true
+      },
+      {
+        "id": "fda-orangebook",
+        "table": "exclusivity",
+        "rows": 2480,
+        "passed": true
+      }
+    ]
+  },
+  "r": {
+    "checked_utc": "2026-12-20 20:49:43 UTC",
+    "datapond": "0.1.1",
+    "duckdb": "1.5.5",
+    "results": [
+      {
+        "id": "eoir",
+        "table": "appeal2",
+        "rows": 1294454,
+        "passed": true
+      },
+      {
+        "id": "fjc",
+        "table": "appellate",
+        "rows": 2427156,
+        "passed": true
+      },
+      {
+        "id": "fjc-judges",
+        "table": "education",
+        "rows": 8204,
+        "passed": true
+      },
+      {
+        "id": "ice-reference",
+        "table": "aor",
+        "rows": 26,
+        "passed": true
+      },
+      {
+        "id": "cms-stars",
+        "table": "contracts",
+        "rows": 735,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-directory",
+        "table": "supplier_directory",
+        "rows": 56628,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-fees-2027",
+        "table": "fees_dme27_a_cb7261731f1e_1",
+        "rows": 617,
+        "passed": true
+      },
+      {
+        "id": "cms-dmepos-jurisdiction",
+        "table": "jurisdiction_0cb424af7323_1",
+        "rows": 338,
+        "passed": true
+      },
+      {
+        "id": "medicaid-enrollment",
+        "table": "enrollment",
+        "rows": 11322,
+        "passed": true
+      },
+      {
+        "id": "onet",
+        "table": "content_model_reference",
+        "rows": 3006,
+        "passed": true
+      },
+      {
+        "id": "fda-orangebook",
+        "table": "exclusivity",
+        "rows": 2480,
+        "passed": true
+      }
+    ]
+  }
+}
