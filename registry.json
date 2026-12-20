@@ -3,6 +3,7 @@
     {
       "id": "eoir",
       "name": "EOIR Immigration Court Database",
+      "category": "Immigration & Border Enforcement",
       "description": "Public EOIR FOIA immigration court records through the September 2026 snapshot: cases, proceedings, hearings, decisions and related records. Includes 97 substantive source tables and one technical schema table.",
       "rows": 174560256,
       "tables": 98,
@@ -24,6 +25,7 @@
     {
       "id": "ice",
       "name": "ICE Enforcement Database",
+      "category": "Immigration & Border Enforcement",
       "description": "Event and decision records of ICE arrests, detainers, detention facility segments, removals, encounters and RCA decisions. Anonymized identifiers support linkage within the same source release, not across releases",
       "rows": 23568538,
       "tables": 6,
@@ -44,6 +46,7 @@
     {
       "id": "fec",
       "name": "FEC Campaign Finance Database",
+      "category": "Campaign Finance & Elections",
       "description": "Federal campaign-finance filings across election cycles 2004-2026: candidate and committee records, reported contribution transactions, expenditures and independent spending. Frozen November 9, 2026 snapshot; inclusion rules, amendments and source anomalies are documented.",
       "rows": 360160461,
       "tables": 10,
@@ -65,6 +68,7 @@
     {
       "id": "clinicaltrials",
       "name": "ClinicalTrials.gov Database",
+      "category": "Health & Medicine",
       "description": "ClinicalTrials.gov registered studies through the November 16, 2026 AACT snapshot: 611,764 studies and related design, eligibility, sponsor, facility and reported-results records. Includes documented corrections of two numeric fields to source-preserving text types.",
       "rows": 59949300,
       "tables": 48,
@@ -86,6 +90,7 @@
     {
       "id": "cms-medicare",
       "name": "CMS Medicare Physician & Other Supplier Database",
+      "category": "Health & Medicine",
       "description": "Published Medicare Part B provider-year and provider-service summaries: billing, payments, services and beneficiaries by NPI and HCPCS code (CY2013-CY2024). Suppressed service cells mean service-table sums are not total Medicare spending.",
       "rows": 132947347,
       "tables": 3,
@@ -106,6 +111,7 @@
     {
       "id": "openpayments",
       "name": "CMS Open Payments (Sunshine Act) Database",
+      "category": "Health & Medicine",
       "description": "Every disclosed industry payment to physicians, non-physician practitioners, and teaching hospitals: general/research/ownership payments with manufacturer, recipient NPI, amount, and nature, PY2013-2025",
       "rows": 172450995,
       "tables": 6,
@@ -126,6 +132,7 @@
     {
       "id": "dol-visas",
       "name": "DOL H-1B & PERM Labor Certification Database",
+      "category": "Immigration & Border Enforcement",
       "description": "DOL OFLC H-1B/H-1B1/E-3 Labor Condition Applications and PERM permanent labor certifications, FY2015-FY2026 Q4; four disjoint FY2026 LCA quarters and cumulative PERM Q4.",
       "rows": 8987531,
       "tables": 2,
@@ -147,6 +154,7 @@
     {
       "id": "ipeds-db",
       "name": "IPEDS Database",
+      "category": "Education",
       "description": "Institution-level U.S. higher-education data through available 2025 files, including the 2024 Cost survey components. All 496 historical partitions and both Cost inputs rechecked November 16, 2026; existing harmonization limits documented.",
       "rows": 27889094,
       "tables": 25,
@@ -168,6 +176,7 @@
     {
       "id": "fjc",
       "name": "FJC Integrated Database (Federal Courts)",
+      "category": "Courts, Crime & Policing",
       "description": "Federal court source records: civil matters (statistical year 1988 onward), criminal defendants (FY1970 onward) and appeals (1971 onward), from the Federal Judicial Center Integrated Database. Reopened or transferred matters can repeat docket keys; record counts are not unique-case counts.",
       "rows": 21119023,
       "tables": 3,
@@ -188,6 +197,7 @@
     {
       "id": "cbp",
       "name": "CBP Border Enforcement Database",
+      "category": "Immigration & Border Enforcement",
       "description": "Individual-level Customs and Border Protection records from Deportation Data Project FOIA releases: Border Patrol apprehensions (FY2008-Dec 2025) and apprehensions with place of birth (FY2000-FY2022), encounters, port-of-entry inadmissibility events (CY2014-Jan 2026), Title 42 expulsions, CBP One appointments",
       "rows": 51345742,
       "tables": 8,
@@ -208,6 +218,7 @@
     {
       "id": "ussc",
       "name": "U.S. Sentencing Commission Offender Datafiles",
+      "category": "Courts, Crime & Policing",
       "description": "Every federal defendant sentenced FY2002-FY2025 from the U.S. Sentencing Commission's individual offender datafiles: demographics, offense, guideline range, sentence imposed and departures, with the 22,000-variable fixed-width record reshaped into a sentences table plus long tables per count of conviction, guideline computation, drug type and departure reason",
       "rows": 13962089,
       "tables": 9,
@@ -228,6 +239,7 @@
     {
       "id": "cook-sao",
       "name": "Cook County State's Attorney Felony Cases",
+      "category": "Courts, Crime & Policing",
       "description": "Every felony case received by the Cook County (Chicago) State's Attorney's Office 2011 through 2024-12-30 (the series is closed), charge by charge: intake and felony review, initiation with statute/class/bond, dispositions with judge and court, sentences, and diversion referrals",
       "rows": 3171690,
       "tables": 5,
@@ -248,6 +260,7 @@
     {
       "id": "fjc-judges",
       "name": "Federal Judges Biographical Directory (FJC)",
+      "category": "Courts, Crime & Policing",
       "description": "Article III judges from 1789 through the November 26, 2026 FJC snapshot: biographies, appointments, education and career records. Judge and appointment counts differ; chief-judge service retains year-only precision.",
       "rows": 37832,
       "tables": 6,
@@ -269,6 +282,7 @@
     {
       "id": "scdb",
       "name": "Supreme Court Database (SCDB)",
+      "category": "Courts, Crime & Policing",
       "description": "Every U.S. Supreme Court decision 1791-present from the Supreme Court Database (Washington University): case-level and justice-level rows with dates, citations, parties, issue, decision direction, disposition, votes and opinions, plus the full code book as a table",
       "rows": 677452,
       "tables": 9,
@@ -289,6 +303,7 @@
     {
       "id": "open-policing",
       "name": "Stanford Open Policing Project",
+      "category": "Courts, Crime & Policing",
       "description": "Every standardized police stop released by the Stanford Open Policing Project: 35 state patrols and 53 city or county departments, roughly 2000-2020, in one table with the project's standardized columns typed (date, time, place, subject race/sex/age, outcome, search, contraband, vehicle) plus each location's raw source columns, and a locations table with observed and stated coverage",
       "rows": 230002705,
       "tables": 2,
@@ -309,6 +324,7 @@
     {
       "id": "courtlistener",
       "name": "CourtListener Judges, Disclosures and Oral Arguments",
+      "category": "Courts, Crime & Policing",
       "description": "September 30, 2026 CourtListener snapshot: 16,191 judge-database people, 51,291 positions, 3,361 courts, 32,336 financial disclosure reports (1987-2022), and 103,710 oral-argument records including source speech-to-text transcripts; judges join the FJC directory on fjc_id",
       "rows": 2277934,
       "tables": 20,
@@ -329,6 +345,7 @@
     {
       "id": "onet",
       "name": "O*NET 31.0 Occupations, Skills and Work Context",
+      "category": "Labor & Economy",
       "description": "Versioned O*NET 31.0 subset: occupation titles, essential and transferable skill ratings, work-context means and category percentages, uncertainty flags and dictionaries. One release snapshot; not an annual panel.",
       "rows": 468857,
       "tables": 12,
@@ -349,6 +366,7 @@
     {
       "id": "qcew",
       "name": "QCEW 2025 Annual Employment and Wages",
+      "category": "Labor & Economy",
       "description": "Complete 2025 annual QCEW employment, establishment and wage records, exact source flags, version-matched dictionaries and a disclosure-aware view. Nested geographies/industries/ownership totals require explicit filtering.",
       "rows": 3096467,
       "tables": 6,
@@ -369,6 +387,7 @@
     {
       "id": "fars",
       "name": "FARS 2024 National Annual Report File",
+      "category": "Transportation Safety",
       "description": "NHTSA fatal crashes, vehicles and people in the pinned 2024 national ARF; preserved missing codes, observed dictionaries and crash summaries that prevent join inflation. Fatal crashes only; no exposure denominator.",
       "rows": 190798,
       "tables": 4,
@@ -389,6 +408,7 @@
     {
       "id": "sahie",
       "name": "Census Health Insurance Estimates",
+      "category": "Health & Medicine",
       "description": "Model-based 2024 state and county insurance coverage, demographic and income categories, and published 90% margins of error",
       "rows": 406007,
       "tables": 3,
@@ -409,6 +429,7 @@
     {
       "id": "ice-287g",
       "name": "ICE 287(g) agreements and agencies",
+      "category": "Immigration & Border Enforcement",
       "description": "Agreement history and agency references for immigration-enforcement partnerships; overlapping agreements, interval-bounded removal dates and missing geography retained",
       "rows": 5792,
       "tables": 2,
@@ -430,6 +451,7 @@
     {
       "id": "ice-reference",
       "name": "ICE facility, office and jurisdiction references",
+      "category": "Immigration & Border Enforcement",
       "description": "Facilities, multi-agency offices, ERO areas and county assignments; NAD83 geometry and source HQ placeholders retained",
       "rows": 4410,
       "tables": 4,
@@ -451,6 +473,7 @@
     {
       "id": "ice-detention-management",
       "name": "ICE detention-management statistics",
+      "category": "Immigration & Border Enforcement",
       "description": "22 detention and alternatives-to-detention aggregate tables; mixed snapshot/latest-cell units, YTD and stock measures must not be summed across dates",
       "rows": 58810,
       "tables": 22,
@@ -472,6 +495,7 @@
     {
       "id": "uscis",
       "name": "USCIS DACA and TPS application records",
+      "category": "Immigration & Border Enforcement",
       "description": "Application records, not unique people or current beneficiaries; source duplicate flags, mixed copied/reconstructed DACA form type and system-specific missingness retained",
       "rows": 11206545,
       "tables": 2,
@@ -493,6 +517,7 @@
     {
       "id": "medicaid-enrollment",
       "name": "CMS Medicaid and CHIP enrollment",
+      "category": "Health & Medicine",
       "description": "State/month/report-type enrollment and administrative indicators; preliminary and updated reports remain separate, with footnotes and the July-September 2013 baseline average retained.",
       "rows": 11264,
       "tables": 2,
@@ -514,6 +539,7 @@
     {
       "id": "cms-dmepos-geography",
       "name": "CMS DMEPOS Geography and Service, CY2014\u20132024",
+      "category": "Health & Medicine",
       "description": "Complete public Original Medicare FFS DMEPOS geography/HCPCS/rental summaries for CY2014\u20132024; 11 annual source tables. National and referring-provider-state rows overlap. Preserves suppressed blanks; excludes supplier/referrer NPI detail and other DMEPOS families.",
       "source": "Centers for Medicare & Medicaid Services",
       "source_url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-geography-and-service",
@@ -535,6 +561,7 @@
     {
       "id": "cms-dmepos-suppliers",
       "name": "CMS DMEPOS Supplier Summary",
+      "category": "Health & Medicine",
       "description": "Complete Original Medicare FFS supplier summary files CY2014\u20132024; 784,738 source rows in 11 annual tables. Preserves suppression and per-edition schemas; excludes Medicare Advantage.",
       "rows": 784738,
       "tables": 11,
@@ -556,6 +583,7 @@
     {
       "id": "cms-dmepos-referrers",
       "name": "CMS DMEPOS Referring Provider Summary",
+      "category": "Health & Medicine",
       "description": "Complete Original Medicare FFS referring provider summary files CY2014\u20132024; 4,192,271 source rows in 11 annual tables. Preserves suppression and per-edition schemas; excludes Medicare Advantage.",
       "rows": 4192271,
       "tables": 11,
@@ -577,6 +605,7 @@
     {
       "id": "cms-dmepos-supplier-services",
       "name": "CMS DMEPOS Supplier and Service Detail",
+      "category": "Health & Medicine",
       "description": "Complete Original Medicare FFS supplier and service detail files CY2014\u20132024; 5,982,724 source rows in 11 annual tables. Preserves suppression and per-edition schemas; excludes Medicare Advantage.",
       "rows": 5982724,
       "tables": 11,
@@ -598,6 +627,7 @@
     {
       "id": "cms-dmepos-directory",
       "name": "CMS DMEPOS Supplier Directory",
+      "category": "Health & Medicine",
       "description": "Complete current CMS Medical Equipment Suppliers CSV snapshot retrieved 2026-11-29; 56,755 public business records. No historical directory claim.",
       "rows": 56755,
       "tables": 1,
@@ -619,6 +649,7 @@
     {
       "id": "cms-dmepos-market",
       "name": "CMS DMEPOS Market Saturation and Utilization",
+      "category": "Health & Medicine",
       "description": "Complete exact Durable Medical Equipment category from the current official State/County and CBSA distributions, released 2025-12-01 and revised 2026-06. 58,202 DME records in two tables. CBSA has annual periods 2015\u20132025; State/County has source-specific annual and overlapping rolling periods 2020\u20132025.",
       "rows": 58202,
       "tables": 2,
@@ -640,6 +671,7 @@
     {
       "id": "cms-dmepos-fees-2026",
       "name": "CMS DMEPOS Fee Schedules 2026",
+      "category": "Health & Medicine",
       "description": "Complete recognized CSV products in all four official 2026 quarterly archives: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP lists, and January PEN rates. 2026 only; no earlier-year completeness claim.",
       "rows": 144797,
       "tables": 21,
@@ -661,6 +693,7 @@
     {
       "id": "cms-dmepos-jurisdiction",
       "name": "CMS DMEPOS Jurisdiction Lists",
+      "category": "Health & Medicine",
       "description": "Complete CSV and tab-delimited products in the official DMEPOS jurisdiction-list ZIPs linked by the CMS Information Center, covering its listed editions from 2022 through July 2026. Source edition boundaries are retained; not a claim that every calendar quarter is available.",
       "rows": 5732,
       "tables": 16,
@@ -682,6 +715,7 @@
     {
       "id": "cms-dmepos-program",
       "name": "CMS DMEPOS Competitive-Bidding Monitoring and Codebooks",
+      "category": "Health & Medicine",
       "description": "Complete recognized CSV monitoring products and ICD9/ICD10 access-group codebooks from all 36 inventoried official CMS downloads, including distinct nested archived editions. Byte-identical archived CSVs are recorded as aliases, not duplicate tables. This is monitoring data, not a complete competitive-bidding award/payment history.",
       "rows": 28798,
       "tables": 493,
