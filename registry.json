@@ -778,6 +778,28 @@
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/cms-dmepos-program.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/cms-dmepos-program.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-program-database/resolve/b2cd50049580e976cd5647153577f547a764939d/DICTIONARY.md"
+    },
+    {
+      "id": "fda-orangebook",
+      "name": "FDA Orange Book (2026_11 edition)",
+      "category": "Health & Medicine",
+      "description": "FDA Approved Drug Products with Therapeutic Equivalence Evaluations (Orange Book) bulk data, 2026_11 edition: 49,166 products, 22,833 patent listings and 2,480 exclusivity records, parsed losslessly from the official data files with source duplicates and leading-zero identifiers preserved and verbatim date text alongside parsed dates.",
+      "rows": 74479,
+      "tables": 3,
+      "size_gb": 0.004,
+      "source": "U.S. Food and Drug Administration",
+      "source_url": "https://www.fda.gov/drugs/drug-approvals-and-databases/orange-book-data-files",
+      "github": "https://github.com/ian-nason/fda-orangebook-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/fda-orangebook-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/fda-orangebook-database/resolve/62f29dfba73f990b9ab2774b8ba9cd3407652d9b/fda-orangebook.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/fda-orangebook-database/resolve/62f29dfba73f990b9ab2774b8ba9cd3407652d9b/fda-orangebook.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/fda-orangebook-database/resolve/62f29dfba73f990b9ab2774b8ba9cd3407652d9b/DICTIONARY.md",
+      "data_date_range": "2026_11 Orange Book edition (FDA Last-Modified 2026-12-11)",
+      "last_rebuilt": "2026-12-20",
+      "update_frequency": "Monthly FDA editions",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. government work)",
+      "updated": "2026-12-20"
     }
   ]
 }
