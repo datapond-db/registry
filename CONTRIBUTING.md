@@ -121,7 +121,26 @@ After uploading, verify the file is accessible by constructing the direct URL:
 https://huggingface.co/datasets/YOUR_USER/your-dataset-name/resolve/main/your-db.duckdb
 ```
 
-This URL becomes the `attach_url` in your registry entry.
+That `/resolve/main/` URL is fine for your own smoke tests, but it is **not**
+what goes in the registry.
+
+#### Release URLs are immutable
+
+Registry `attach_url`, `download_url` and Hugging Face `dictionary_url` values
+must pin the exact release commit:
+
+```
+https://huggingface.co/datasets/YOUR_USER/your-dataset-name/resolve/<40-hex-revision>/your-db.duckdb
+```
+
+Get the revision after uploading with
+`huggingface_hub.HfApi().dataset_info("YOUR_USER/your-dataset-name").sha`.
+`/resolve/main/` is mutable -- the file it serves changes whenever the repo
+does, so documented row counts and coverage silently stop matching the bytes
+users fetch. CI (`scripts/validate_registry.py`) rejects `/resolve/main/`
+URLs; its `RESOLVE_MAIN_ALLOWLIST` is empty and stays empty. GitHub
+`dictionary_url` links should likewise pin a commit
+(`.../blob/<commit>/DICTIONARY.md`) when the dictionary must match a release.
 
 ### 4. Documentation
 
@@ -165,6 +184,7 @@ Add your database to the `databases` array in `registry.json`:
 {
   "id": "your-db-id",
   "name": "Your Database Name",
+  "category": "Health & Medicine",
   "description": "Brief description of what the database contains",
   "rows": 50000000,
   "tables": 12,
@@ -173,8 +193,9 @@ Add your database to the `databases` array in `registry.json`:
   "source_url": "https://source-agency.gov/data",
   "github": "https://github.com/your-user/your-repo",
   "huggingface": "https://huggingface.co/datasets/your-user/your-dataset",
-  "attach_url": "https://huggingface.co/datasets/your-user/your-dataset/resolve/main/your-db.duckdb",
-  "dictionary_url": "https://github.com/your-user/your-repo/blob/main/DICTIONARY.md",
+  "attach_url": "https://huggingface.co/datasets/your-user/your-dataset/resolve/<40-hex-revision>/your-db.duckdb",
+  "download_url": "https://huggingface.co/datasets/your-user/your-dataset/resolve/<40-hex-revision>/your-db.duckdb",
+  "dictionary_url": "https://huggingface.co/datasets/your-user/your-dataset/resolve/<40-hex-revision>/DICTIONARY.md",
   "data_date_range": "2009-2026",
   "last_rebuilt": "2026-01-15",
   "update_frequency": "Quarterly",
@@ -184,11 +205,77 @@ Add your database to the `databases` array in `registry.json`:
 }
 ```
 
-Notes:
+### Metadata conventions
 
-- `id` is what users type into `datapond.connect("...")`. Keep it short and lowercase. If it contains a hyphen, SQL that references the database must double-quote it (`"your-db-id".table`).
+- `id` is what users type into `datapond.connect("...")`. Keep it short and lowercase (`[a-z0-9-]`). If it contains a hyphen, SQL that references the database must double-quote it (`"your-db-id".table`).
+- `category` groups the entry on the website; reuse an existing category where one fits.
 - `rows` is the sum over data tables only; `tables` counts data tables only (exclude `_metadata` and `_columns`).
-- `data_date_range` should reflect the data actually in the file, not the source's nominal coverage.
+- `attach_url` is **required**: the revision-pinned `.duckdb` URL that remote attach uses.
+- `download_url` is **optional**: both released clients fall back to `attach_url` when it is absent (datapond-python `src/datapond/download.py` lines 50 and 175, `db.get("download_url") or db.get("attach_url")`; datapond-r `R/download.R` lines 283 and 295, `db$download_url %||% db$attach_url`). Set it only when the local-download artifact should differ from the attach artifact; otherwise it may simply repeat `attach_url` or be omitted.
+- `data_date_range`, `last_rebuilt` and `updated` are honest freshness labels: `data_date_range` reflects the data actually in the file, not the source's nominal coverage; `last_rebuilt` is when the published artifact was built; `updated` is when the registry entry last changed. Dates are ISO (`YYYY-MM-DD`) and never in the future. If a source is stale or a series is closed, say so in `update_frequency`/`description` rather than implying freshness.
+- All counts, sizes, dates and URLs in an entry must describe the **same release**. Never hand-edit counts for one release while URLs still point at another; update the whole entry from a release manifest (below).
+
+### Product types
+
+Registry entries are **native DuckDB catalog products**: a single attachable
+`.duckdb` file with `_metadata` and `_columns` tables, served by the clients
+via `attach_url`. That is the only product type `registry.json` lists.
+Standalone CSV/SQLite packages (flat-file releases that are not attachable
+DuckDB catalogs) are not registry entries; they live in their own Hugging Face
+repositories with their own documentation and must not be added here unless a
+conforming `.duckdb` catalog product is built for them.
+
+### Provenance and release manifests
+
+Every release should be reproducible from two records kept in the database's
+GitHub repo:
+
+- a **source manifest**: the exact source files used (URLs, retrieval dates,
+  sizes/checksums where the source provides them), so the build consumes a
+  frozen, named source edition rather than "whatever the agency serves today";
+- a **build/release manifest** (produced by `datapond-build`): the built
+  artifact's HF repo, immutable `revision`, per-file `sha256`/size/URL, build
+  commit/command/environment, schema totals (`tables`, `rows`, `size_bytes`)
+  and coverage (`data_date_range`, `last_rebuilt`).
+
+Registry maintainers update an entry from that manifest in one atomic step:
+
+```bash
+python scripts/update_registry.py --manifest release-manifest.json --dry-run  # inspect the diff
+python scripts/update_registry.py --manifest release-manifest.json           # write
+python scripts/validate_registry.py                                          # same checks CI runs
+```
+
+The updater validates the proposed entry and the whole registry and refuses to
+write on any failure, so counts, dates and release URLs always move together.
+
+### Source rights evidence
+
+"Public data" is a requirement, not an assumption. Record source-specific
+rights evidence in the database's GitHub repo: the license or terms page URL,
+what it permits (copying/redistribution), the date you checked it, and any
+third-party content caveats (e.g. AMA CPT descriptions inside CMS files,
+non-commercial terms like SCDB's CC BY-NC). The registry `license` field must
+match that evidence, including caveats.
+
+### Acceptance gates
+
+A registry change for a new or refreshed release is accepted when all of these
+hold (link evidence in the PR):
+
+1. **Exact source manifest** -- the build consumed named, frozen source files.
+2. **Reproducible build** -- the build script in the GitHub repo runs end to
+   end and produces the released artifact.
+3. **Schema/row checks** -- `_metadata` row counts sum to the registry `rows`;
+   `tables` matches; coverage dates match the data.
+4. **Released client checks** -- the entry works through the released Python
+   and R clients (connect/attach, describe, download), not just raw DuckDB.
+5. **Anonymous access verification** -- the pinned `attach_url` (and
+   `download_url`/HF `dictionary_url`) answer an unauthenticated ranged
+   request with HTTP 206 (e.g. `curl -s -o /dev/null -w '%{http_code}' -r 0-15 <url>`).
+6. **Honest freshness labels** -- `data_date_range`, `last_rebuilt`,
+   `updated` and `update_frequency` describe the actual release.
+7. **CI green** -- `scripts/validate_registry.py` and the unit tests pass.
 
 ## Validation checklist
 
