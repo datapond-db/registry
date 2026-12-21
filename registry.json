@@ -1020,6 +1020,28 @@
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. government work); cite NCES CCD",
       "updated": "2026-12-21"
+    },
+    {
+      "id": "epa-echo",
+      "name": "EPA ECHO facility compliance snapshot (2026-12-20)",
+      "category": "Environment",
+      "description": "One weekly EPA ECHO Exporter snapshot (built 2026-12-20): 3,249,932 regulated facilities with all 133 Exporter columns typed from EPA's own dictionary, plus 4,552,269 explicit FRS program-interest links and 3,334,282 NAICS/SIC classification rows. Lossless (snapshot_id, source_row) key validated bit-for-bit against the source files; facilities are linked to program records only through explicit FRS links, never by name. Windowed compliance measures (5-year inspections, 12-quarter noncompliance), not a lifetime event ledger.",
+      "rows": 11136616,
+      "tables": 4,
+      "size_gb": 0.889,
+      "source": "U.S. Environmental Protection Agency, ECHO",
+      "source_url": "https://echo.epa.gov/tools/data-downloads",
+      "github": "https://github.com/ian-nason/epa-echo",
+      "huggingface": "https://huggingface.co/datasets/Nason/epa-echo-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/epa-echo-database/resolve/22933df545423dc2140c32c0320d8131a5a0976d/epa_echo.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/epa-echo-database/resolve/22933df545423dc2140c32c0320d8131a5a0976d/epa_echo.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/epa-echo-database/resolve/22933df545423dc2140c32c0320d8131a5a0976d/DICTIONARY.md",
+      "data_date_range": "ECHO weekly build 2026-12-20 (programs extracted on differing dates; 5-year/12-quarter compliance windows)",
+      "last_rebuilt": "2026-12-21",
+      "update_frequency": "Weekly EPA builds (tools/check_source.py; no scheduler installed)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. government work)",
+      "updated": "2026-12-21"
     }
   ]
 }
