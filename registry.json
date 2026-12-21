@@ -998,6 +998,28 @@
       "maintainer": "Ian Nason",
       "license": "U.S. public domain (CDC work)",
       "updated": "2026-12-21"
+    },
+    {
+      "id": "nces-ccd",
+      "name": "NCES CCD Public Schools (SY 2025-26 Final 1a)",
+      "category": "Education",
+      "description": "NCES Common Core of Data SY 2025-26 Final 1a public K-12 files: school directory (102,124 schools, all 65 fields, closed schools kept), school membership in compact long form (11,162,072 rows keeping every supplied grade x race/ethnicity x sex x TOTAL_INDICATOR dimension), school teacher FTE (100,162 rows, fractional), and district directory (19,724 LEAs, all 58 fields), with validated Education-Unit-Total and by-grade views, a guarded student/teacher ratio, and TOTAL_INDICATOR/DMS_FLAG domain tables. Full parse reconciled exactly against the official companion controls. CCD NCESSCH/LEAID are K-12 identifiers, not IPEDS UNITIDs.",
+      "rows": 11384096,
+      "tables": 6,
+      "size_gb": 0.099,
+      "source": "U.S. Department of Education, National Center for Education Statistics",
+      "source_url": "https://nces.ed.gov/ccd/files.asp",
+      "github": "https://github.com/ian-nason/nces-ccd-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/nces-ccd-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/nces-ccd-database/resolve/1275d30d38f98e8b9c1f7662715482b9b9b9d91a/nces_ccd.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/nces-ccd-database/resolve/1275d30d38f98e8b9c1f7662715482b9b9b9d91a/nces_ccd.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/nces-ccd-database/resolve/1275d30d38f98e8b9c1f7662715482b9b9b9d91a/DICTIONARY.md",
+      "data_date_range": "School year 2025-26 (Final 1a, data as of 2026-07-29)",
+      "last_rebuilt": "2026-12-21",
+      "update_frequency": "CCD nonfiscal releases ~twice a year; check-source quarterly and on announced releases",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. government work); cite NCES CCD",
+      "updated": "2026-12-21"
     }
   ]
 }
