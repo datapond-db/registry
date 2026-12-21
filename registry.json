@@ -956,6 +956,27 @@
       "license": "Public domain (OpenFEMA terms & acknowledgment)",
       "updated": "2026-12-21",
       "download_url": "https://huggingface.co/datasets/Nason/fema-disasters-database/resolve/d4568235b07478f57a255e790473834d5e9550f3/fema_disasters.duckdb"
+    },
+    {
+      "id": "cms-ma-partd-enrollment",
+      "name": "CMS MA and Part D Monthly Enrollment (November 2026)",
+      "category": "Health & Medicine",
+      "description": "CMS Monthly Enrollment by Plan and by Contract, November 2026 snapshot: 7,610 plan and 971 contract records with typed enrollment counts, explicit suppression/missing flags, and a documented plan-to-contract join view. Single-month snapshot, not a historical series; small counts suppressed by CMS",
+      "rows": 8581,
+      "tables": 2,
+      "size_gb": 0.002,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-advantagepart-d-contract-and-enrollment-data",
+      "github": "https://github.com/ian-nason/cms-ma-partd-enrollment-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-ma-partd-enrollment-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-ma-partd-enrollment-database/resolve/5ceaa9faa1a64934c594c2ffef52b45400ddce55/cms-ma-partd-enrollment-2026-11-pinned-replay-rc2.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-ma-partd-enrollment-database/resolve/5ceaa9faa1a64934c594c2ffef52b45400ddce55/DICTIONARY.md",
+      "data_date_range": "2026-11",
+      "last_rebuilt": "2026-12-05",
+      "update_frequency": "One-month snapshot of a monthly CMS source; no refresh scheduled",
+      "maintainer": "Ian Nason",
+      "license": "CMS public aggregate data; attribution to CMS required; scoped rights review 2026-12-05 (see NOTICES.md); no CMS endorsement implied",
+      "updated": "2026-12-21"
     }
   ]
 }
