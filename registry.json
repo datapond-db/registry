@@ -977,6 +977,27 @@
       "maintainer": "Ian Nason",
       "license": "CMS public aggregate data; attribution to CMS required; scoped rights review 2026-12-05 (see NOTICES.md); no CMS endorsement implied",
       "updated": "2026-12-21"
+    },
+    {
+      "id": "cdc-places",
+      "name": "CDC PLACES Health Estimates",
+      "category": "Health & Medicine",
+      "description": "Model-based county and census-tract prevalence for 40 health measures (December 2025 release), with 95% CIs, suppressions, per-measure coverage gaps (incl. the KY/PA 2023-BRFSS omission) and CDC measure definitions",
+      "rows": 3363346,
+      "tables": 6,
+      "size_gb": 0.143,
+      "source": "CDC PLACES (BRFSS small-area estimates)",
+      "source_url": "https://www.cdc.gov/places/",
+      "github": "https://github.com/ian-nason/cdc-places",
+      "huggingface": "https://huggingface.co/datasets/Nason/cdc-places-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/cdc_places.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cdc-places-database/resolve/1623b66c316f9a87a4ee8c4515beb958ad31f705/DICTIONARY.md",
+      "data_date_range": "BRFSS 2022-2023 (December 2025 release)",
+      "last_rebuilt": "2026-12-21",
+      "update_frequency": "Annual PLACES release; manual pinned snapshots",
+      "maintainer": "Ian Nason",
+      "license": "U.S. public domain (CDC work)",
+      "updated": "2026-12-21"
     }
   ]
 }
