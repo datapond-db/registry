@@ -39,7 +39,12 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from registry_validation import REV_RE, validate_entry, validate_registry  # noqa: E402
+from registry_validation import (  # noqa: E402
+    REV_RE,
+    TECHNICAL_TABLE_PREFIX,
+    validate_entry,
+    validate_registry,
+)
 
 DEFAULT_REGISTRY = Path(__file__).resolve().parent.parent / "registry.json"
 
@@ -192,6 +197,33 @@ def build_entry(entry: dict, manifest: dict, updated: str) -> dict:
         raise ManifestError(f"schema.size_bytes must be a positive int, got {size_bytes!r}")
     if size_bytes != att["bytes"]:
         raise ManifestError("schema.size_bytes must equal the attach file's byte size")
+
+    # Registry `tables`/`rows` count substantive tables only. When the
+    # manifest enumerates its tables, refuse counts inflated by technical
+    # relations (_metadata/_columns-style, "_"-prefixed) or inconsistent with
+    # the enumeration (the dol-h2b entry once said 7 tables where 5 were
+    # substantive). datapond-build >= 0.1.6 excludes them at manifest time.
+    table_rows = schema.get("table_rows")
+    if isinstance(table_rows, dict) and table_rows:
+        technical = sorted(str(n) for n in table_rows
+                           if str(n).startswith(TECHNICAL_TABLE_PREFIX))
+        if technical:
+            raise ManifestError(
+                f"manifest schema.table_rows includes technical relations {technical}; "
+                "tables/rows must count substantive tables only — rebuild the manifest "
+                "with datapond-build >= 0.1.6"
+            )
+        if tables != len(table_rows):
+            raise ManifestError(
+                f"manifest schema.tables ({tables!r}) does not equal the "
+                f"{len(table_rows)} substantive tables in schema.table_rows"
+            )
+        values = list(table_rows.values())
+        if all(type(v) is int for v in values) and rows != sum(values):
+            raise ManifestError(
+                f"manifest schema.rows ({rows!r}) does not equal the sum of "
+                f"substantive schema.table_rows ({sum(values)})"
+            )
 
     coverage = _require(manifest, "coverage", "")
     data_date_range = _require(coverage, "data_date_range", "coverage")

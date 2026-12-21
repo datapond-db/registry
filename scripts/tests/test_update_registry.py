@@ -4,12 +4,14 @@ Deterministic, no network: everything runs against fixture registries and
 fixture manifests in tmp_path.
 """
 import copy
+import datetime
 import json
 
 import pytest
 
+import registry_validation as rv
 import update_registry as up
-from registry_validation import validate_entry, validate_registry
+from registry_validation import effective_today, validate_entry, validate_registry
 
 REV = "a" * 40
 REPO = "Nason/example-database"
@@ -397,3 +399,75 @@ def test_null_build_dictionary_cannot_keep_previous_release(tmp_path, fixture_re
     m["files"] = [m["files"][0]]
     m["verified"]["urls"].pop("DICTIONARY.md")
     assert refused(tmp_path, fixture_registry, m) != 0
+
+
+# ---------------------------------------------------------------------------
+# UTC/local midnight boundary: a build finishing after UTC midnight must not
+# read as a "future" date, and no release gets backdated to pass validation.
+
+
+def test_effective_today_takes_utc_when_utc_is_ahead_of_local():
+    # 23:30 in UTC-5 on Dec 20: in UTC it is already Dec 21.
+    now = datetime.datetime(2026, 12, 20, 23, 30,
+                            tzinfo=datetime.timezone(datetime.timedelta(hours=-5)))
+    assert effective_today(now) == datetime.date(2026, 12, 21)
+
+
+def test_effective_today_takes_local_when_local_is_ahead_of_utc():
+    # 00:30 in UTC+13 on Dec 21: in UTC it is still Dec 20.
+    now = datetime.datetime(2026, 12, 21, 0, 30,
+                            tzinfo=datetime.timezone(datetime.timedelta(hours=13)))
+    assert effective_today(now) == datetime.date(2026, 12, 21)
+
+
+def test_utc_dated_build_validates_at_the_midnight_boundary():
+    """The repaired defect: a UTC last_rebuilt one day ahead of the local
+    calendar was rejected as "future" by the local-date clock. The effective
+    clock accepts it; a date beyond today in BOTH clocks still fails."""
+    now = datetime.datetime(2026, 12, 20, 23, 30,
+                            tzinfo=datetime.timezone(datetime.timedelta(hours=-5)))
+    entry = make_entry(last_rebuilt="2026-12-21", updated="2026-12-21")
+    assert validate_entry(entry, today=now.date()) != []          # old local-only clock
+    assert validate_entry(entry, today=effective_today(now)) == []
+    beyond = make_entry(last_rebuilt="2026-12-22")
+    assert validate_entry(beyond, today=effective_today(now)) != []
+
+
+def test_validate_entry_default_clock_is_effective_today(monkeypatch):
+    monkeypatch.setattr(rv, "effective_today", lambda: datetime.date(2026, 12, 21))
+    assert rv.validate_entry(make_entry(last_rebuilt="2026-12-21",
+                                        updated="2026-12-21")) == []
+    assert rv.validate_entry(make_entry(last_rebuilt="2026-12-22")) != []
+
+
+# ---------------------------------------------------------------------------
+# substantive vs technical table counting (the dol-h2b 7-vs-5 defect)
+
+
+def test_rejects_table_counts_that_include_technical_relations(tmp_path, fixture_registry, capsys):
+    m = make_build_manifest()
+    m["schema"] = {"tables": 5, "total_rows": 317,
+                   "table_rows": {"a": 100, "b": 100, "c": 50,
+                                  "_metadata": 7, "_columns": 60}}
+    assert refused(tmp_path, fixture_registry, m) != 0
+    err = capsys.readouterr().err
+    assert "technical relations" in err and "_metadata" in err
+
+
+def test_rejects_tables_count_disagreeing_with_enumeration(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    m["schema"]["tables"] = 7  # enumeration lists 3 substantive tables
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_rejects_rows_disagreeing_with_enumeration(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    m["schema"]["total_rows"] = 999  # a+b+c = 250
+    assert refused(tmp_path, fixture_registry, m) != 0
+
+
+def test_manifest_without_table_enumeration_still_accepted(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    del m["schema"]["table_rows"]
+    mpath = write_manifest(tmp_path, m)
+    assert run(fixture_registry, mpath, "--date", "2026-12-20") == 0
