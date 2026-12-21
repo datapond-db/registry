@@ -54,6 +54,27 @@ REV_RE = re.compile(r"^[0-9a-f]{40}$")
 ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]*$")
 YEAR_RE = re.compile(r"(19|20)\d{2}")
 
+# Technical relations carried inside the databases (the datapond dictionary
+# convention prefixes them with "_", e.g. _metadata/_columns). Registry
+# `tables`/`rows` count substantive tables only.
+TECHNICAL_TABLE_PREFIX = "_"
+
+
+def effective_today(now: datetime.datetime | None = None) -> datetime.date:
+    """The latest of today's calendar date in UTC and in the local zone.
+
+    Builds record UTC instants, so a build finishing after UTC midnight
+    carries a UTC calendar date one day ahead of a UTC- zone's local date
+    (and in a UTC+ zone the local date can be ahead of UTC). A date is only
+    "in the future" when it is beyond today in BOTH clocks; comparing against
+    max(utc, local) accepts dates <= today in either, and no release needs to
+    be backdated to pass validation.
+    """
+    # ``now`` is an aware instant whose tzinfo IS the local clock (tests pass
+    # fixed offsets); default: the current instant in the system local zone.
+    now = now if now is not None else datetime.datetime.now().astimezone()
+    return max(now.date(), now.astimezone(datetime.timezone.utc).date())
+
 
 def _is_https(url: str) -> bool:
     try:
@@ -109,8 +130,12 @@ def _check_date(entry_id: str, field: str, value, today: datetime.date, errors: 
 
 
 def validate_entry(entry: dict, today: datetime.date | None = None) -> list[str]:
-    """Return a list of error strings for one registry entry (empty = valid)."""
-    today = today or datetime.date.today()
+    """Return a list of error strings for one registry entry (empty = valid).
+
+    ``today`` defaults to :func:`effective_today` (max of UTC and local), so a
+    UTC-dated build finishing after local midnight is not a "future" date.
+    """
+    today = today or effective_today()
     errors: list[str] = []
     entry_id = entry.get("id", "<missing id>")
 
