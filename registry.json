@@ -1108,6 +1108,28 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS third-party code-description notices apply",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "hmda",
+      "name": "HMDA 2025 Snapshot (public national loan-level LAR)",
+      "category": "Housing & Mortgage Lending",
+      "description": "The 2025 public, privacy-modified national HMDA loan-level snapshot (frozen June 2, 2026): 13,543,606 loan/application records with every one of the 99 published LAR fields under their actual CSV header names plus a (release_id, source_row) key tied to the exact published bytes \u2014 HMDA publishes no loan ID and 26,401 groups of identical visible rows are proven to survive un-deduplicated. Includes the public transmittal sheet (4,782 institutions, exact total and per-LEI record-count reconciliation), the MSA/MD lookup, an official-documentation codebook with units and privacy notes, and county/lender outcome views with an explicit denial-rate denominator (actions 1+2+3 only) and stated suppression rule. Sentinels ('NA'/'Exempt') and privacy bins are preserved verbatim with typed *_num companions; FIPS leading zeros kept; income in thousands; amounts are $10k-bin midpoints. Descriptive disparities do not establish discrimination or causation.",
+      "rows": 13548943,
+      "tables": 5,
+      "size_gb": 1.205,
+      "source": "Federal Financial Institutions Examination Council (FFIEC) / Consumer Financial Protection Bureau (CFPB)",
+      "source_url": "https://ffiec.cfpb.gov/data-publication/snapshot-national-loan-level-dataset/2025",
+      "github": "https://github.com/ian-nason/hmda-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/hmda-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/hmda-database/resolve/39ddd908ad48422127c1f8f29527a49d80bcdcce/hmda.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/hmda-database/resolve/39ddd908ad48422127c1f8f29527a49d80bcdcce/hmda.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/hmda-database/resolve/39ddd908ad48422127c1f8f29527a49d80bcdcce/DICTIONARY.md",
+      "data_date_range": "Activity year 2025 (snapshot frozen 2026-06-02)",
+      "last_rebuilt": "2026-12-22",
+      "update_frequency": "Annual snapshot (~June); monthly corrected-bytes check-source; later resubmissions live in the dynamic dataset (separate edition)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. government work); cite FFIEC/CFPB HMDA Snapshot National Loan-Level Dataset, 2025",
+      "updated": "2026-12-22"
     }
   ]
 }
