@@ -1086,6 +1086,28 @@
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. Census Bureau public-use aggregates)",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "cms-dmepos-referrer-services",
+      "name": "CMS DMEPOS Referring Provider & Service Detail",
+      "category": "Health & Medicine",
+      "description": "Complete official CMS 'Medicare Durable Medical Equipment, Devices & Supplies - by Referring Provider and Service' public-use files for all 11 calendar years 2014-2024: 17,615,201 rows, one exact VARCHAR table per annual edition plus a UNION ALL BY NAME view, at the verified-unique grain referring NPI x HCPCS code x rental indicator. Counts of suppliers/beneficiaries/claims/services and average dollars per service (submitted, allowed, paid, standardized); CMS suppression (beneficiary counts 1-10) preserved as blank strings distinct from zeros and NULL. Source CSVs re-downloaded byte-identical (sha256 11/11) to the pinned 2026-11-29 inventory; gzipped sources and receipts published alongside. Original Medicare FFS aggregates; Medicare Advantage excluded; summaries precede detail suppression and need not reconcile with the companion referrers summary dataset.",
+      "rows": 17615201,
+      "tables": 11,
+      "size_gb": 1.13,
+      "source": "Centers for Medicare & Medicaid Services",
+      "source_url": "https://data.cms.gov/provider-summary-by-type-of-service/medicare-durable-medical-equipment-devices-supplies/medicare-durable-medical-equipment-devices-supplies-by-referring-provider-and-service",
+      "github": "https://github.com/ian-nason/cms-dmepos-referrer-services-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/cms-dmepos-referrer-services.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/cms-dmepos-referrer-services.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-referrer-services-database/resolve/7b0dfed2d43a5d91ff8feec7455920633d403be1/DICTIONARY.md",
+      "data_date_range": "CY2014-2024 (11 annual editions; no CY2013 or CY2025 detail file exists upstream)",
+      "last_rebuilt": "2026-12-22",
+      "update_frequency": "Annual check-source when CMS adds a CY edition (~18 months after year end); no scheduler",
+      "maintainer": "Ian Nason",
+      "license": "U.S. government works; CMS third-party code-description notices apply",
+      "updated": "2026-12-22"
     }
   ]
 }
