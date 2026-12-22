@@ -11,6 +11,13 @@ manifest_version, dataset_id, repo, revision = immutable HF commit oid, files
 schema {tables, rows, size_bytes}, coverage {data_date_range, last_rebuilt},
 rights). Extra keys are tolerated; only the fields named below are required.
 
+Registry rows/tables must come from the physical base-table inventory: the
+manifest schema has to carry both ``table_rows`` and a separate ``views`` list
+(datapond-build >= 0.1.7, manifest_version 2), the two must be disjoint, and
+rows/tables must equal the sum/count of ``table_rows``. A pre-0.1.7 manifest
+without the separate inventories is admitted only with
+``--allow-legacy-manifest``.
+
 The whole entry moves together: rows, tables, size_gb, attach_url,
 download_url and dictionary_url (all pinned to the manifest's immutable
 revision), data_date_range, last_rebuilt and updated are written in one
@@ -141,7 +148,70 @@ def normalize_manifest(manifest: dict) -> dict:
     return m
 
 
-def build_entry(entry: dict, manifest: dict, updated: str) -> dict:
+def check_base_table_inventory(schema: dict, *, allow_legacy: bool = False) -> None:
+    """Registry rows/tables must come from the base-table inventory, never views.
+
+    Requires the manifest schema to carry BOTH ``table_rows`` (the physical
+    base tables of the main schema, underscore-prefixed technical relations
+    excluded, an ordinary ``sources`` table included) and ``views`` (the
+    separate view inventory, possibly empty) — datapond-build >= 0.1.7
+    (manifest_version 2) writes both from the physical inventory. Rejects when
+    the two overlap or when ``rows``/``tables`` are not exactly the sum/count
+    of ``table_rows``: a self-consistent list that mixes views into the counts
+    (the census-cbp/nces-ccd manifests of 2026-12-21/22) must not pass.
+
+    ``allow_legacy`` admits a pre-0.1.7 manifest that lacks the separate
+    inventories, for the rare promotion of a historical release whose counts
+    are independently known to cover base tables only; the arithmetic checks
+    still run on whatever is present.
+    """
+    table_rows = schema.get("table_rows")
+    views = schema.get("views")
+    if table_rows is not None:
+        if not isinstance(table_rows, dict) or not all(
+                isinstance(k, str) and isinstance(v, int) and not isinstance(v, bool)
+                for k, v in table_rows.items()):
+            raise ManifestError("schema.table_rows must map table names to integer row counts")
+        technical = sorted(n for n in table_rows if n.startswith(TECHNICAL_TABLE_PREFIX))
+        if technical:
+            raise ManifestError(
+                f"manifest schema.table_rows includes technical relations {technical}; "
+                "tables/rows must count substantive base tables only — rebuild the "
+                "manifest with datapond-build >= 0.1.7"
+            )
+    if views is not None:
+        if not isinstance(views, list) or not all(isinstance(v, str) for v in views):
+            raise ManifestError("schema.views must be a list of view names")
+        overlap = sorted(set(views) & set(table_rows or {}))
+        if overlap:
+            raise ManifestError(
+                f"schema.views and schema.table_rows overlap ({', '.join(overlap)}): "
+                "a relation is either a base table or a view, never both"
+            )
+    if table_rows is None or views is None:
+        if not allow_legacy:
+            raise ManifestError(
+                "manifest schema must carry separate base-table and view inventories "
+                "(schema.table_rows and schema.views; datapond-build >= 0.1.7 writes both "
+                "from the physical inventory). Republish with a current datapond-build, or "
+                "pass --allow-legacy-manifest only for a historical release whose counts "
+                "are independently known to cover base tables only"
+            )
+    if table_rows is not None:
+        rows, tables = schema.get("rows"), schema.get("tables")
+        if tables != len(table_rows):
+            raise ManifestError(
+                f"schema.tables ({tables!r}) is not the number of base tables "
+                f"({len(table_rows)}): registry tables count base tables only"
+            )
+        if rows != sum(table_rows.values()):
+            raise ManifestError(
+                f"schema.rows ({rows!r}) is not the sum of the base-table row counts "
+                f"({sum(table_rows.values())}): registry rows sum base tables only"
+            )
+
+
+def build_entry(entry: dict, manifest: dict, updated: str, *, allow_legacy: bool = False) -> dict:
     """Return a new entry dict: `entry` with all release fields moved together.
 
     Preserves existing key order; a download_url key that did not exist before
@@ -192,38 +262,12 @@ def build_entry(entry: dict, manifest: dict, updated: str) -> dict:
     schema = _require(manifest, "schema", "")
     rows = _require(schema, "rows", "schema")
     tables = _require(schema, "tables", "schema")
+    check_base_table_inventory(schema, allow_legacy=allow_legacy)
     size_bytes = _require(schema, "size_bytes", "schema")
     if type(size_bytes) is not int or size_bytes <= 0:
         raise ManifestError(f"schema.size_bytes must be a positive int, got {size_bytes!r}")
     if size_bytes != att["bytes"]:
         raise ManifestError("schema.size_bytes must equal the attach file's byte size")
-
-    # Registry `tables`/`rows` count substantive tables only. When the
-    # manifest enumerates its tables, refuse counts inflated by technical
-    # relations (_metadata/_columns-style, "_"-prefixed) or inconsistent with
-    # the enumeration (the dol-h2b entry once said 7 tables where 5 were
-    # substantive). datapond-build >= 0.1.6 excludes them at manifest time.
-    table_rows = schema.get("table_rows")
-    if isinstance(table_rows, dict) and table_rows:
-        technical = sorted(str(n) for n in table_rows
-                           if str(n).startswith(TECHNICAL_TABLE_PREFIX))
-        if technical:
-            raise ManifestError(
-                f"manifest schema.table_rows includes technical relations {technical}; "
-                "tables/rows must count substantive tables only — rebuild the manifest "
-                "with datapond-build >= 0.1.6"
-            )
-        if tables != len(table_rows):
-            raise ManifestError(
-                f"manifest schema.tables ({tables!r}) does not equal the "
-                f"{len(table_rows)} substantive tables in schema.table_rows"
-            )
-        values = list(table_rows.values())
-        if all(type(v) is int for v in values) and rows != sum(values):
-            raise ManifestError(
-                f"manifest schema.rows ({rows!r}) does not equal the sum of "
-                f"substantive schema.table_rows ({sum(values)})"
-            )
 
     coverage = _require(manifest, "coverage", "")
     data_date_range = _require(coverage, "data_date_range", "coverage")
@@ -279,6 +323,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--date", default=None, help="value for 'updated' (default: today)")
     ap.add_argument("--dry-run", action="store_true",
                     help="print a unified diff of the entry; write nothing")
+    ap.add_argument("--allow-legacy-manifest", action="store_true",
+                    help="admit a pre-0.1.7 manifest without separate schema.table_rows/"
+                         "schema.views inventories (only for a historical release whose "
+                         "counts are independently known to cover base tables only)")
     a = ap.parse_args(argv)
 
     if a.db:
@@ -312,7 +360,7 @@ def main(argv: list[str] | None = None) -> int:
                 f"registry has {len(matches)} entries with id {dataset_id!r} (need exactly 1)"
             )
         old = matches[0]
-        new = build_entry(old, manifest, updated)
+        new = build_entry(old, manifest, updated, allow_legacy=a.allow_legacy_manifest)
     except ManifestError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1

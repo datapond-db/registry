@@ -52,22 +52,22 @@ Row totals sum stored data tables, which may have different units and overlappin
 |----------|------|--------|------|----------|--------------|--------|
 | [eoir](https://github.com/ian-nason/eoir-database) | 175,777,707 | 97 | 4.700 GiB | 1990-2026 | 2026-12-20 | DOJ Executive Office for Immigration Review |
 | [ice](https://github.com/ian-nason/ice-database) | 23,568,538 | 6 | 1.800 GiB | 2003-2026 | 2026-09-14 | Deportation Data Project (FOIA litigation) |
-| [fec](https://github.com/ian-nason/fec-database) | 360,160,461 | 10 | 21.157 GiB | 2004-2026 | 2026-11-09 | Federal Election Commission |
+| [fec](https://github.com/ian-nason/fec-database) | 364,357,436 | 10 | 20.200 GiB | 2004-2026 | 2026-12-20 | Federal Election Commission |
 | [clinicaltrials](https://github.com/ian-nason/clinicaltrials-database) | 59,949,300 | 48 | 5.867 GiB | 1999-2026 | 2026-11-16 | AACT / Clinical Trials Transformation Initiative |
 | [cms-medicare](https://github.com/ian-nason/cms-medicare-database) | 132,947,347 | 3 | 13.000 GiB | 2013-2024 | 2026-07-06 | Centers for Medicare & Medicaid Services |
 | [cms-stars](https://github.com/ian-nason/cms-stars-database) | 67,665 | 5 | 0.006 GiB | 2027 Star Ratings (Oct 2026 release; 2028 QBP) | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [openpayments](https://github.com/ian-nason/openpayments-database) | 172,450,995 | 6 | 17.500 GiB | 2013-2025 | 2026-07-07 | CMS Open Payments (openpaymentsdata.cms.gov) |
 | [dol-visas](https://github.com/ian-nason/dol-visas-database) | 8,987,531 | 2 | 3.659 GiB | FY2015-FY2026 | 2026-11-16 | DOL Office of Foreign Labor Certification disclosure files |
 | [ipeds-db](https://github.com/ian-nason/ipeds-database) | 27,889,094 | 25 | 2.224 GiB | 1997-2025 | 2026-11-16 | National Center for Education Statistics (NCES) |
-| [fjc](https://github.com/ian-nason/fjc-database) | 21,119,023 | 3 | 2.500 GiB | 1970-2026 | 2026-09-16 | Federal Judicial Center (Integrated Database) |
-| [cbp](https://github.com/ian-nason/cbp-database) | 51,345,742 | 8 | 1.600 GiB | 2000-2026 | 2026-09-15 | Deportation Data Project (CBP FOIA releases) |
+| [fjc](https://github.com/ian-nason/fjc-database) | 21,264,437 | 3 | 2.500 GiB | civil SY1988 through FY2026 (pending as of 2026-09-30); criminal defendants SY1970 through FY2026; appeals SY1971 through FY2026 (pending as of 2026-09-30) | 2026-12-20 | Federal Judicial Center (Integrated Database) |
+| [cbp](https://github.com/ian-nason/cbp-database) | 51,771,062 | 8 | 1.500 GiB | 2000..2026-10 | 2026-12-21 | Deportation Data Project (CBP FOIA releases) |
 | [ussc](https://github.com/ian-nason/ussc-database) | 13,962,089 | 9 | 0.700 GiB | FY2002-FY2025 | 2026-09-16 | U.S. Sentencing Commission |
 | [cook-sao](https://github.com/ian-nason/cook-sao-database) | 3,171,690 | 5 | 0.400 GiB | 2011-2024 | 2026-09-15 | Cook County State's Attorney's Office (county open-data portal) |
 | [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 38,055 | 6 | 0.003 GiB | 1789-2026 | 2026-12-20 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
 | [scdb](https://github.com/ian-nason/scdb-database) | 677,452 | 9 | 0.100 GiB | 1791-2026 | 2026-09-15 | The Supreme Court Database (Washington University in St. Louis) |
 | [open-policing](https://github.com/ian-nason/open-policing-database) | 230,002,705 | 2 | 8.100 GiB | 2000-2020 | 2026-09-16 | Stanford Open Policing Project |
 | [courtlistener](https://github.com/ian-nason/courtlistener-database) | 2,277,934 | 20 | 3.028 GiB | 2026-09-30 snapshot; disclosure reports 1987-2022; other tables vary | 2026-10-18 | Free Law Project (CourtListener bulk data) |
-| [onet](https://github.com/ian-nason/onet-database) | 468,857 | 12 | 0.011 GiB | 31.0 snapshot; rating update months 2005-12–2026-08 | 2026-10-18 | U.S. Department of Labor, Employment and Training Administration (O*NET) |
+| [onet](https://github.com/ian-nason/onet-database) | 468,883 | 12 | 0.011 GiB | 2005-12..2026-08 | 2026-12-20 | U.S. Department of Labor, Employment and Training Administration (O*NET) |
 | [qcew](https://github.com/ian-nason/qcew-database) | 3,096,467 | 6 | 0.182 GiB | 2025 annual; snapshot acquired 2026-10-18 | 2026-10-18 | U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages |
 | [fars](https://github.com/ian-nason/fars-database) | 190,798 | 4 | 0.025 GiB | 2024 Annual Report File; first release 2026-04-01 | 2026-10-18 | NHTSA National Center for Statistics and Analysis, Fatality Analysis Reporting System |
 | [sahie](https://github.com/ian-nason/sahie-database) | 406,007 | 3 | 0.013 GiB | 2024 | 2026-11-02 | U.S. Census Bureau SAHIE |
@@ -75,16 +75,33 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [ice-reference](https://github.com/ian-nason/ice-reference-database) | 4,413 | 4 | 0.024 GiB | Facility scope since Jan 2025 (ICE website listings through 2026-12-09); office lists Sep 2025; county boundaries 2024 | 2026-12-20 | Deportation Data Project (public records and FOIA) |
 | [ice-detention-management](https://github.com/ian-nason/ice-detention-management-database) | 58,810 | 22 | 0.010 GiB | Source file dates through 2026-07-20; pulls through July 2026 | 2026-11-03 | Deportation Data Project (public records and FOIA) |
 | [uscis](https://github.com/ian-nason/uscis-database) | 11,206,545 | 2 | 0.364 GiB | Receipt dates through 2026-02-11; earlier source date anomalies retained | 2026-11-03 | Deportation Data Project (public records and FOIA) |
-| [medicaid-enrollment](https://github.com/ian-nason/medicaid-enrollment-database) | 11,264 | 2 | 0.004 GiB | 2017-06 through 2026-07 monthly; Jul-Sep 2013 baseline average | 2026-11-03 | Centers for Medicare & Medicaid Services |
+| [medicaid-enrollment](https://github.com/ian-nason/medicaid-enrollment-database) | 11,366 | 2 | 0.004 GiB | 2017-06..2026-08 | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-geography](https://github.com/ian-nason/cms-dmepos-geography-database) | 453,689 | 11 | 0.026 GiB | CY2014–CY2024 only; frozen 2026-11-29 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-suppliers](https://github.com/ian-nason/cms-dmepos-suppliers-database) | 784,738 | 11 | 0.146 GiB | 2014–2024 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-referrers](https://github.com/ian-nason/cms-dmepos-referrers-database) | 4,192,271 | 11 | 0.582 GiB | 2014–2024 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-supplier-services](https://github.com/ian-nason/cms-dmepos-supplier-services-database) | 5,982,724 | 11 | 0.317 GiB | 2014–2024 | 2026-11-29 | Centers for Medicare & Medicaid Services |
-| [cms-dmepos-directory](https://github.com/ian-nason/cms-dmepos-directory-database) | 56,755 | 1 | 0.014 GiB | Snapshot 2026-11-29 | 2026-11-29 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-directory](https://github.com/ian-nason/cms-dmepos-directory-database) | 56,628 | 1 | 0.016 GiB | snapshot 2026-12-20 | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-market](https://github.com/ian-nason/cms-dmepos-market-database) | 58,202 | 2 | 0.009 GiB | CBSA 2015–2025; State/County 2020–2025 | 2026-11-29 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-fees-2026](https://github.com/ian-nason/cms-dmepos-fees-2026-database) | 144,797 | 21 | 0.032 GiB | January, April, July and October 2026 | 2026-11-29 | Centers for Medicare & Medicaid Services |
-| [cms-dmepos-jurisdiction](https://github.com/ian-nason/cms-dmepos-jurisdiction-database) | 5,732 | 16 | 0.007 GiB | Listed editions 2022–July 2026 | 2026-11-29 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-fees-2027](https://github.com/ian-nason/cms-dmepos-fees-2027-database) | 36,244 | 6 | 0.011 GiB | 2027-01..2027-01 | 2026-12-20 | Centers for Medicare & Medicaid Services |
+| [cms-dmepos-jurisdiction](https://github.com/ian-nason/cms-dmepos-jurisdiction-database) | 6,124 | 17 | 0.008 GiB | 2022-01..2026-10 | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [cms-dmepos-program](https://github.com/ian-nason/cms-dmepos-program-database) | 28,798 | 493 | 0.143 GiB | Source editions through June 2023 and June 2024; ICD9/10 codebooks | 2026-11-29 | Centers for Medicare & Medicaid Services |
+| [cms-pecos](https://github.com/ian-nason/cms-pecos-database) | 2,081,390 | 2 | 0.031 GiB | Snapshot 2026-12-11 (PECOS extract week 2026-11-29 to 2026-12-05) | 2026-12-20 | Centers for Medicare & Medicaid Services |
+| [fda-orangebook](https://github.com/ian-nason/fda-orangebook-database) | 74,479 | 3 | 0.004 GiB | 2026_11 Orange Book edition (FDA Last-Modified 2026-12-11) | 2026-12-20 | U.S. Food and Drug Administration |
+| [wpp](https://github.com/ian-nason/wpp-database) | 85,120 | 4 | 0.033 GiB | 1950-2101 | 2026-12-21 | United Nations, Department of Economic and Social Affairs, Population Division |
+| [wdi-slice](https://github.com/ian-nason/wdi-slice-database) | 52,937 | 3 | 0.004 GiB | 1960-2025 | 2026-12-21 | The World Bank, World Development Indicators (edition 2026-12-16) |
+| [census-pep](https://github.com/ian-nason/census-pep-database) | 89,865 | 8 | 0.009 GiB | Vintage 2025 (estimates 2020-04-01..2025-07-01) | 2026-12-20 | U.S. Census Bureau, Population Estimates Program |
+| [dol-h2b](https://github.com/ian-nason/h2b-database) | 164,456 | 3 | 0.004 GiB | FY2026 (H-2B disclosure, FY2026 Q4 edition) | 2026-12-21 | DOL Office of Foreign Labor Certification disclosure files |
+| [bea-county-economics](https://github.com/ian-nason/bea-county-economics) | 3,500,015 | 6 | 0.143 GiB | CAINC1 1969-2025; CAGDP1/CAGDP2 2001-2025 (BEA release 2026-12-02) | 2026-12-21 | U.S. Bureau of Economic Analysis, Regional Economic Accounts |
+| [fema-disasters](https://github.com/ian-nason/fema-disasters) | 146,720 | 6 | 0.016 GiB | 1953-2026 | 2026-12-21 | FEMA OpenFEMA API (Disaster Declarations Summaries v2) |
+| [cms-ma-partd-enrollment](https://github.com/ian-nason/cms-ma-partd-enrollment-database) | 8,581 | 2 | 0.002 GiB | 2026-11 | 2026-12-05 | Centers for Medicare & Medicaid Services |
+| [cdc-places](https://github.com/ian-nason/cdc-places) | 3,363,346 | 6 | 0.143 GiB | BRFSS 2022-2023 (December 2025 release) | 2026-12-21 | CDC PLACES (BRFSS small-area estimates) |
+| [nces-ccd](https://github.com/ian-nason/nces-ccd-database) | 11,384,106 | 7 | 0.099 GiB | School year 2025-26 (Final 1a, data as of 2026-07-29) | 2026-12-21 | U.S. Department of Education, National Center for Education Statistics |
+| [epa-echo](https://github.com/ian-nason/epa-echo) | 11,136,616 | 4 | 0.889 GiB | ECHO weekly build 2026-12-20 (programs extracted on differing dates; 5-year/12-quarter compliance windows) | 2026-12-21 | U.S. Environmental Protection Agency, ECHO |
+| [cms-dmepos-fees-history](https://github.com/ian-nason/cms-dmepos-fees-history-database) | 14,123,533 | 394 | 0.646 GiB | Listed editions 1998-2025 (grid); long-record files through 2026 | 2026-12-21 | Centers for Medicare & Medicaid Services |
+| [census-cbp](https://github.com/ian-nason/census-cbp-database) | 134,251,676 | 6 | 1.136 GiB | 2017..2023 | 2026-12-22 | U.S. Census Bureau, County Business Patterns |
+| [cms-dmepos-referrer-services](https://github.com/ian-nason/cms-dmepos-referrer-services-database) | 17,615,201 | 11 | 1.130 GiB | CY2014-2024 (11 annual editions; no CY2013 or CY2025 detail file exists upstream) | 2026-12-22 | Centers for Medicare & Medicaid Services |
+| [hmda](https://github.com/ian-nason/hmda-database) | 13,548,943 | 5 | 1.205 GiB | Activity year 2025 (snapshot frozen 2026-06-02) | 2026-12-22 | Federal Financial Institutions Examination Council (FFIEC) / Consumer Financial Protection Bureau (CFPB) |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 

@@ -82,7 +82,8 @@ def make_manifest(**over):
         "source": {"note": "extra keys are tolerated"},
         "build": {"commit": "e" * 40, "command": "make", "environment": "ci",
                   "built_at": "2026-12-01T00:00:00Z"},
-        "schema": {"tables": 3, "rows": 250, "size_bytes": 2 * 1024**3},
+        "schema": {"tables": 3, "rows": 250, "size_bytes": 2 * 1024**3,
+                   "table_rows": {"a": 100, "b": 100, "c": 50}, "views": []},
         "coverage": {"data_date_range": "2000-2026", "last_rebuilt": "2026-12-01"},
         "rights": {"license": "Public domain"},
     }
@@ -351,7 +352,8 @@ def make_build_manifest(verified=True):
         "sources": {"edition": "2026-12"},
         "build": {"git_commit": "e" * 40, "command": "python build.py",
                   "environment": "py3.12", "built_at": "2026-12-20T18:00:00Z"},
-        "schema": {"tables": 3, "total_rows": 250, "table_rows": {"a": 100, "b": 100, "c": 50}},
+        "schema": {"tables": 3, "total_rows": 250, "table_rows": {"a": 100, "b": 100, "c": 50},
+                   "views": []},
         "coverage": {"data_date_range": "2001-2026"},
         "rights": {"license": "other", "license_name": "public-domain", "license_link": None},
     }
@@ -466,8 +468,59 @@ def test_rejects_rows_disagreeing_with_enumeration(tmp_path, fixture_registry):
     assert refused(tmp_path, fixture_registry, m) != 0
 
 
-def test_manifest_without_table_enumeration_still_accepted(tmp_path, fixture_registry):
+def test_manifest_without_table_enumeration_is_refused(tmp_path, fixture_registry, capsys):
+    """Counts the updater cannot trace to a base-table inventory are refused:
+    a self-consistent tables/rows pair that silently mixed in views is exactly
+    what let the census-cbp and nces-ccd counts into the registry."""
     m = make_build_manifest()
     del m["schema"]["table_rows"]
+    assert refused(tmp_path, fixture_registry, m) != 0
+    assert "base-table and view inventories" in capsys.readouterr().err
+
+
+def test_manifest_without_view_inventory_is_refused(tmp_path, fixture_registry, capsys):
+    m = make_build_manifest()
+    del m["schema"]["views"]
+    assert refused(tmp_path, fixture_registry, m) != 0
+    assert "base-table and view inventories" in capsys.readouterr().err
+
+
+def test_allow_legacy_manifest_admits_pre_017_shape(tmp_path, fixture_registry):
+    """Backward compatibility is explicit, never silent: the historical shape
+    passes only with --allow-legacy-manifest."""
+    m = make_build_manifest()
+    del m["schema"]["table_rows"]
+    del m["schema"]["views"]
     mpath = write_manifest(tmp_path, m)
-    assert run(fixture_registry, mpath, "--date", "2026-12-20") == 0
+    assert run(fixture_registry, mpath, "--allow-legacy-manifest") == 0
+    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
+             if d["id"] == "example")
+    assert e["rows"] == 250 and e["tables"] == 3
+
+
+def test_rejects_view_counted_as_base_table(tmp_path, fixture_registry, capsys):
+    """census-cbp regression: the view must not appear in table_rows at all."""
+    m = make_build_manifest()
+    m["schema"]["table_rows"]["county_all_industries"] = 23090
+    m["schema"]["views"] = ["county_all_industries"]
+    m["schema"]["tables"] = 4
+    m["schema"]["total_rows"] = 250 + 23090
+    assert refused(tmp_path, fixture_registry, m) != 0
+    err = capsys.readouterr().err
+    assert "overlap" in err and "county_all_industries" in err
+
+
+def test_views_present_and_disjoint_pass(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    m["schema"]["views"] = ["summary_view", "by_year"]
+    mpath = write_manifest(tmp_path, m)
+    assert run(fixture_registry, mpath) == 0
+    e = next(d for d in json.loads(fixture_registry.read_text())["databases"]
+             if d["id"] == "example")
+    assert e["rows"] == 250 and e["tables"] == 3  # views never summed
+
+
+def test_rejects_non_list_views(tmp_path, fixture_registry):
+    m = make_build_manifest()
+    m["schema"]["views"] = {"v": 1}
+    assert refused(tmp_path, fixture_registry, m) != 0
