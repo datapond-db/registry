@@ -1064,6 +1064,28 @@
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party code-description notices apply",
       "updated": "2026-12-21"
+    },
+    {
+      "id": "census-cbp",
+      "name": "Census County Business Patterns (CBP) 2017-2023",
+      "category": "Labor & Economy",
+      "description": "Annual County Business Patterns: U.S. employer establishments, mid-March employment, first-quarter and annual payroll ($1,000s) and establishment counts by employment-size class, by detailed NAICS industry, at county/state/US level plus the separately published Puerto Rico & Island Areas components, reference years 2017-2023 at the source files' full grain. Employer establishments only (standard CBP industry exclusions); suppressed/not-available cells are NULL with status, never zero; noise-infusion flags preserved. Latest available year is 2023 (Census has announced no 2024 release date). Not Customs and Border Protection.",
+      "rows": 134274766,
+      "tables": 7,
+      "size_gb": 1.136,
+      "source": "U.S. Census Bureau, County Business Patterns",
+      "source_url": "https://www.census.gov/programs-surveys/cbp/data.html",
+      "github": "https://github.com/ian-nason/census-cbp-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/census-cbp-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/census-cbp-database/resolve/d00c32cc2e185d4d800207a0f123ad54ac8a417e/census_cbp.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/census-cbp-database/resolve/d00c32cc2e185d4d800207a0f123ad54ac8a417e/census_cbp.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/census-cbp-database/resolve/d00c32cc2e185d4d800207a0f123ad54ac8a417e/DICTIONARY.md",
+      "data_date_range": "2017..2023",
+      "last_rebuilt": "2026-12-22",
+      "update_frequency": "Annual source release (2024 delayed, no announced date); monthly manual check-source",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. Census Bureau public-use aggregates)",
+      "updated": "2026-12-22"
     }
   ]
 }
