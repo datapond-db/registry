@@ -103,6 +103,10 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-dmepos-referrer-services](https://github.com/ian-nason/cms-dmepos-referrer-services-database) | 17,615,201 | 11 | 1.130 GiB | CY2014-2024 (11 annual editions; no CY2013 or CY2025 detail file exists upstream) | 2026-12-22 | Centers for Medicare & Medicaid Services |
 | [hmda](https://github.com/ian-nason/hmda-database) | 13,548,943 | 5 | 1.205 GiB | Activity year 2025 (snapshot frozen 2026-06-02) | 2026-12-22 | Federal Financial Institutions Examination Council (FFIEC) / Consumer Financial Protection Bureau (CFPB) |
 | [hud-fmr](https://github.com/ian-nason/hud-fmr-database) | 2,038,677 | 12 | 0.122 GiB | FY2023-FY2027 | 2026-12-22 | U.S. Department of Housing and Urban Development, Office of Policy Development and Research |
+| [cms-medicare-geography](https://github.com/ian-nason/cms-medicare-geography) | 1,531,039 | 4 | 0.040 GiB | 2014-2024 (annual; 2014-2024 PUF edition published 2026-04) | 2026-12-22 | Centers for Medicare & Medicaid Services, Office of Enterprise Data and Analytics (OEDA) |
+| [cms-medicare-enrollment](https://github.com/ian-nason/cms-medicare-enrollment) | 4,233,684 | 4 | 0.188 GiB | 2013-01..2026-08 (monthly + annual-mean 'Year' rows; no 2026 'Year' row yet) | 2026-12-22 | Centers for Medicare & Medicaid Services, Office of Enterprise Data and Analytics (OEDA) |
+| [federal-election-returns](https://github.com/ian-nason/federal-election-returns-database) | 218,915 | 21 | 0.020 GiB | 2016-11-08..2024-11-05 | 2026-12-22 | Federal Election Commission; Clerk of the U.S. House of Representatives |
+| [cms-aco-performance](https://github.com/ian-nason/cms-aco-performance-database) | 1,429,031 | 53 | 0.070 GiB | 2013-01-01..2026-12-31 | 2026-12-22 | Centers for Medicare & Medicaid Services, Medicare Shared Savings Program |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
