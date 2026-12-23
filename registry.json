@@ -1240,6 +1240,28 @@
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. government work); cite CMS MSSP",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "wdi",
+      "name": "World Development Indicators (1960-2025)",
+      "category": "Global Development & Demographics",
+      "description": "The World Bank's World Development Indicators (WDI, API source 2), edition 2026-12-16, from the official bulk CSV release: the full 1,497-series catalog (definitions, units, topics, sources, per-series License Type), all 266 reporting entities (217 countries/economies + 49 aggregates, flagged via entities.is_aggregate, complete World Bank country metadata), cell-level footnotes (837,534), country-series and series-time notes. observations is the dense published grid for the 1,491 CC BY-4.0 series x 266 entities x 1960-2025 (26,175,996 cells; NULL = not reported, 0.0 = true zero; no absent series-entity pairs). The 6 'SIPRI terms and conditions' series (MS.MIL.*) are not redistributed: catalog rows remain with in_public_subset = false and the direct World Bank retrieval path. Views original_scope_2000_2024 and wdi_slice_scope reproduce the wdi-slice artifact's scopes, column-compatible, at the same edition. CC BY 4.0.",
+      "rows": 27022984,
+      "tables": 8,
+      "size_gb": 0.183,
+      "source": "The World Bank, World Development Indicators (edition 2026-12-16, bulk CSV generated 2026-12-18)",
+      "source_url": "https://datatopics.worldbank.org/world-development-indicators/",
+      "github": "https://github.com/ian-nason/wdi-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/wdi-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/wdi.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/wdi.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/DICTIONARY.md",
+      "data_date_range": "1960-2025",
+      "last_rebuilt": "2026-12-22",
+      "update_frequency": "World Bank WDI release cycle (several times a year)",
+      "maintainer": "Ian Nason",
+      "license": "CC BY 4.0 (World Bank WDI; attribution required: World Development Indicators, The World Bank; 6 SIPRI-licensed series excluded)",
+      "updated": "2026-12-22"
     }
   ]
 }
