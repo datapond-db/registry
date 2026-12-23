@@ -112,6 +112,9 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-hospital-payments](https://github.com/ian-nason/cms-hospital-payments-database) | 3,140,129 | 23 | 0.110 GiB | 2013-01-01..2024-12-31 | 2026-12-23 | Centers for Medicare & Medicaid Services (data.cms.gov Medicare Provider Utilization and Payment PUFs) |
 | [cms-drug-spending](https://github.com/ian-nason/cms-drug-spending-database) | 33,849 | 4 | 0.010 GiB | 2020-01-01..2024-12-31 | 2026-12-23 | Centers for Medicare & Medicaid Services (data.cms.gov drug spending dashboards) |
 | [census-acs5](https://github.com/ian-nason/census-acs5-database) | 21,011,981 | 6 | 0.240 GiB | 2020–2024 (5-year) | 2026-12-23 | U.S. Census Bureau, American Community Survey 2020-2024 5-year table-based Summary File |
+| [cms-partd-prescribers](https://github.com/ian-nason/cms-partd-prescribers-database) | 14,637,006 | 13 | 2.797 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
+| [cms-partd-geography-drug](https://github.com/ian-nason/cms-partd-geography-drug-database) | 1,351,221 | 13 | 0.058 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
+| [cms-partd-provider-drug](https://github.com/ian-nason/cms-partd-provider-drug-database) | 304,308,179 | 13 | 11.116 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
