@@ -107,6 +107,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-medicare-enrollment](https://github.com/ian-nason/cms-medicare-enrollment) | 4,233,684 | 4 | 0.188 GiB | 2013-01..2026-08 (monthly + annual-mean 'Year' rows; no 2026 'Year' row yet) | 2026-12-22 | Centers for Medicare & Medicaid Services, Office of Enterprise Data and Analytics (OEDA) |
 | [federal-election-returns](https://github.com/ian-nason/federal-election-returns-database) | 218,915 | 21 | 0.020 GiB | 2016-11-08..2024-11-05 | 2026-12-22 | Federal Election Commission; Clerk of the U.S. House of Representatives |
 | [cms-aco-performance](https://github.com/ian-nason/cms-aco-performance-database) | 1,429,031 | 53 | 0.070 GiB | 2013-01-01..2026-12-31 | 2026-12-22 | Centers for Medicare & Medicaid Services, Medicare Shared Savings Program |
+| [wdi](https://github.com/ian-nason/wdi-database) | 27,022,984 | 8 | 0.183 GiB | 1960-2025 | 2026-12-22 | The World Bank, World Development Indicators (edition 2026-12-16, bulk CSV generated 2026-12-18) |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
