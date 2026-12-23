@@ -1328,6 +1328,28 @@
       "maintainer": "Ian Nason",
       "license": "US government work (us-government-works, https://www.usa.gov/government-works)",
       "updated": "2026-12-23"
+    },
+    {
+      "id": "census-acs5",
+      "name": "Census ACS 5-Year Estimates (2020-2024)",
+      "category": "Demographics & Population",
+      "description": "Twelve Detailed Tables of the 2020-2024 American Community Survey 5-year estimates (table-based Summary File) as one DuckDB database: population, sex by age, race/ethnicity, education, poverty, median household and per-capita income, employment, tenure, median gross rent, rent burden and health-insurance coverage at four summary levels - US, 52 states incl. DC & Puerto Rico, 3,222 counties, 85,382 tracts (236 variables, one row per geography x variable). Every estimate carries its published 90% margin of error; ACS jam values are preserved as NULL + verbatim code + status, never zero; absent geographies are materialized with an explicit status. Includes a labeled full-detail view and a county profile view with documented derived indicators and ACS-handbook MOEs.",
+      "rows": 21011981,
+      "tables": 6,
+      "size_gb": 0.24,
+      "source": "U.S. Census Bureau, American Community Survey 2020-2024 5-year table-based Summary File",
+      "source_url": "https://www.census.gov/programs-surveys/acs/data/summary-file.html",
+      "github": "https://github.com/ian-nason/census-acs5-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/census-acs5-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/census-acs5-database/resolve/51ada103fd8ea080c18f02868df1f1b33d3f9f7c/census_acs5.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/census-acs5-database/resolve/51ada103fd8ea080c18f02868df1f1b33d3f9f7c/census_acs5.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/census-acs5-database/resolve/51ada103fd8ea080c18f02868df1f1b33d3f9f7c/DICTIONARY.md",
+      "data_date_range": "2020\u20132024 (5-year)",
+      "last_rebuilt": "2026-12-23",
+      "update_frequency": "Annual (ACS 5-year releases)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. Census Bureau); cite the American Community Survey",
+      "updated": "2026-12-23"
     }
   ]
 }
