@@ -102,6 +102,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [census-cbp](https://github.com/ian-nason/census-cbp-database) | 134,251,676 | 6 | 1.136 GiB | 2017..2023 | 2026-12-22 | U.S. Census Bureau, County Business Patterns |
 | [cms-dmepos-referrer-services](https://github.com/ian-nason/cms-dmepos-referrer-services-database) | 17,615,201 | 11 | 1.130 GiB | CY2014-2024 (11 annual editions; no CY2013 or CY2025 detail file exists upstream) | 2026-12-22 | Centers for Medicare & Medicaid Services |
 | [hmda](https://github.com/ian-nason/hmda-database) | 13,548,943 | 5 | 1.205 GiB | Activity year 2025 (snapshot frozen 2026-06-02) | 2026-12-22 | Federal Financial Institutions Examination Council (FFIEC) / Consumer Financial Protection Bureau (CFPB) |
+| [hud-fmr](https://github.com/ian-nason/hud-fmr-database) | 2,038,677 | 12 | 0.122 GiB | FY2023-FY2027 | 2026-12-22 | U.S. Department of Housing and Urban Development, Office of Policy Development and Research |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
