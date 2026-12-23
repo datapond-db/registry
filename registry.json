@@ -1130,6 +1130,28 @@
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. government work); cite FFIEC/CFPB HMDA Snapshot National Loan-Level Dataset, 2025",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "hud-fmr",
+      "name": "HUD Fair Market Rents (FY2023-FY2027)",
+      "category": "Housing & Mortgage Lending",
+      "description": "HUD Fair Market Rent schedules for FY2023-FY2027: county-level FMRs (bedrooms 0-4, monthly gross dollars) and ZIP-level Small Area FMRs with the published 90%/110% payment-standard columns, area membership at published granularity including New England town-level rows, and every published original/revised schedule as published. An effective-dated layer (effective_periods plus fmr_as_of/safmr_as_of table macros) resolves which schedule was in force in each HUD area, ZIP, or bedroom subset on any date, per the controlling Federal Register and HUD reevaluation notices; undocumented historical windows are kept explicitly and excluded from authoritative as-of results.",
+      "rows": 2038677,
+      "tables": 12,
+      "size_gb": 0.122,
+      "source": "U.S. Department of Housing and Urban Development, Office of Policy Development and Research",
+      "source_url": "https://www.huduser.gov/portal/datasets/fmr.html",
+      "github": "https://github.com/ian-nason/hud-fmr-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/hud-fmr-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/hud-fmr-database/resolve/badfbc1e55efa6b3dec558c39da276fae9591716/hud_fmr.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/hud-fmr-database/resolve/badfbc1e55efa6b3dec558c39da276fae9591716/hud_fmr.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/hud-fmr-database/resolve/badfbc1e55efa6b3dec558c39da276fae9591716/DICTIONARY.md",
+      "data_date_range": "FY2023-FY2027",
+      "last_rebuilt": "2026-12-22",
+      "update_frequency": "Annual (HUD FMR cycle, with revisions)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (U.S. government work); cite HUD PD&R",
+      "updated": "2026-12-22"
     }
   ]
 }
