@@ -60,7 +60,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [dol-visas](https://github.com/ian-nason/dol-visas-database) | 8,987,531 | 2 | 3.659 GiB | FY2015-FY2026 | 2026-11-16 | DOL Office of Foreign Labor Certification disclosure files |
 | [ipeds-db](https://github.com/ian-nason/ipeds-database) | 27,889,094 | 25 | 2.224 GiB | 1997-2025 | 2026-11-16 | National Center for Education Statistics (NCES) |
 | [fjc](https://github.com/ian-nason/fjc-database) | 21,264,437 | 3 | 2.500 GiB | civil SY1988 through FY2026 (pending as of 2026-09-30); criminal defendants SY1970 through FY2026; appeals SY1971 through FY2026 (pending as of 2026-09-30) | 2026-12-20 | Federal Judicial Center (Integrated Database) |
-| [cbp](https://github.com/ian-nason/cbp-database) | 51,771,062 | 8 | 1.500 GiB | 2000..2026-10 | 2026-12-21 | Deportation Data Project (CBP FOIA releases) |
+| [cbp](https://github.com/ian-nason/cbp-database) | 52,065,682 | 8 | 1.500 GiB | 2000..2026-10 | 2026-12-22 | Deportation Data Project (CBP FOIA releases) |
 | [ussc](https://github.com/ian-nason/ussc-database) | 13,962,089 | 9 | 0.700 GiB | FY2002-FY2025 | 2026-09-16 | U.S. Sentencing Commission |
 | [cook-sao](https://github.com/ian-nason/cook-sao-database) | 3,171,690 | 5 | 0.400 GiB | 2011-2024 | 2026-09-15 | Cook County State's Attorney's Office (county open-data portal) |
 | [fjc-judges](https://github.com/ian-nason/fjc-judges-database) | 38,055 | 6 | 0.003 GiB | 1789-2026 | 2026-12-20 | Federal Judicial Center (Biographical Directory of Article III Federal Judges) |
