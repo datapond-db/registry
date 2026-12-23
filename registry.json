@@ -680,7 +680,7 @@
       "tables": 2,
       "size_gb": 0.009,
       "source": "Centers for Medicare & Medicaid Services",
-      "source_url": "https://data.cms.gov/summary-statistics-on-provider-enrollment/medicare-provider-type-reports/market-saturation-utilization",
+      "source_url": "https://data.cms.gov/summary-statistics-on-use-and-payments/program-integrity-market-saturation-by-type-of-service/market-saturation-utilization-state-county",
       "github": "https://github.com/ian-nason/cms-dmepos-market-database",
       "huggingface": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database",
       "data_date_range": "CBSA 2015\u20132025; State/County 2020\u20132025",
@@ -688,7 +688,7 @@
       "update_frequency": "CMS source updates",
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS and third-party notices apply",
-      "updated": "2026-11-29",
+      "updated": "2026-12-23",
       "attach_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/cms-dmepos-market.duckdb",
       "download_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/cms-dmepos-market.duckdb",
       "dictionary_url": "https://huggingface.co/datasets/Nason/cms-dmepos-market-database/resolve/a18edba57acc5144ff19fbd35f96e40b376de83d/DICTIONARY.md"
@@ -1415,6 +1415,28 @@
       "update_frequency": "Annual (CMS MUP editions)",
       "maintainer": "Ian Nason",
       "license": "U.S. government works; CMS third-party notices apply (drug names from CMS's commercial-database NDC linkage, republished verbatim)",
+      "updated": "2026-12-23"
+    },
+    {
+      "id": "cms-hospital-finance",
+      "name": "CMS Hospital Finance: Provider Cost Reports & Medicare Inpatient Provider Totals",
+      "category": "Health & Medicine",
+      "description": "Hospital Provider Cost Report annual HCRIS worksheet extracts (FY2011-FY2024, 117 columns: fiscal period, beds/days/discharges, Worksheet S-10 uncompensated care, salaries, balance sheet, IPPS payment components and income statement) and Medicare Inpatient Hospitals by Provider totals (CY2013-CY2024), one exact VARCHAR table per edition. Cost reports keyed by report record number: a hospital can file several reports per year (short years, replacements) and all are preserved - FY2024 has 6,109 reports from 6,026 CCNs. A methodology_fields table maps all 117 cost-report columns to their HCRIS worksheet/line/column references from the pinned CMS data dictionary PDF; a sources table pins all 26 official files; union views add data_year. Blanks are empty worksheet cells or CMS suppression, never zero; negative filed values preserved; CCNs 6-character text. Care Compare quality measures are not included.",
+      "rows": 124949,
+      "tables": 28,
+      "size_gb": 0.071,
+      "source": "Centers for Medicare & Medicaid Services (data.cms.gov: HCRIS Hospital Provider Cost Report; Medicare Inpatient Hospitals by Provider PUF)",
+      "source_url": "https://data.cms.gov/provider-compliance/cost-reports/hospital-provider-cost-report",
+      "github": "https://github.com/ian-nason/cms-hospital-finance-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/cms-hospital-finance-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-hospital-finance-database/resolve/8fac3ac4fec07e9ff20bd51e7f3caa16d770fcc2/cms-hospital-finance.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-hospital-finance-database/resolve/8fac3ac4fec07e9ff20bd51e7f3caa16d770fcc2/cms-hospital-finance.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-hospital-finance-database/resolve/8fac3ac4fec07e9ff20bd51e7f3caa16d770fcc2/DICTIONARY.md",
+      "data_date_range": "2011-01-01..2024-12-31",
+      "last_rebuilt": "2026-12-23",
+      "update_frequency": "Annual (CMS refreshes cost report editions each fall; inpatient provider PUF each spring)",
+      "maintainer": "Ian Nason",
+      "license": "US government work (us-government-works, https://www.usa.gov/government-works)",
       "updated": "2026-12-23"
     }
   ]
