@@ -1262,6 +1262,28 @@
       "maintainer": "Ian Nason",
       "license": "CC BY 4.0 (World Bank WDI; attribution required: World Development Indicators, The World Bank; 6 SIPRI-licensed series excluded)",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "oflc-wages",
+      "name": "OFLC Prevailing Wage Schedules",
+      "category": "Labor & Economy",
+      "description": "DOL Office of Foreign Labor Certification prevailing-wage schedule library: all six wage-year vintages July 2021-June 2022 through July 2026-June 2027 from flag.dol.gov, verbatim. The ALC (all-industries) and EDC (ACWIA educational/research) schedule families are kept separate per vintage, with lossless source-row keys and round-trip-proven decimal wages in source units; vintage-versioned wage-area geography (county/town composition), OES/SOC occupation lists, O*NET-SOC, ACWIA, education and job-zone crosswalks, and a sources provenance table. GeoLvl is a geography indicator, not a wage level; the H-2 average is not an H-1B/PERM level; High Wage and Annual Wage labels preserved; the 2025-26 vintage is the August 1, 2025 revision.",
+      "rows": 4662905,
+      "tables": 10,
+      "size_gb": 0.1316,
+      "source": "DOL Office of Foreign Labor Certification wage library (flag.dol.gov)",
+      "source_url": "https://flag.dol.gov/wage-data/wage-data-downloads",
+      "github": "https://github.com/ian-nason/oflc-wages-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/oflc-wages-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/oflc-wages-database/resolve/606d2a010ad026868d003cd4bbc2f450aadaff5e/oflc_wages.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/oflc-wages-database/resolve/606d2a010ad026868d003cd4bbc2f450aadaff5e/oflc_wages.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/oflc-wages-database/resolve/606d2a010ad026868d003cd4bbc2f450aadaff5e/DICTIONARY.md",
+      "data_date_range": "Wage years 2021-07-01 to 2027-06-30",
+      "last_rebuilt": "2026-12-23",
+      "update_frequency": "Annual (new vintage each July 1; mid-year revisions, e.g. 2025-08-01, carried as editions)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (US government work)",
+      "updated": "2026-12-23"
     }
   ]
 }

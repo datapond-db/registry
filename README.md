@@ -108,6 +108,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [federal-election-returns](https://github.com/ian-nason/federal-election-returns-database) | 218,915 | 21 | 0.020 GiB | 2016-11-08..2024-11-05 | 2026-12-22 | Federal Election Commission; Clerk of the U.S. House of Representatives |
 | [cms-aco-performance](https://github.com/ian-nason/cms-aco-performance-database) | 1,429,031 | 53 | 0.070 GiB | 2013-01-01..2026-12-31 | 2026-12-22 | Centers for Medicare & Medicaid Services, Medicare Shared Savings Program |
 | [wdi](https://github.com/ian-nason/wdi-database) | 27,022,984 | 8 | 0.183 GiB | 1960-2025 | 2026-12-22 | The World Bank, World Development Indicators (edition 2026-12-16, bulk CSV generated 2026-12-18) |
+| [oflc-wages](https://github.com/ian-nason/oflc-wages-database) | 4,662,905 | 10 | 0.132 GiB | Wage years 2021-07-01 to 2027-06-30 | 2026-12-23 | DOL Office of Foreign Labor Certification wage library (flag.dol.gov) |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
