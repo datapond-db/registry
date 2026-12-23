@@ -1165,15 +1165,15 @@
       "source_url": "https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-geographic-comparisons/medicare-geographic-variation-by-national-state-county",
       "github": "https://github.com/ian-nason/cms-medicare-geography",
       "huggingface": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/b77ca87527c1edda271c05c62f24f555c05eb1f1/cms_medicare_geography.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/b77ca87527c1edda271c05c62f24f555c05eb1f1/cms_medicare_geography.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/b77ca87527c1edda271c05c62f24f555c05eb1f1/DICTIONARY.md",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/bbebfbdd21c2d66da67293be1b76077cb625fa04/cms_medicare_geography.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/bbebfbdd21c2d66da67293be1b76077cb625fa04/cms_medicare_geography.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-medicare-geography-database/resolve/bbebfbdd21c2d66da67293be1b76077cb625fa04/DICTIONARY.md",
       "data_date_range": "2014-2024 (annual; 2014-2024 PUF edition published 2026-04)",
       "last_rebuilt": "2026-12-22",
       "update_frequency": "Annual edition (whole-file replacement); check-source via portal row stats + byte pins, no scheduler installed",
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. government work); cite CMS OEDA, Medicare Geographic Variation - by National, State & County",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "id": "cms-medicare-enrollment",
@@ -1187,15 +1187,15 @@
       "source_url": "https://data.cms.gov/summary-statistics-on-beneficiary-enrollment/medicare-and-medicaid-reports/medicare-monthly-enrollment",
       "github": "https://github.com/ian-nason/cms-medicare-enrollment",
       "huggingface": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database",
-      "attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/d63e78fb54f8a2e2617d20ee83d199cb86aead50/cms_medicare_enrollment.duckdb",
-      "download_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/d63e78fb54f8a2e2617d20ee83d199cb86aead50/cms_medicare_enrollment.duckdb",
-      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/d63e78fb54f8a2e2617d20ee83d199cb86aead50/DICTIONARY.md",
+      "attach_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/3343611025f0752bc78eb18e9e117f5ffade29f8/cms_medicare_enrollment.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/3343611025f0752bc78eb18e9e117f5ffade29f8/cms_medicare_enrollment.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/cms-medicare-enrollment-database/resolve/3343611025f0752bc78eb18e9e117f5ffade29f8/DICTIONARY.md",
       "data_date_range": "2013-01..2026-08 (monthly + annual-mean 'Year' rows; no 2026 'Year' row yet)",
       "last_rebuilt": "2026-12-22",
       "update_frequency": "Monthly edition (whole-file replacement); check-source via portal row stats + byte pins, no scheduler installed",
       "maintainer": "Ian Nason",
       "license": "Public domain (U.S. government work); cite CMS OEDA, Medicare Monthly Enrollment",
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "id": "federal-election-returns",
