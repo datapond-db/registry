@@ -69,6 +69,8 @@ repository.
 | cms-aco-performance | MSSP results PY2013-PY2025 (incl. the Jul-Dec 2019 six-month file), organizations/participants 2014-2026, county assignment 2016-2024 (latest CMS publishes); built 2026-12-22 from 52 pinned CSVs; the PY2024-revised/PY2025 files are byte-identical to the November control. |
 | wdi | 2026-12-22 | World Bank WDI edition 2026-12-16 (bulk CSV generated 2026-12-18); complete CC BY-4.0 subset: 1,491 series x 266 entities x 1960-2025; 6 SIPRI-licensed series excluded (link-only) |
 | oflc-wages | 2026-12-23 | All six OFLC wage-year vintages 2021-22 through 2026-27 from flag.dol.gov, verbatim; 2025-26 vintage is the 2025-08-01 revision (July 2025 original not distributed by the source) |
+| cms-hospital-payments | 2026-12-23 | Medicare inpatient (CY2013-2024) and outpatient (CY2015-2024) hospital provider-level PUFs, all 22 current editions verbatim; CMS suppression preserved |
+| cms-drug-spending | 2026-12-23 | CMS drug spending dashboards: Medicare Part B, Part D, and Medicaid annual files (current editions), three programs kept as separate universes |
 | census-cbp | Census County Business Patterns 2017–2023 (built 2026-12-22); 2023 is the newest source year and Census has announced no 2024 release date. Not Customs and Border Protection — see `cbp` above. |
 | cms-dmepos-referrer-services | CMS DMEPOS by Referring Provider and Service, all 11 annual editions CY2014–2024, built 2026-12-22; source bytes SHA-256-identical to the November 2026 locks. |
 | hmda | 2025 public national HMDA snapshot (frozen by FFIEC/CFPB 2026-06-02), built 2026-12-22; transmittal-sheet reconciliation exact. Later resubmissions accrue to the separate dynamic dataset, not this snapshot. |
