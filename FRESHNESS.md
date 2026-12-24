@@ -49,15 +49,15 @@ repository.
 | cms-dmepos-fees-2027 | DME27-A (listed December 2026, effective 2027-01-01), published 2026-12-20; CMS has not yet posted DME27-B/C/D. |
 | cms-dmepos-jurisdiction | October 2026 edition added 2026-12-20; all 16 earlier tables bit-identical to the prior release. |
 | cms-dmepos-program | Source editions through June 2023/June 2024 plus codebooks, frozen 2026-11-29. |
-| cms-pecos | Names-free NPI/eligibility projection of the 2026-12-11 PECOS Order and Referring snapshot (extract week 2026-11-29 to 2026-12-05); payload CSV hash-pinned. Published 2026-12-20. |
+| cms-pecos | Snapshot of 2026-12-22, PECOS extract week 2026-12-13..19 (rebuilt 2026-12-23; +3,726/−625 NPIs and 1,370 eligibility changes vs the prior snapshot); next check 2026-12-30. |
 | fda-orangebook | 2026_11 Orange Book edition (FDA Last-Modified 2026-12-11), published 2026-12-20; lossless byte-for-byte source reconstruction verified. |
 | wpp | UN WPP 2024 Demographic Indicators (medium variant) with the UN's January 2026 interim Togo correction as its own table; compatibility view added 2026-12-21. Next UN revision expected with WPP 2026. |
 | wdi-slice | Three World Bank WDI series (SP.DYN.LE00.IN, NY.GDP.PCAP.CD, NY.GDP.MKTP.KD.ZG), 1960–2025, from the pinned 2026-12-16 WDI bulk edition; current release published 2026-12-21. |
-| census-pep | Vintage 2025 PEP exports, all 15 source files SHA-256-pinned (published 2026-12-20); next vintage expected December 2027. |
+| census-pep | Vintage 2025 complete (7 exports) plus Vintage 2026 state/national totals and change (released 2026-12-17, added 2026-12-23); remaining Vintage 2026 geographies not yet published by Census — next check 2027-01-06. |
 | dol-h2b | FY2026 Q4 H-2B disclosure workbooks (posted 2026-11-12, hash-pinned). The current release (2026-12-21) is the completed selected-field projection: 21 retained application fields and 9 retained worksite fields, with employer/contact names and other identifying free text excluded. |
 | bea-county-economics | BEA Regional Economic Accounts county release of 2026-12-02 (CAINC1/CAGDP1/CAGDP2), built 2026-12-21; source ZIP identities pinned. |
-| fema-disasters | OpenFEMA Disaster Declarations Summaries v2 snapshot of 2026-12-21 (declarations 1953–2026). |
-| cms-ma-partd-enrollment | CMS Monthly Enrollment by Plan and by Contract, November 2026 snapshot (built 2026-12-05, admitted 2026-12-21); single-month snapshot, not a series. |
+| fema-disasters | Snapshot of 2026-12-23 (70,703 designations; 40 tribal-area renames and one new county designation vs the prior snapshot); source changes about daily — next check 2026-12-24. |
+| cms-ma-partd-enrollment | November and December 2026 plan and contract reports (December added 2026-12-23); January 2027 files bring the plan-year rollover — next check 2026-12-30. |
 | cdc-places | December 2025 PLACES release (BRFSS 2022–2023), built 2026-12-21 from the v3 export endpoint (the legacy Socrata bulk endpoint is sunset as of 2026-12-22). |
 | nces-ccd | CCD SY 2025-26 Final 1a nonfiscal files (data as of 2026-07-29), built 2026-12-21; full parse reconciled exactly against the official companion controls. |
 | epa-echo | EPA ECHO Exporter weekly snapshot built 2026-12-20, published 2026-12-21; lossless against the source files, with the FRS program-link and NAICS/SIC extracts from the same pull. |
