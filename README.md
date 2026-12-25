@@ -57,7 +57,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-medicare](https://github.com/ian-nason/cms-medicare-database) | 132,947,347 | 3 | 12.073 GiB | 2013-2024 | 2026-07-06 | Centers for Medicare & Medicaid Services |
 | [cms-stars](https://github.com/ian-nason/cms-stars-database) | 67,665 | 5 | 0.006 GiB | 2027 Star Ratings (Oct 2026 release; 2028 QBP) | 2026-12-20 | Centers for Medicare & Medicaid Services |
 | [openpayments](https://github.com/ian-nason/openpayments-database) | 172,450,995 | 6 | 16.261 GiB | 2013-2025 | 2026-07-07 | CMS Open Payments (openpaymentsdata.cms.gov) |
-| [dol-visas](https://github.com/ian-nason/dol-visas-database) | 8,987,531 | 2 | 2.840 GiB | FY2015-FY2026 | 2026-12-23 | DOL Office of Foreign Labor Certification disclosure files |
+| [dol-visas](https://github.com/ian-nason/dol-visas-database) | 8,987,531 | 2 | 2.843 GiB | FY2015-FY2026 | 2026-12-25 | DOL Office of Foreign Labor Certification disclosure files |
 | [ipeds-db](https://github.com/ian-nason/ipeds-database) | 27,889,094 | 25 | 2.224 GiB | 1997-2025 | 2026-11-16 | National Center for Education Statistics (NCES) |
 | [fjc](https://github.com/ian-nason/fjc-database) | 21,264,437 | 3 | 2.500 GiB | civil SY1988 through FY2026 (pending as of 2026-09-30); criminal defendants SY1970 through FY2026; appeals SY1971 through FY2026 (pending as of 2026-09-30) | 2026-12-20 | Federal Judicial Center (Integrated Database) |
 | [cbp](https://github.com/ian-nason/cbp-database) | 52,065,682 | 8 | 1.526 GiB | 2000..2026-10 | 2026-12-22 | Deportation Data Project (CBP FOIA releases) |
