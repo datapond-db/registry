@@ -1439,6 +1439,28 @@
       "maintainer": "Ian Nason",
       "license": "US government work (us-government-works, https://www.usa.gov/government-works)",
       "updated": "2026-12-23"
+    },
+    {
+      "id": "dol-pwd",
+      "name": "DOL Prevailing Wage Determinations and Disclosed Worksites (FY2025-FY2026)",
+      "category": "Labor & Economy",
+      "description": "U.S. Department of Labor, Office of Foreign Labor Certification public disclosure data: prevailing wage determinations (Form ETA-9141) at their native case and release grain, the PW Appendix A additional-worksite addendum, and LCA (Form ETA-9035) disclosed worksites with per-site worker counts and wages. Two FY-cumulative Q4 editions are carried side by side in separate tables - FY2026 Q4 and the prior comparison vintage FY2025 Q4 - with no merging or deduplication across vintages; an editions table describes each vintage and a sources table pins all 13 official workbooks. Worksite tables keep within-case sequence, so a case can be expanded to its sites without multiplying workers or payments. No employer-identity matching: cross-program comparisons are cohort-level (occupation, area, dates, program, units, wage level).",
+      "rows": 2554602,
+      "tables": 8,
+      "size_gb": 0.464,
+      "source": "U.S. Department of Labor, Office of Foreign Labor Certification quarterly disclosure files (ETA-9141 prevailing wage, PW worksites, ETA-9035 LCA worksites)",
+      "source_url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+      "github": "https://github.com/ian-nason/dol-pwd-database",
+      "huggingface": "https://huggingface.co/datasets/Nason/dol-pwd-database",
+      "attach_url": "https://huggingface.co/datasets/Nason/dol-pwd-database/resolve/12be447ddce92c4e86d54a76046eaf77181ec3a6/dol_pwd.duckdb",
+      "download_url": "https://huggingface.co/datasets/Nason/dol-pwd-database/resolve/12be447ddce92c4e86d54a76046eaf77181ec3a6/dol_pwd.duckdb",
+      "dictionary_url": "https://huggingface.co/datasets/Nason/dol-pwd-database/resolve/12be447ddce92c4e86d54a76046eaf77181ec3a6/DICTIONARY.md",
+      "data_date_range": "2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions)",
+      "last_rebuilt": "2026-12-24",
+      "update_frequency": "Quarterly (OFLC disclosure releases)",
+      "maintainer": "Ian Nason",
+      "license": "Public domain (US government work)",
+      "updated": "2026-12-25"
     }
   ]
 }
