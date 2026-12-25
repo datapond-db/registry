@@ -116,6 +116,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-partd-geography-drug](https://github.com/ian-nason/cms-partd-geography-drug-database) | 1,351,221 | 13 | 0.054 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
 | [cms-partd-provider-drug](https://github.com/ian-nason/cms-partd-provider-drug-database) | 304,308,179 | 13 | 10.353 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
 | [cms-hospital-finance](https://github.com/ian-nason/cms-hospital-finance-database) | 124,949 | 28 | 0.071 GiB | 2011-01-01..2024-12-31 | 2026-12-23 | Centers for Medicare & Medicaid Services (data.cms.gov: HCRIS Hospital Provider Cost Report; Medicare Inpatient Hospitals by Provider PUF) |
+| [dol-pwd](https://github.com/ian-nason/dol-pwd-database) | 2,554,602 | 8 | 0.464 GiB | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-24 | U.S. Department of Labor, Office of Foreign Labor Certification quarterly disclosure files (ETA-9141 prevailing wage, PW worksites, ETA-9035 LCA worksites) |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
