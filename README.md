@@ -93,7 +93,7 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [census-pep](https://github.com/ian-nason/census-pep-database) | 90,002 | 10 | 0.010 GiB | Vintage 2025 (2020-04-01..2025-07-01) + Vintage 2026 state/national (..2026-07-01) | 2026-12-23 | U.S. Census Bureau, Population Estimates Program |
 | [dol-h2b](https://github.com/ian-nason/h2b-database) | 164,456 | 3 | 0.004 GiB | FY2026 (H-2B disclosure, FY2026 Q4 edition) | 2026-12-21 | DOL Office of Foreign Labor Certification disclosure files |
 | [bea-county-economics](https://github.com/ian-nason/bea-county-economics) | 3,500,015 | 6 | 0.134 GiB | CAINC1 1969-2025; CAGDP1/CAGDP2 2001-2025 (BEA release 2026-12-02) | 2026-12-21 | U.S. Bureau of Economic Analysis, Regional Economic Accounts |
-| [fema-disasters](https://github.com/ian-nason/fema-disasters) | 146,722 | 6 | 0.015 GiB | 1953-2026 | 2026-12-23 | FEMA OpenFEMA API (Disaster Declarations Summaries v2) |
+| [fema-disasters](https://github.com/ian-nason/fema-disasters) | 146,730 | 6 | 0.015 GiB | 1953-2026 | 2026-12-26 | FEMA OpenFEMA API (Disaster Declarations Summaries v2) |
 | [cms-ma-partd-enrollment](https://github.com/ian-nason/cms-ma-partd-enrollment-database) | 17,162 | 2 | 0.002 GiB | 2026-11..2026-12 | 2026-12-23 | Centers for Medicare & Medicaid Services |
 | [cdc-places](https://github.com/ian-nason/cdc-places) | 3,363,346 | 6 | 0.143 GiB | BRFSS 2022-2023 (December 2025 release) | 2026-12-21 | CDC PLACES (BRFSS small-area estimates) |
 | [nces-ccd](https://github.com/ian-nason/nces-ccd-database) | 11,384,106 | 7 | 0.092 GiB | School year 2025-26 (Final 1a, data as of 2026-07-29) | 2026-12-21 | U.S. Department of Education, National Center for Education Statistics |
