@@ -117,6 +117,8 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [cms-partd-provider-drug](https://github.com/ian-nason/cms-partd-provider-drug-database) | 304,308,179 | 13 | 10.353 GiB | CY2013-2024 (12 annual editions; complete official history, no CY2025 yet) | 2026-12-23 | Centers for Medicare & Medicaid Services |
 | [cms-hospital-finance](https://github.com/ian-nason/cms-hospital-finance-database) | 293,145 | 31 | 0.077 GiB | 2011-01-01..2025-10-31 | 2026-12-26 | Centers for Medicare & Medicaid Services (data.cms.gov: HCRIS Hospital Provider Cost Report; Medicare Inpatient Hospitals by Provider PUF) |
 | [dol-pwd](https://github.com/ian-nason/dol-pwd-database) | 2,554,602 | 8 | 0.464 GiB | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-24 | U.S. Department of Labor, Office of Foreign Labor Certification quarterly disclosure files (ETA-9141 prevailing wage, PW worksites, ETA-9035 LCA worksites) |
+| [nces-cip-soc](https://github.com/ian-nason/nces-cip-soc-database) | 23,429 | 12 | 0.004 GiB | CIP 2020 x SOC 2018 classifications (workbook published 2020-04-30) | 2026-12-26 | U.S. Department of Education, NCES (IPEDS CIP 2020 resources); SOC titles BLS/OMB |
+| [fhfa-hpi](https://github.com/ian-nason/fhfa-hpi-database) | 106,258 | 4 | 0.007 GiB | 1975-2025 (annual; March 31, 2026 vintage) | 2026-12-26 | Federal Housing Finance Agency (FHFA), House Price Index |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
