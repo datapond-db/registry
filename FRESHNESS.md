@@ -56,7 +56,7 @@ repository.
 | census-pep | Vintage 2025 complete (7 exports) plus Vintage 2026 state/national totals and change (released 2026-12-17, added 2026-12-23); remaining Vintage 2026 geographies not yet published by Census — next check 2027-01-06. |
 | dol-h2b | FY2026 Q4 H-2B disclosure workbooks (posted 2026-11-12, hash-pinned). The current release (2026-12-21) is the completed selected-field projection: 21 retained application fields and 9 retained worksite fields, with employer/contact names and other identifying free text excluded. |
 | bea-county-economics | BEA Regional Economic Accounts county release of 2026-12-02 (CAINC1/CAGDP1/CAGDP2), built 2026-12-21; source ZIP identities pinned. |
-| fema-disasters | Snapshot of 2026-12-23 (70,703 designations; 40 tribal-area renames and one new county designation vs the prior snapshot); source changes about daily — next check 2026-12-24. |
+| fema-disasters | Snapshot of 2026-12-26 (70,707 designations; four added Colorado county designations and two re-issued with revised dates on disaster 4966 vs the prior snapshot); source changes about daily — next check 2027-01-02. |
 | cms-ma-partd-enrollment | November and December 2026 plan and contract reports (December added 2026-12-23); January 2027 files bring the plan-year rollover — next check 2026-12-30. |
 | cdc-places | December 2025 PLACES release (BRFSS 2022–2023), built 2026-12-21 from the v3 export endpoint (the legacy Socrata bulk endpoint is sunset as of 2026-12-22). |
 | nces-ccd | CCD SY 2025-26 Final 1a nonfiscal files (data as of 2026-07-29), built 2026-12-21; full parse reconciled exactly against the official companion controls. |
