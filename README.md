@@ -119,6 +119,10 @@ Row totals sum stored data tables, which may have different units and overlappin
 | [dol-pwd](https://github.com/ian-nason/dol-pwd-database) | 2,554,602 | 8 | 0.464 GiB | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-24 | U.S. Department of Labor, Office of Foreign Labor Certification quarterly disclosure files (ETA-9141 prevailing wage, PW worksites, ETA-9035 LCA worksites) |
 | [nces-cip-soc](https://github.com/ian-nason/nces-cip-soc-database) | 23,429 | 12 | 0.004 GiB | CIP 2020 x SOC 2018 classifications (workbook published 2020-04-30) | 2026-12-26 | U.S. Department of Education, NCES (IPEDS CIP 2020 resources); SOC titles BLS/OMB |
 | [fhfa-hpi](https://github.com/ian-nason/fhfa-hpi-database) | 106,258 | 4 | 0.007 GiB | 1975-2025 (annual; March 31, 2026 vintage) | 2026-12-26 | Federal Housing Finance Agency (FHFA), House Price Index |
+| [medicaid-nadac](https://github.com/ian-nason/medicaid-nadac-database) | 3,148,121 | 3 | 0.074 GiB | 2025-01-01 to 2026-12-23 (weekly; 2026 partial) | 2026-12-26 | Centers for Medicare & Medicaid Services, data.medicaid.gov |
+| [medicaid-sdud](https://github.com/ian-nason/medicaid-sdud-database) | 7,931,976 | 3 | 0.347 GiB | 2025 Q1 to 2026 Q2 | 2026-12-26 | Centers for Medicare & Medicaid Services, data.medicaid.gov |
+| [hrsa-hpsa](https://github.com/ian-nason/hrsa-hpsa-database) | 224,255 | 9 | 0.022 GiB | Snapshot of 2026-12-26 | 2026-12-27 | Health Resources and Services Administration (HRSA), Bureau of Health Workforce |
+| [college-scorecard](https://github.com/ian-nason/college-scorecard-database) | 242,597 | 11 | 0.149 GiB | Pooled cohorts, 1999-00 to 2025-26 (varies by variable) | 2026-12-26 | U.S. Department of Education, College Scorecard |
 
 See [CHANGELOG.md](CHANGELOG.md) for refresh history.
 
