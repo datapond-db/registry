@@ -77,12 +77,12 @@ repository.
 | cms-partd-provider-drug | Medicare Part D Prescribers by Provider and Drug, all 12 official editions CY2013-2024 verbatim (built 2026-12-23, one year staged per admission; CY2024 source bytes match the audited pin); <11-claims redaction documented, nothing forced to reconcile. |
 | cms-hospital-finance | Hospital cost reports FY2011-FY2024 (all 14 editions; report fiscal years end through 2025-10-31), Medicare inpatient provider totals CY2013-CY2024 (all 12) and Care Compare quality tables (editions published 2026-10/2026-12), built 2026-12-26; CMS refreshes cost reports each fall, inpatient PUF each spring, provider-data quarterly — next check 2027-01-02. |
 | dol-pwd | FY2026 Q4 and FY2025 Q4 cumulative OFLC disclosure editions (built 2026-12-24); next quarterly files expected with the FY2027 Q1 release — next check 2026-12-30. |
-| fhfa-hpi | March 31, 2026 vintage of the annual county HPI workbook (106,252 county-years, 1975-2025), built 2026-12-26; FHFA updates the annual series each spring — next check 2027-01-25. |
-| nces-cip-soc | CIP 2020 x SOC 2018 crosswalk workbook (published 2020-04-30, unchanged), built 2026-12-26; NCES revises on classification updates — next check 2027-03-26. |
-| college-scorecard | Most Recent Cohorts: institution file released 2026-11-02, field-of-study file released 2026-10-15, built 2026-12-26 — next check 2027-02-26. |
+| fhfa-hpi | March 31, 2026 vintage of the annual county HPI workbook (106,252 county-years, 1975-2025), built 2026-12-26; FHFA updates the annual series each spring — next check 2027-01-26. |
+| nces-cip-soc | CIP 2020 x SOC 2018 crosswalk workbook (published 2020-04-30, unchanged), built 2026-12-26; NCES revises on classification updates — next check 2027-03-27. |
+| college-scorecard | Most Recent Cohorts: institution file released 2026-11-02, field-of-study file released 2026-10-15, built 2026-12-26 — next check 2027-02-25. |
 | hrsa-hpsa | HRSA detail files of 2026-12-26 (primary care, dental, mental health), built 2026-12-27; HRSA regenerates them daily — next check 2027-01-26. |
-| medicaid-nadac | 2025 final file and the 12-23-2026 edition of the 2026 weekly file, built 2026-12-26 — next check 2027-01-04. |
-| medicaid-sdud | 2025 full year (restated 2026-11-24) and 2026 Q1-Q2, built 2026-12-26; quarterly source — next check 2027-02-26. |
+| medicaid-nadac | 2025 final file and the 12-23-2026 edition of the 2026 weekly file, built 2026-12-26 — next check 2027-01-03. |
+| medicaid-sdud | 2025 full year (restated 2026-11-24) and 2026 Q1-Q2, built 2026-12-26; quarterly source — next check 2027-02-25. |
 | census-cbp | Census County Business Patterns 2017–2023 (built 2026-12-22); 2023 is the newest source year and Census has announced no 2024 release date. Not Customs and Border Protection — see `cbp` above. |
 | cms-dmepos-referrer-services | CMS DMEPOS by Referring Provider and Service, all 11 annual editions CY2014–2024, built 2026-12-22; source bytes SHA-256-identical to the November 2026 locks. |
 | hmda | 2025 public national HMDA snapshot (frozen by FFIEC/CFPB 2026-06-02), built 2026-12-22; transmittal-sheet reconciliation exact. Later resubmissions accrue to the separate dynamic dataset, not this snapshot. |
