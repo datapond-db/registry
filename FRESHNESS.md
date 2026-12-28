@@ -1,4 +1,4 @@
-# Source freshness as of December 27, 2026
+# Source freshness as of December 28, 2026
 
 One row per dataset: what the database covers, when it was built, and how the
 official source compared with the files it was built from.
@@ -9,6 +9,7 @@ official source compared with the files it was built from.
 | Same data | The current files were downloaded and their rows match, apart from the fields noted. |
 | No change listed | Published dates, sizes or file lists have not moved. File contents were not compared. |
 | Newer data available | The source has published data this database does not include. |
+| Revised data available | The source has changed files for periods this database already covers. |
 | Unknown | No comparison is available. This does not mean the data is out of date. |
 | Not monitored | The source is not being checked. |
 
@@ -54,18 +55,18 @@ database does not change until its registry entry does.
 | courtlistener | 2026-09-30 snapshot; disclosure reports 1987-2022; other tables vary | 2026-10-18 | no record | Unknown. Source details first recorded 2026-12-26 | 2027-01-02 |
 | dol-h2b | FY2026 (H-2B disclosure, FY2026 Q4 edition) | 2026-12-21 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-06 |
 | dol-pwd | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-24 | no record | Unknown. Source details first recorded 2026-12-26 | 2027-01-09 |
-| dol-visas | FY2015-FY2026 | 2026-12-25 | 2026-12-27 | Same files. The FY2026 files were compared; earlier years are closed | 2027-01-03 |
+| dol-visas | FY2015-FY2026 | 2026-12-25 | 2026-12-28 | Same files. Compared: LCA FY2026 Q1, Q2, Q3, Q4; PERM FY2026 Q4. Files for FY2015 to FY2025 were not compared | 2027-01-04 |
 | eoir | 1990-2026 | 2026-12-20 | 2026-12-23 | Newer data available | 2026-12-30 |
 | epa-echo | ECHO weekly build 2026-12-20 (programs extracted on differing dates; 5-year/12-quarter compliance windows) | 2026-12-21 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
 | fars | 2024 Annual Report File; first release 2026-04-01 | 2026-10-18 | no record | Unknown. The source does not allow automated access | 2027-01-02 |
 | fda-orangebook | 2026_11 Orange Book edition (FDA Last-Modified 2026-12-11) | 2026-12-20 | 2026-12-27 | Same files | 2027-01-10 |
 | fec | 2004-2026 | 2026-12-20 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
 | federal-election-returns | 2016-11-08..2024-11-05 | 2026-12-22 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-22 |
-| fema-disasters | 1953-2026 | 2026-12-26 | 2026-12-27 | No change listed. The source is updated about daily | 2026-12-28 |
+| fema-disasters | 1953-2026 | 2026-12-26 | 2026-12-28 | Same files | 2026-12-29 |
 | fhfa-hpi | 1975-2025 (annual; March 31, 2026 vintage) | 2026-12-26 | 2026-12-27 | Same files | 2027-01-26 |
 | fjc | civil SY1988 through FY2026 (pending as of 2026-09-30); criminal defendants SY1970 through FY2026; appeals SY1971 through FY2026 (pending as of 2026-09-30) | 2026-12-20 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
 | fjc-judges | 1789-2026 | 2026-12-20 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
-| hmda | Activity year 2025 (snapshot frozen 2026-06-02) | 2026-12-22 | no record | Unknown. The source page lists nothing to compare | 2027-01-25 |
+| hmda | Activity year 2025 (snapshot frozen 2026-06-02) | 2026-12-22 | 2026-12-28 | Same files | 2027-01-27 |
 | hrsa-hpsa | Snapshot of 2026-12-26 | 2026-12-27 | 2026-12-27 | Same data. Rows match; only the daily load dates in the files differ | 2027-01-03 |
 | hud-fmr | FY2023-FY2027 | 2026-12-22 | no record | Unknown. The source does not allow automated access | 2027-01-02 |
 | ice | 2003-2026 | 2026-09-14 | no record | Unknown. The source does not allow automated access | 2027-01-03 |
@@ -76,7 +77,7 @@ database does not change until its registry entry does.
 | medicaid-enrollment | 2017-06..2026-08 | 2026-12-20 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
 | medicaid-nadac | 2025-01-01 to 2026-12-23 (weekly; 2026 partial) | 2026-12-26 | 2026-12-27 | Same files. No newer weekly file is listed | 2027-01-03 |
 | medicaid-sdud | 2025 Q1 to 2026 Q2 | 2026-12-26 | 2026-12-27 | Same files. No newer quarter is listed | 2027-01-26 |
-| nces-ccd | School year 2025-26 (Final 1a, data as of 2026-07-29) | 2026-12-21 | no record | Unknown. The source page lists nothing to compare | 2027-01-25 |
+| nces-ccd | School year 2025-26 (Final 1a, data as of 2026-07-29) | 2026-12-21 | 2026-12-28 | Same files | 2027-01-27 |
 | nces-cip-soc | CIP 2020 x SOC 2018 classifications (workbook published 2020-04-30) | 2026-12-26 | 2026-12-27 | Same files | 2027-03-27 |
 | oflc-wages | Wage years 2021-07-01 to 2027-06-30 | 2026-12-23 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-22 |
 | onet | 2005-12..2026-08 | 2026-12-20 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-22 |
@@ -89,4 +90,4 @@ database does not change until its registry entry does.
 | ussc | FY2002-FY2025 | 2026-09-16 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-22 |
 | wdi | 1960-2025 | 2026-12-22 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
 | wdi-slice | 1960-2025 | 2026-12-21 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
-| wpp | 1950-2101 | 2026-12-21 | no record | Unknown. The source page lists nothing to compare | 2027-01-25 |
+| wpp | 1950-2101 | 2026-12-21 | 2026-12-28 | Same files | 2027-01-27 |
