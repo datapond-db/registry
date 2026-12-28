@@ -12,8 +12,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RESULTS = ("Same files", "Same data", "No change listed", "Newer data available",
-           "Unknown", "Not monitored")
-COMPARED = RESULTS[:4]          # results that need the date of a comparison
+           "Revised data available", "Unknown", "Not monitored")
+COMPARED = RESULTS[:5]          # results that need the date of a comparison
 
 
 def rows(text):
@@ -47,6 +47,8 @@ def problems(text, databases):
         dated = bool(re.fullmatch(r"\d{4}-\d\d-\d\d", compared))
         if dated != result.startswith(COMPARED) or (dated and compared > as_of):
             found.append(f"{i}: result and comparison date disagree")
+        if compared < built and dated:
+            found.append(f"{i}: compared before this release was built")
         if due != "none" and not re.fullmatch(r"\d{4}-\d\d-\d\d", due):
             found.append(f"{i}: bad next check {due!r}")
     return found
