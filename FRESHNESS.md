@@ -54,7 +54,7 @@ database does not change until its registry entry does.
 | cook-sao | 2011-2024 | 2026-09-15 | no record | Unknown. Source details first recorded 2026-12-26 | 2027-03-26 |
 | courtlistener | 2026-09-30 snapshot; disclosure reports 1987-2022; other tables vary | 2026-10-18 | no record | Unknown. Source details first recorded 2026-12-26 | 2027-01-02 |
 | dol-h2b | FY2026 (H-2B disclosure, FY2026 Q4 edition) | 2026-12-21 | no record | Unknown. Source details first recorded 2026-12-23 | 2027-01-06 |
-| dol-pwd | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-28 | no record | Unknown. Release published, awaiting source comparison | 2027-01-09 |
+| dol-pwd | 2024-10-01..2026-09-30 (FY2025 Q4 and FY2026 Q4 cumulative editions) | 2026-12-28 | 2026-12-28 | Same files. No newer edition is listed | 2027-01-11 |
 | dol-visas | FY2015-FY2026 | 2026-12-25 | 2026-12-28 | Same files. Compared: LCA FY2026 Q1, Q2, Q3, Q4; PERM FY2026 Q4. Files for FY2015 to FY2025 were not compared | 2027-01-04 |
 | eoir | 1990-2026 | 2026-12-20 | 2026-12-23 | Newer data available | 2026-12-30 |
 | epa-echo | ECHO weekly build 2026-12-20 (programs extracted on differing dates; 5-year/12-quarter compliance windows) | 2026-12-21 | no record | Unknown. Source details first recorded 2026-12-23 | 2026-12-30 |
